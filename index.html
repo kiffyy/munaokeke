@@ -1,0 +1,2079 @@
+<title>munaokekeeventportfolio</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Archivo:wdth,wght@62..125,400;62..125,900&display=swap">
+<style>
+/* Fashion masthead meets monolithic minimalism: bone, clay, black; huge type, bare space. Single look by design. */
+:root{--bone:#DDD6C9;--sand:#A8977F;--clay:#6E5D4B;--black:#0C0B0A;
+--serif:'Bodoni Moda','Didot',Georgia,serif;--sans:'Archivo',Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--black);color:var(--bone);font:15px/1.6 var(--sans);overflow-x:hidden}
+.band{padding-block:96px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.light{background:var(--bone);color:var(--black)}
+.label{font-size:11px;letter-spacing:.34em;text-transform:uppercase}
+.top{display:flex;justify-content:space-between;gap:12px}
+.heavy{font:900 clamp(54px,17vw,230px)/.86 var(--sans);font-stretch:62%;text-transform:uppercase;letter-spacing:-.01em}
+.serif{font-family:var(--serif);font-weight:400;line-height:.95}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;min-width:0;background:linear-gradient(165deg,var(--sand),var(--clay) 55%,#2A231C);color:var(--bone)}
+.ph b{font-weight:400;font-size:10px;letter-spacing:.34em;text-transform:uppercase;border:1px solid currentColor;padding:8px 12px}
+.cover{padding-block:16px 40px}
+.mast{font:400 clamp(70px,23.5vw,340px)/.9 var(--serif);text-transform:uppercase;text-align:center;letter-spacing:-.04em;margin:22px 0 -.28em;position:relative;z-index:2;mix-blend-mode:difference;color:var(--bone)}
+.hero{height:min(140vw,820px)}
+.under{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-top:20px;flex-wrap:wrap}
+.under p:first-child{font:italic 400 clamp(34px,7vw,72px)/1 var(--serif)}
+.toc a,.toc div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;border-bottom:1px solid rgba(12,11,10,.25);color:inherit;text-decoration:none;font:900 clamp(32px,8vw,100px)/.95 var(--sans);font-stretch:62%;text-transform:uppercase}
+.toc small{font:400 10px var(--sans);letter-spacing:.3em;text-align:right}
+.toc div{color:var(--clay)}
+.toc a:hover{font-style:italic}
+.opener{padding-block:96px 0}
+.opener .dek{font:italic 400 clamp(26px,4.5vw,48px)/1.2 var(--serif);max-width:18em;margin:32px 0 48px}
+.full{min-height:min(125vw,860px)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:48px;max-width:1100px;margin:0 auto}
+.facts>div{min-width:0}
+.facts p:last-child{font:400 clamp(22px,2.4vw,28px)/1.35 var(--serif);margin-top:16px}
+.quote{text-align:center;font:italic 400 clamp(52px,12vw,160px)/1 var(--serif)}
+.look{display:grid;grid-template-columns:repeat(12,1fr);gap:48px 12px;margin-top:40px}
+.frame{border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-align:left;min-width:0}
+.frame .ph{aspect-ratio:3/4}
+.frame span.label{display:block;margin-top:10px}
+.a{grid-column:1/8}.b{grid-column:9/13;align-self:end}.c{grid-column:3/11}.c .ph{aspect-ratio:4/3}.d{grid-column:1/5}.e{grid-column:6/13}.f{grid-column:1/13}.f .ph{aspect-ratio:16/9}
+a:focus-visible,button:focus-visible{outline:2px solid var(--sand);outline-offset:4px}
+.video{aspect-ratio:16/9;max-width:100%;margin-top:20px;flex-direction:column;gap:24px}
+.video i{border-left:30px solid var(--bone);border-block:19px solid transparent}
+dialog{margin:auto;border:0;background:var(--black);color:var(--bone);padding:12px;width:min(92vw,560px)}
+dialog::backdrop{background:rgba(12,11,10,.92)}
+dialog .ph{aspect-ratio:3/4}
+dialog button{margin-top:12px;width:100%;padding:14px;background:none;color:var(--bone);border:1px solid var(--bone);font:400 11px var(--sans);letter-spacing:.34em;text-transform:uppercase;cursor:pointer}
+@media(max-width:700px){.facts{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}.frame .ph{transition:filter .3s}.frame:hover .ph{filter:grayscale(1) contrast(1.2)}}
+/* each story overrides the base tones */
+.lp,.owa,.cup,.hike,.dom,.cabin,.race,.virgo,.oasis,.taste,.jkj{background:var(--black);color:var(--bone)}
+.lp{--black:#101010;--bone:#EDEDEA;--sand:#8D8D88;--clay:#4A4A47;font-family:'Space Mono',monospace}
+.owa{--black:#0E3B2A;--bone:#F4DE9C;--sand:#D9A62E;--clay:#2F6B45}
+.cup{--black:#173F2C;--bone:#F1E7CF;--sand:#B9482F;--clay:#59734A}
+.hike{--black:#2E3A24;--bone:#E8E3CB;--sand:#A99A5B;--clay:#5E6B3D}
+.dom{--black:#E9E1D6;--bone:#2B241F;--sand:#BFA992;--clay:#82705F}
+.cabin{--black:#3A2A1E;--bone:#EBDCC3;--sand:#A9784F;--clay:#6B4A31}
+.race{--black:#B3140F;--bone:#FFFFFF;--sand:#3A3A3A;--clay:#1A1A1A}
+.virgo{--black:#0B0B0B;--bone:#E6D3AA;--sand:#9C8558;--clay:#4D412B;text-align:center}
+.oasis{--black:#BFE3E6;--bone:#0B4A66;--sand:#6CBBC6;--clay:#1F7D95}
+.taste{--black:#4A1620;--bone:#F3E4D3;--sand:#A9655A;--clay:#74303A}
+.jkj{--black:#1F3C9E;--bone:#FFE9B0;--sand:#E4572E;--clay:#2E8B57}
+.ph b{color:#fff;background:rgba(0,0,0,.45)}
+.title{font-size:clamp(46px,12vw,150px);line-height:.98;margin:24px 0}
+.mono{font-family:'Space Mono',monospace;font-weight:700;text-transform:uppercase}
+.slab{font-family:'Alfa Slab One',Georgia,serif;font-weight:400;text-transform:uppercase}
+.soft{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500}
+.wide{font-family:var(--sans);font-weight:900;font-stretch:125%;text-transform:uppercase;font-style:italic}
+.lead{max-width:34em;font-size:18px;margin-bottom:20px}
+.virgo .lead{margin-inline:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:32px}
+.grid .ph{aspect-ratio:3/4}
+.stub{border:2px dashed currentColor;padding:20px;display:inline-block;margin-top:12px}
+.flag{height:22px;background:repeating-conic-gradient(#fff 0 25%,#111 0 50%) 0 0/22px 22px}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}.pair .ph{padding:8px}.pair .ph b{letter-spacing:.16em}.pair .ph:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/9}
+@media(min-width:900px){.pair{grid-template-columns:repeat(4,minmax(0,1fr))}.pair.five{grid-template-columns:repeat(5,minmax(0,1fr))}.pair.five .ph:last-child{grid-column:auto;aspect-ratio:3/4}}
+.jkj{--black:#08080A;--bone:#F6F2E6;--sand:#F7C614;--clay:#8A6A00}
+.jkj h2{color:var(--sand);text-shadow:0 0 28px rgba(247,198,20,.45)}
+.lane{height:8px;margin:32px 0;background:repeating-linear-gradient(90deg,#F7C614 0 44px,transparent 44px 72px)}
+.signals{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
+.signals div,.plan div{min-width:0;border:1px solid rgba(246,242,230,.22);padding:20px}
+.signals i{display:block;width:34px;height:34px;border-radius:50%;margin-bottom:16px;background:var(--c);box-shadow:0 0 26px var(--c)}
+.plan{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:20px}
+.plan .label{color:var(--sand);margin-bottom:10px}
+.room{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:130px 70px 130px;gap:8px;max-width:640px;margin-top:20px;padding:8px;border:2px solid var(--bone)}
+.room div{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;font-size:13px}
+.room b{font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+.room .zone{border:1px solid var(--k);background:color-mix(in srgb,var(--k) 24%,transparent);box-shadow:inset 0 0 30px color-mix(in srgb,var(--k) 45%,transparent)}
+.room .red{--k:#E32636}.room .amber{--k:#FFB000}.room .green{--k:#18C463}
+.room .zebra{grid-column:1/-1;margin:10px 0;background:repeating-linear-gradient(90deg,#F6F2E6 0 14px,transparent 14px 30px);opacity:.55}
+.room .door{border:1px dashed var(--bone);text-transform:uppercase;letter-spacing:.2em;font-size:11px}
+/* motion + interaction */
+html{overflow-x:clip}.band{overflow-x:clip}
+.bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:#F7C614;transform-origin:0 50%;transform:scaleX(0);z-index:9}
+.rv{opacity:0}
+.tick{overflow:hidden;white-space:nowrap;background:var(--bone);color:var(--black);padding:14px 0;font:italic 400 28px var(--serif)}
+.tick div{display:inline-block}.tick span{padding-right:28px}
+.zoom{cursor:zoom-in}.zoom:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.toc a{transition:padding .35s,color .35s}.toc a:hover,.toc a:focus-visible{padding-left:18px}
+button.zone{font:inherit;font-size:13px;color:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;padding:8px;border:1px solid var(--k);background:color-mix(in srgb,var(--k) 24%,transparent);box-shadow:inset 0 0 30px color-mix(in srgb,var(--k) 45%,transparent);transition:background .4s,transform .25s,box-shadow .4s}
+button.zone[aria-pressed="true"]{background:color-mix(in srgb,var(--k) 70%,transparent);box-shadow:0 0 34px var(--k);transform:scale(1.03);color:#fff}
+.jkj{transition:background-color .6s}
+.jkj[data-light="red"]{background:#22070A}.jkj[data-light="amber"]{background:#211702}.jkj[data-light="green"]{background:#031C0E}
+.signals div{transition:opacity .4s,border-color .4s}
+.jkj[data-light] .signals div{opacity:.4}.jkj[data-light] .signals div.on{opacity:1;border-color:var(--c)}
+@media(prefers-reduced-motion:no-preference){
+.tick div{animation:run 22s linear infinite}
+.lane{animation:drive 1.2s linear infinite}
+.zebra{animation:drive 2.4s linear infinite}
+.video i{animation:pulse 1.8s ease-in-out infinite}
+}
+@keyframes run{to{transform:translateX(-50%)}}
+@keyframes drive{to{background-position:72px 0}}
+@keyframes pulse{50%{transform:scale(1.35)}}
+.stoplight{display:inline-flex;gap:10px;padding:10px 14px;border:2px solid #F7C614;border-radius:99px;margin-top:20px}
+.stoplight i{width:20px;height:20px;border-radius:50%;background:var(--c);opacity:.25;box-shadow:0 0 18px var(--c)}
+.stoplight i:nth-child(1){--c:#E32636;opacity:1}.stoplight i:nth-child(2){--c:#FFB000}.stoplight i:nth-child(3){--c:#18C463}
+.ticket{max-width:440px;margin:20px 0 0;padding:20px;background:#F7C614;color:#111;border-radius:6px;font-family:'Space Mono',monospace;box-shadow:0 0 44px rgba(247,198,20,.4);border-bottom:6px dashed #111}
+.ticket .head{display:flex;justify-content:space-between;gap:12px;font-size:11px;font-weight:700;text-transform:uppercase;border-bottom:3px solid #111;padding-bottom:10px}
+.ticket .charge{font:900 clamp(30px,8vw,42px)/1.02 var(--sans);font-stretch:62%;text-transform:uppercase;margin:16px 0}
+.ticket dl div{display:grid;grid-template-columns:105px minmax(0,1fr);gap:10px;padding:8px 0;border-top:1px solid rgba(0,0,0,.35);font-size:12px}
+.ticket dt{font-weight:700;text-transform:uppercase}
+.ticket .stamp{display:inline-block;margin-top:14px;padding:8px 12px;border:3px solid #B3140F;color:#B3140F;font-weight:700;text-transform:uppercase;transform:rotate(-5deg)}
+@media(prefers-reduced-motion:no-preference){
+.neon{animation:neon 4s linear infinite}
+.ticket .charge em{animation:neon 5s linear 1.5s infinite}
+.stoplight i{animation:signal 4.5s steps(1) infinite}
+.stoplight i:nth-child(2){animation-delay:-3s}.stoplight i:nth-child(3){animation-delay:-1.5s}
+}
+@keyframes neon{0%,70%,74%,80%,100%{opacity:1;filter:brightness(1.1)}72%,77%{opacity:.4;filter:brightness(.8)}}
+@keyframes signal{0%{opacity:1}33.34%,100%{opacity:.25}}
+.hike{--black:#00583A;--bone:#FFFFFF;--sand:#3E9B6E;--clay:#0F7A50}
+.naija{display:grid;grid-template-columns:repeat(3,1fr);height:56px;margin-bottom:32px}
+.naija i{background:#008751}.naija i:nth-child(2){background:#fff}
+@media(prefers-reduced-motion:no-preference){.naija i{animation:wave 2.4s ease-in-out infinite}.naija i:nth-child(2){animation-delay:.25s}.naija i:nth-child(3){animation-delay:.5s}}
+@keyframes wave{50%{transform:translateY(-8px)}}
+.trail{list-style:none;max-width:34em;margin-top:20px}
+.trail li{position:relative;padding:0 0 40px 40px;min-width:0}
+.trail li::before{content:'';position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px #008751,0 0 0 7px #fff}
+.trail li:not(:last-child)::after{content:'';position:absolute;left:7px;top:34px;bottom:2px;border-left:2px dashed #fff}
+.trail b{display:block;font:italic 500 32px/1.1 'Cormorant Garamond',Georgia,serif}
+.trail li:last-child{padding-bottom:0}
+.flyer{display:block;width:100%;max-width:520px;height:auto;margin-top:24px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px;margin-top:16px}
+.shots img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 70%}
+.shots figcaption{margin-top:8px;letter-spacing:.16em}
+@media(min-width:900px){.shots{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.walker{margin-top:20px;max-width:640px}
+.path{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.path::before,.path .done{content:'';position:absolute;left:12.5%;top:11px;height:0;border-top:3px dashed rgba(255,255,255,.45);width:75%}
+.path .done{border-top:3px solid #fff;width:0;transition:width .7s}
+.path button{position:relative;z-index:1;background:none;border:0;color:#fff;font:700 13px var(--sans);cursor:pointer;padding:0 0 6px;min-width:0}
+.path button::before{content:'';display:block;width:24px;height:24px;margin:0 auto 10px;border-radius:50%;background:#00583A;border:3px solid #fff;transition:background .3s,box-shadow .3s,transform .3s}
+.path button[aria-pressed="true"]::before{background:#fff;box-shadow:0 0 24px #fff;transform:scale(1.25)}
+.screen{margin-top:16px;padding:24px 20px;border:2px solid #fff;text-align:center;transition:background .6s,color .6s}
+.screen b{display:block;font:900 clamp(60px,20vw,130px)/1 var(--sans);font-stretch:62%;text-transform:uppercase}
+.eq{display:flex;justify-content:center;align-items:flex-end;gap:5px;height:44px;margin-top:16px}
+.eq i{width:8px;height:100%;background:currentColor;transform-origin:bottom;transform:scaleY(.3)}
+.next{margin-top:16px;padding:12px 20px;background:none;border:1px solid currentColor;color:inherit;font:700 11px var(--sans);letter-spacing:.24em;text-transform:uppercase;cursor:pointer}
+.shots figure{transition:transform .3s}.shots figure:nth-child(odd){transform:rotate(-2deg)}.shots figure:nth-child(even){transform:rotate(2deg)}
+.shots figure:hover,.shots figure:focus-within{transform:rotate(0) scale(1.04)}
+.shots figure{background:#fff;color:#111;padding:6px 6px 10px}
+.flip{display:flex;gap:8px}.flip[hidden]{display:none}
+dialog .flip button{flex:1}
+@media(prefers-reduced-motion:no-preference){.eq i{animation:eq .8s ease-in-out infinite alternate}.eq i:nth-child(3n){animation-delay:-.5s}.eq i:nth-child(3n+1){animation-delay:-.25s}.screen b.pop{animation:pop .5s}}
+@keyframes eq{to{transform:scaleY(1)}}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.8)}}
+.song{font:italic 500 28px/1.2 'Cormorant Garamond',Georgia,serif;margin-top:12px;overflow-wrap:anywhere}
+.listen{display:inline-block;text-decoration:none;margin-right:8px}
+.score{display:inline-flex;align-items:center;gap:16px;border:2px dashed currentColor;padding:14px 20px;margin-top:4px}
+.score b{font:400 64px/1 'Alfa Slab One',Georgia,serif}.score span{max-width:9em;font-size:13px;text-transform:uppercase;letter-spacing:.16em}
+.pitch{position:relative;isolation:isolate;max-width:640px;margin-top:20px;padding:16px 8px 24px;border:3px solid rgba(255,255,255,.85);background:repeating-linear-gradient(180deg,#2E7D46 0 64px,#27703D 64px 128px);color:#fff;overflow:hidden}
+.pitch::before{content:'';position:absolute;z-index:-1;left:0;right:0;top:50%;border-top:3px solid rgba(255,255,255,.55)}
+.pitch::after{content:'';position:absolute;z-index:-1;left:50%;top:50%;width:130px;height:130px;margin:-65px 0 0 -65px;border:3px solid rgba(255,255,255,.55);border-radius:50%}
+.pitch .line{text-align:center;font-size:10px;letter-spacing:.2em;text-transform:uppercase;margin:18px 0 10px}
+.row{display:flex;justify-content:space-evenly;gap:6px}
+.player{width:23%;max-width:104px;min-width:0;text-align:center;transition:transform .25s}
+.player:hover,.player:focus-within{transform:translateY(-6px) scale(1.12)}
+.player img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 8px 16px rgba(0,0,0,.4)}
+.player figcaption{font-size:10px;text-transform:uppercase;letter-spacing:.06em;margin-top:6px;line-height:1.3}
+.player b{display:block;font:400 18px 'Alfa Slab One',Georgia,serif;color:#F7C614}
+.flyer.wide{max-width:none;width:100%;margin:0;box-shadow:none}
+.opener .flyer{margin-top:28px}
+.houses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px auto 0;max-width:640px}
+.house{min-width:0;border:4px solid var(--h);background:var(--h);transition:transform .3s,opacity .3s}
+.house img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;margin:0;box-shadow:none}
+.house figcaption{padding:8px 4px 4px;text-align:center;font:900 15px var(--sans);text-transform:uppercase;color:var(--t)}
+.house[data-house=red]{--h:#C8202F;--t:#fff}.house[data-house=blue]{--h:#1F63C6;--t:#fff}.house[data-house=yellow]{--h:#F2C417;--t:#141414}.house[data-house=green]{--h:#B6EC2A;--t:#141414}
+.picks{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:16px}
+.picks button{padding:12px 16px;border:2px solid var(--h);background:none;color:var(--bone);font:900 13px var(--sans);text-transform:uppercase;cursor:pointer}
+.picks button[aria-pressed="true"]{background:var(--h);color:var(--t)}
+.picks [data-house=red]{--h:#C8202F;--t:#fff}.picks [data-house=blue]{--h:#1F63C6;--t:#fff}.picks [data-house=yellow]{--h:#F2C417;--t:#141414}.picks [data-house=green]{--h:#B6EC2A;--t:#141414}
+.houses.picked .house{opacity:.35;transform:scale(.95)}.houses.picked .house.mine{opacity:1;transform:scale(1.03);grid-column:1/-1;grid-row:1}
+.games{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.games li{border:2px solid currentColor;border-radius:99px;padding:8px 14px;font:900 clamp(16px,4vw,26px)/1.1 var(--sans);font-stretch:62%;text-transform:uppercase}
+.owa{--black:#0B0B0B;--bone:#FFFFFF;--sand:#F2A413;--clay:#1E8A3C}
+.owa .light{background:#F7EFD9;color:#0B0B0B}
+.bunting{display:flex;justify-content:space-between;border-top:3px solid #fff;margin:-48px 0 32px;overflow:hidden}
+.bunting i{width:22px;height:34px;flex:0 1 22px;min-width:0;clip-path:polygon(0 0,100% 0,50% 100%);background:#1F63C6;transform-origin:top}
+.bunting i:nth-child(4n+2){background:#F2C417}.bunting i:nth-child(4n+3){background:#C8202F}.bunting i:nth-child(4n){background:#B6EC2A}
+.brush{font-family:'Permanent Marker','Archivo',sans-serif;font-weight:400;text-transform:uppercase;line-height:1;font-size:clamp(52px,16vw,200px);transform:rotate(-4deg);margin:24px 0}
+.brush span{color:#F2A413}.brush.small{font-size:clamp(36px,9vw,80px);margin:16px 0 28px}
+.owa .quote{font-family:'Permanent Marker','Archivo',sans-serif;font-style:normal;text-transform:uppercase;color:#F2A413}
+.tape{height:28px;background:repeating-conic-gradient(#fff 0 25%,#111 0 50%) 0 0/28px 28px}
+.track{background:#A9432F;color:#fff}
+.lanes{border-block:3px solid #fff;max-width:720px}
+.lane-row{display:grid;grid-template-columns:88px minmax(0,1fr);align-items:center;min-height:52px;border-bottom:2px solid rgba(255,255,255,.7);font:900 12px var(--sans);text-transform:uppercase}
+.lane-row:last-child{border-bottom:0}
+.run{position:relative;height:100%;border-right:8px dotted #fff}
+.run i{position:absolute;left:0;top:50%;width:28px;height:28px;margin-top:-14px;border-radius:50%;background:var(--h);border:3px solid #fff}
+.lane-row.won{background:rgba(0,0,0,.3)}
+.whistle{margin-top:24px;padding:16px 24px;background:#fff;color:#111;border:0;font:400 20px 'Permanent Marker',sans-serif;text-transform:uppercase;cursor:pointer;box-shadow:0 5px 0 #111}
+.whistle:active{transform:translateY(4px);box-shadow:0 1px 0 #111}.whistle:disabled{opacity:.6;cursor:default}
+.call{margin-top:16px;font-weight:900}
+@media(prefers-reduced-motion:no-preference){.bunting i{animation:flap 1.6s ease-in-out infinite alternate}.bunting i:nth-child(odd){animation-delay:-.8s}}
+@keyframes flap{from{transform:skewX(-9deg)}to{transform:skewX(9deg)}}
+.podium{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;gap:6px;max-width:640px;margin-top:48px;text-align:center}
+.podium li{position:relative;display:flex;flex-direction:column;justify-content:center;min-width:0;height:90px;padding:6px 2px;background:var(--h);color:var(--t);border:2px solid #fff;font:900 12px/1.2 var(--sans);text-transform:uppercase}
+.podium li:nth-child(1){height:170px}.podium li:nth-child(2){height:140px}.podium li:nth-child(3){height:115px}
+.podium b{font:400 28px 'Permanent Marker',sans-serif}
+.crown{position:absolute;left:0;right:0;top:-46px;font-size:40px;line-height:1;color:#F2C417}
+@media(prefers-reduced-motion:no-preference){.crown{animation:bob 1.2s ease-in-out infinite alternate}}
+@keyframes bob{to{transform:translateY(-7px) rotate(8deg)}}
+.bibs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:16px;max-width:640px;scrollbar-width:none;overscroll-behavior-x:contain}
+.bibs::-webkit-scrollbar{display:none}
+.bib{position:relative;flex:0 0 90%;min-width:0;scroll-snap-align:start;background:#fff;color:#111;border:3px solid #111;padding:10px}
+.bib::before,.bib::after{content:'';position:absolute;top:10px;width:10px;height:10px;border-radius:50%;background:#111}
+.bib::before{left:10px}.bib::after{right:10px}
+.bib figcaption{text-align:center;background:var(--h);color:var(--t);padding:14px 8px 10px;margin-bottom:10px;text-transform:uppercase}
+.bib figcaption b{display:block;font:400 clamp(56px,16vw,88px)/1 'Permanent Marker',sans-serif}
+.bib figcaption span{font:900 15px var(--sans);letter-spacing:.16em}
+.bib img{display:block;width:100%;height:340px;object-fit:contain;background:#111}
+.bibnav{display:flex;align-items:center;justify-content:center;gap:20px;max-width:640px;margin-top:16px;font:900 15px var(--sans)}
+.bibnav button{width:56px;height:48px;background:#111;color:#fff;border:0;font-size:22px;cursor:pointer}
+.day{margin-top:16px;padding:24px 16px;background:var(--b);color:var(--f);max-width:640px}
+.day h3{font-size:clamp(40px,11vw,76px);line-height:1;margin-bottom:12px;font-weight:400}
+.day .flyer{max-width:100%}
+.day.pil{--b:#6E5A4A;--f:#FBF6EF}.day.pil h3{font-family:'Pinyon Script','Cormorant Garamond',cursive}
+.day.com{--b:#0C1410;--f:#E9E9E2}.day.com h3{font-family:var(--sans);font-weight:900;font-stretch:62%;text-transform:uppercase;color:#D8C94A}
+.day.bea{--b:#12558F;--f:#fff}.day.bea h3{font-family:'Permanent Marker',sans-serif;text-transform:uppercase;color:#F7A81B}
+.pass{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;max-width:640px;margin-top:16px}
+.pass button{min-width:0;padding:16px 4px;border:2px dashed var(--bone);background:none;color:var(--bone);font:700 14px 'Space Mono',monospace;text-transform:uppercase;cursor:pointer}
+.pass button[aria-pressed="true"]{background:var(--bone);color:var(--black);border-style:solid}
+.day[hidden]{display:none}
+.cover{display:flex;flex-direction:column;min-height:78vh;min-height:78svh}
+.cover .under{flex:1;flex-direction:column;align-items:center;justify-content:center;gap:28px;text-align:center;margin:0}
+.cover .under p:first-child{font-size:clamp(40px,8vw,96px)}
+.meet{--black:#0C0B0A;--bone:#EFE7DA;background:#0C0B0A;color:#EFE7DA;text-align:center}
+.meet .lead{margin-inline:auto}
+.facts25{display:grid;gap:10px;max-width:560px;margin:16px auto 0}
+.fact{position:relative;text-align:left;padding:18px 48px 18px 18px;background:none;color:inherit;border:1px solid rgba(239,231,218,.35);border-radius:14px;cursor:pointer;font:400 15px/1.4 var(--sans)}
+.fact b{display:block;font:italic 400 22px/1.2 var(--serif)}
+.fact span{display:block;margin-top:8px}.fact span[hidden]{display:none}
+.fact i{position:absolute;right:18px;top:18px;font:400 22px/1 var(--sans)}
+.fact[aria-expanded="true"]{background:#C4122F;border-color:#C4122F;color:#fff}
+.domgram{display:inline-block;margin:14px 0 6px;padding:11px 16px;border:1px solid currentColor;border-radius:99px;color:inherit;text-decoration:none;font:400 11px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.cover .mast{font-size:clamp(52px,19.4vw,290px);white-space:nowrap;mix-blend-mode:normal;color:#C4122F;margin-bottom:-.2em;pointer-events:none}
+.meet .meetphoto{width:100%;max-width:560px;margin:24px auto 40px}
+.coverstage{display:block;position:relative;width:100%;aspect-ratio:3/4;padding:0;border:0;overflow:hidden;background:#17130f;cursor:pointer}
+.coverstage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.coverstage img.on{opacity:1}
+.swaphint{position:absolute;right:10px;bottom:10px;padding:7px 11px;background:rgba(0,0,0,.6);color:#fff;font:400 9px var(--sans);letter-spacing:.24em;text-transform:uppercase;pointer-events:none}
+.coverkeys{display:flex;justify-content:center;gap:8px;margin-top:12px}
+.coverkeys button{padding:9px 12px;background:none;color:inherit;border:1px solid currentColor;border-radius:99px;font:400 9px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.coverkeys button[aria-pressed="true"]{background:#C4122F;border-color:#C4122F;color:#fff}
+.film{max-width:360px;margin-top:12px}
+.film video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:#000;border:4px solid #fff;border-radius:14px}
+.sound{display:block;width:100%;margin-top:10px;padding:16px;border:2px solid #fff;border-radius:40px;background:#fff;color:#00583A;font:900 15px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+.sound[aria-pressed="true"]{background:none;color:#fff}
+.film.cupfilm{max-width:100%}.film.cupfilm video{aspect-ratio:16/9;border-color:#D8C94A;border-radius:8px}.film.cupfilm .sound{border-color:#D8C94A;background:#D8C94A;color:#0C1410}.film.cupfilm .sound[aria-pressed="true"]{background:none;color:#D8C94A}
+.film.plfilm{margin-left:auto;margin-right:auto}.film.plfilm video{border-color:#FBF6EF;border-radius:180px 180px 12px 12px}.film.plfilm .sound{border-color:#FBF6EF;background:#FBF6EF;color:#6E5A4A}.film.plfilm .sound[aria-pressed="true"]{background:none;color:#FBF6EF}
+.film.owafilm video{border-color:#111}.film.owafilm .sound{border-color:#111;background:#111;color:#fff}.film.owafilm .sound[aria-pressed="true"]{background:#fff;color:#111}
+.meter{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:22px}
+.meter span{display:grid;place-items:center;width:52px;height:52px;border:3px dashed #F8E9C888;border-radius:50%;font-size:24px;filter:grayscale(1);opacity:.5}
+.meter span.won{border:3px solid #FFC947;background:#ffc94733;filter:none;opacity:1}
+.meter b{width:100%;font:400 17px 'Permanent Marker',sans-serif}
+.camp .note{margin-top:8px;font-size:10px;opacity:.7}
+.rope{position:relative;height:12px;margin:18px 16px 24px;border-radius:6px;background:repeating-linear-gradient(60deg,#d9a55c 0 7px,#8a5a2b 7px 14px)}
+.rope::after{content:'';position:absolute;left:50%;top:-8px;bottom:-8px;border-left:3px dashed #F8E9C8}
+.rope i{position:absolute;z-index:1;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border:3px solid #160b05;border-radius:50%;background:#E8352B;transition:left .12s}
+.pull{width:100%;max-width:340px;padding:20px;border:3px solid #160b05;border-radius:14px;background:#E8352B;color:#fff;font:400 21px 'Permanent Marker',sans-serif;cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none;box-shadow:0 5px 0 #160b05}
+.pull:active{transform:translateY(4px);box-shadow:0 1px 0 #160b05}
+.pull:disabled{opacity:.55;cursor:default}
+.zipwrap{position:relative}
+.bag{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;border:7px solid #160b05;border-radius:26px;background:repeating-linear-gradient(45deg,#4a1d33 0 6px,#55233b 6px 12px)}
+.bag::before{content:'';position:absolute;left:0;right:0;top:18%;border-top:7px dotted #d9c27a}
+.bag b{font:400 34px/1.1 'Permanent Marker',sans-serif;color:#F8E9C8}
+.bag span{font:700 12px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.zipper{width:100%;height:44px;margin-top:10px;accent-color:#FFC947;cursor:grab}
+.zipwrap.open+.zipper{display:none}
+.torch{position:relative}
+.darkness{position:absolute;inset:0;z-index:2;border-radius:10px;touch-action:none;cursor:crosshair;background:radial-gradient(circle at var(--x,50%) var(--y,55%),transparent 0 52px,#000c 82px,#000000f7 120px)}
+.darkness[hidden]{display:none}
+.lamp{margin-top:16px}
+.roast{position:relative;height:170px}
+.mallow{position:absolute;left:50%;top:14px;width:80px;height:72px;margin-left:-40px;border:3px solid #160b05;border-radius:24px;background:#fffaf0}
+.mallow i{position:absolute;left:38px;top:68px;width:6px;height:70px;background:#8a5a2b}
+.flame{position:absolute;left:0;right:0;bottom:0;font-size:58px;line-height:1}
+.roast.on .flame{font-size:80px}
+.toast5{width:100%;max-width:340px;margin-top:6px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+.roasted{margin-top:16px}
+.survived{display:inline-block;margin-top:28px;padding:14px 24px;border:6px double #FFC947;border-radius:10px;color:#FFC947;font:400 38px/1.1 'Permanent Marker',sans-serif;text-transform:uppercase;transform:rotate(-6deg)}
+.survived[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){.roast .flame{animation:flick .5s ease-in-out infinite alternate}}
+@keyframes flick{to{transform:scale(1.08) rotate(3deg)}}
+.camp{position:relative;overflow:hidden;max-width:640px;margin-top:32px;padding:40px 16px;border-radius:12px;text-align:center;color:#F8E9C8;background:linear-gradient(#0f2a33,#173b2f 55%,#3a2413)}
+.camp h3{margin:12px 0;font:400 clamp(44px,13.5vw,96px)/1.02 'Permanent Marker',sans-serif;text-transform:uppercase;color:#E8352B;-webkit-text-stroke:2px #160b05;text-shadow:5px 6px 0 #160b05}
+.campline{font:400 22px/1.35 'Permanent Marker',sans-serif}
+.camp .role{margin-top:14px}
+.camp .step{margin-top:36px;margin-bottom:12px}
+.camp .shots{display:block;margin:0}
+.camp .shots[hidden],.camp .shots img[hidden]{display:none}
+.camp .shots img{display:block;width:100%;height:auto;aspect-ratio:auto;border:7px solid #8a5a2b;border-radius:10px;box-shadow:inset 0 0 0 2px #160b05,0 16px 28px #0009}
+.camp .campkit img{aspect-ratio:4/5;object-fit:cover}
+.dusk{border-radius:14px;transition:box-shadow .6s}
+.camp.lit .dusk{box-shadow:0 0 50px 8px #ff8a1fb0}
+.fire,.camp .chips button{border:3px solid #160b05;border-radius:10px;background:#c98b4b;color:#160b05;font:400 16px/1.2 'Permanent Marker',sans-serif;cursor:pointer;box-shadow:0 4px 0 #160b05}
+.fire{margin-top:18px;padding:14px 22px}
+.camp .chips button[aria-pressed="true"]{background:#F8E9C8}
+.teams{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+.teams>b{font:400 30px 'Permanent Marker',sans-serif}
+.team{min-width:0;padding:10px 6px;border:3px solid #F8E9C855;border-radius:12px;background:#00000040;color:inherit;font:400 17px/1.2 'Permanent Marker',sans-serif;cursor:pointer;transition:transform .3s,opacity .3s}
+.team img{display:block;width:100%;height:190px;object-fit:contain;margin-bottom:8px}
+.team[aria-pressed="true"]{border-color:#FFC947;background:#ffc94726;transform:translateY(-8px) scale(1.04)}
+.teams.chosen .team[aria-pressed="false"]{opacity:.45}
+.verdict{margin-top:16px}
+.ember{position:absolute;z-index:3;width:7px;height:7px;border-radius:50%;background:#FFB13B;box-shadow:0 0 9px 3px #ff7a1a;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.dusk,.team{transition:none}}
+.isi{position:relative;overflow:hidden;max-width:640px;margin-top:32px;padding:36px 16px 40px;border-radius:200px 200px 12px 12px;text-align:center;color:#FFF6DE;background:linear-gradient(#070b26,#17225a 45%,#40488f 80%,#7a6aa8)}
+.isi>.label:first-child{padding-top:36px}
+.isimark{margin:10px 0}
+.isimark img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 18px #ffdf8a66)}
+.isi .step{margin-top:34px;margin-bottom:12px}
+.isi .isiv{display:block;margin:0}
+.isi .isiv img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border:5px solid #E9CB7E;border-radius:56px 56px 14px 14px;box-shadow:0 18px 34px #0008}
+.isi .isiv img[hidden]{display:none}
+.isi .chips button{border-color:#E9CB7E;color:#FFF6DE}
+.isi .chips button[aria-pressed="true"]{background:#E9CB7E;color:#141c4a}
+.shotbar{display:flex;justify-content:center;align-items:flex-end;gap:10px;padding:8px 0 0;border-bottom:8px solid #E9CB7E}
+.sg{flex:1;max-width:150px;min-width:0;padding:0;border:0;background:none;cursor:pointer}
+.sg .body{display:block;position:relative;aspect-ratio:3/4;overflow:hidden;clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);background:linear-gradient(90deg,#ffffff4d,#ffffff14 25%,#ffffff0a 70%,#ffffff40);box-shadow:inset 0 5px 0 #ffffffcc,inset 0 -18px 0 #ffffff66}
+.sg i{position:absolute;left:0;right:0;bottom:18px;height:0;background:linear-gradient(#ffd9f0cc,#d96fb0cc);transition:height .7s ease}
+.sg[aria-pressed="true"] i{height:68%}
+.sg img{position:absolute;left:9%;top:30%;width:82%;height:auto;filter:drop-shadow(0 1px 2px #000a)}
+.toast{margin-top:14px}
+.isi .note{margin-top:10px;font-size:10px;opacity:.8}
+.boom{position:absolute;z-index:3;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.sg:active .body{transform:rotate(-6deg)}}
+@media(prefers-reduced-motion:reduce){.sg i{transition:none}}
+.virgo{max-width:640px;margin-top:32px;padding:44px 16px;border-radius:12px;text-align:center;color:#F4EADB;background:radial-gradient(120% 30% at 50% 0,#34302d,transparent 70%),linear-gradient(160deg,#050505,#17151a 40%,#050505 70%,#121013)}
+.virgo h3{margin:14px 0;font:400 clamp(58px,19vw,112px)/.98 'Bodoni Moda',serif;text-transform:uppercase;color:#F4EADB}
+.vibes25{max-width:30ch;margin:0 auto;font:italic 400 20px/1.4 'Bodoni Moda',serif}
+.martini{display:block;margin:22px auto 0;padding:8px 16px;border:0;background:none;color:#F4EADB;cursor:pointer}
+.martini svg{display:block;width:120px;margin:0 auto;overflow:visible}
+.martini span{display:block;margin-top:10px;font:700 11px var(--sans);letter-spacing:.16em;text-transform:uppercase}
+.martini .olive{opacity:0;transform:translateY(-70px);transition:opacity .2s,transform .55s cubic-bezier(.4,1.6,.5,1)}
+.martini .olive.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.martini .olive{transition:none}}
+.virgo{position:relative;overflow:hidden}
+.virgo h3{margin:10px 0 16px;line-height:1;text-transform:none}
+.virgo h3 em{display:block;position:relative;z-index:1;margin-bottom:-.22em;font:400 clamp(76px,24vw,140px)/1 'Pinyon Script','Cormorant Garamond',cursive;color:#FF5C97;text-shadow:0 0 22px #ff2d7a99}
+.virgo h3 b{display:block;font:400 clamp(84px,28vw,170px)/1 'Bodoni Moda',serif;color:#F4EADB;background:linear-gradient(105deg,#d4b978 20%,#fff9e8 38%,#e3c887 50%,#fffdf6 62%,#cbae6c 80%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lines25{overflow:hidden;margin:22px -16px 0;padding:12px 0;border-block:1px solid #c9ab6a;white-space:nowrap;text-align:left;font:italic 400 18px 'Bodoni Moda',serif;color:#fff6dc}
+.lines25 div{display:inline-flex}.lines25 span{white-space:pre}
+.martini .pour25{transform:translateY(66px);transition:transform .8s ease}
+.pap{display:block;margin:0 auto 16px;padding:14px 30px;border:0;border-radius:40px;background:#FF5C97;color:#16040b;font:900 14px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer;box-shadow:0 0 24px #ff2d7a80}
+.flash25{position:absolute;inset:0;z-index:4;background:#fff;opacity:0;pointer-events:none}
+.spark{position:absolute;z-index:3;pointer-events:none;color:#fff6dc;text-shadow:0 0 10px #fff;line-height:1}
+@media(prefers-reduced-motion:no-preference){.virgo h3 b{animation:shine25 4s linear infinite}.lines25 div{animation:run25 18s linear infinite}.martini svg{animation:sway25 3.4s ease-in-out infinite}}
+@media(prefers-reduced-motion:reduce){.lines25{white-space:normal}.lines25 div{display:block}.lines25 span{display:block;white-space:normal;padding:0 12px}.lines25 span+span{display:none}.martini .pour25{transition:none}}
+@keyframes shine25{to{background-position:-250% 0}}
+@keyframes run25{to{transform:translateX(-50%)}}
+@keyframes sway25{50%{transform:rotate(4deg)}}
+.virgo .step{margin-top:34px;margin-bottom:12px}
+.virgo .shots{display:block;margin:0}
+.virgo .shots img{display:block;width:100%;height:auto;aspect-ratio:auto;border:1px solid #F4EADB;border-radius:6px;padding:6px;box-shadow:0 22px 34px #000c}
+.virgo .v25bar img,.virgo .v25party img{aspect-ratio:4/5;object-fit:cover}
+.virgo .shots img[hidden]{display:none}
+.virgo .invite img{max-width:420px;margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px}
+.chips button{min-height:46px;padding:8px 18px;border:1px solid #F4EADB;border-radius:30px;background:none;color:#F4EADB;font:italic 400 16px/1.2 'Bodoni Moda',serif;cursor:pointer}
+.chips button[aria-pressed="true"]{background:#F4EADB;color:#0b0a0c}
+.tat{position:relative;max-width:300px;margin:0 auto}
+.backing{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;border-radius:20px;background:#FFF8F2;color:#8a2416;transition:opacity .7s,transform .7s}
+.backing b{font:400 52px/1 'Shrikhand',serif;color:#8a2416}
+.backing span{font:700 12px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.soak{position:absolute;left:0;right:0;bottom:0;height:0;border-radius:0 0 20px 20px;background:#59C3D166;pointer-events:none}
+.tat.done .backing{opacity:0;transform:translateY(-40px) rotate(-8deg);pointer-events:none}
+.tat.done .soak{display:none}
+.press{display:block;width:100%;max-width:340px;margin:20px auto 0;padding:18px;border:0;border-radius:40px;background:#F4EADB;color:#0b0a0c;font:900 15px var(--sans);letter-spacing:.1em;text-transform:uppercase;cursor:pointer;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+@media(prefers-reduced-motion:reduce){.backing{transition:none}}
+.flow,.favs,.pool,.garage,.merch{touch-action:pan-y}
+.swipehint{margin-top:8px;text-align:center;font-size:10px;opacity:.75}
+.go{display:block;width:100%;margin-top:20px;padding:18px;border:0;border-radius:40px;background:#e5231b;color:#fff;font:900 italic 20px var(--sans);text-transform:uppercase;cursor:pointer;touch-action:manipulation}
+.go.live{background:#22c55e;color:#04210f}
+.race .result{margin-top:12px}
+.glass{position:relative;width:120px;height:170px;margin:0 auto;overflow:hidden;border:4px solid #fff;border-top:0;border-radius:6px 6px 34px 34px}
+.glass i{position:absolute;left:0;right:0;bottom:0;height:0}
+.glass::after{content:'';position:absolute;left:14px;top:0;bottom:20px;width:12px;background:#fff3;border-radius:6px}
+.recipe{min-height:96px;padding-top:14px}
+.recipe b{display:block;font:900 italic 24px/1.15 var(--sans);text-transform:uppercase}
+.recipe span{display:block;margin-top:6px;font:15px/1.45 var(--sans)}
+.pour{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.pour button{min-width:0;padding:12px 2px;border:0;border-bottom:8px solid var(--c);border-radius:4px;background:#222227;color:#fff;font:900 12px var(--sans);text-transform:uppercase;cursor:pointer}
+.pour button[aria-pressed="true"]{background:var(--c);color:#111}
+.zero{margin-top:12px;padding:12px 22px;border:2px solid #fff;border-radius:30px;background:none;color:#fff;font:900 13px var(--sans);text-transform:uppercase;cursor:pointer}
+.zero[aria-pressed="true"]{background:#fff;color:#111}
+.race{max-width:640px;margin-top:32px;padding:0 16px 32px;border-radius:12px;background:#0d0d0f;color:#f4efe4;text-align:center;overflow:hidden}
+.race::before,.race::after{content:'';display:block;height:24px;margin:0 -16px;background:conic-gradient(#fff 25%,#0d0d0f 0 50%,#fff 0 75%,#0d0d0f 0) 0 0/24px 24px}
+.race::after{margin-top:32px;margin-bottom:-32px}
+.gantry{display:flex;justify-content:center;gap:10px;margin:28px 0 16px}
+.gantry i{width:34px;height:34px;border-radius:50%;background:#2a1214;box-shadow:0 0 0 4px #000,0 0 0 5px #333}
+.gantry i.on{background:#ff1e1e;box-shadow:0 0 0 4px #000,0 0 22px 6px #ff1e1ecc}
+.race h3{margin:0 0 10px;font:900 italic clamp(88px,30vw,180px)/.95 var(--sans);font-stretch:75%;color:#e5231b;text-shadow:5px 5px 0 #f0b52a}
+.vibes{margin-top:12px;font:900 italic 22px/1.2 var(--sans);text-transform:uppercase}
+.race .step{margin:34px 0 12px}
+.race .note{margin-top:10px;font-size:10px;opacity:.7}
+.race .solo,.race .garage{display:block;margin:0}
+.race .solo img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:6px}
+.race .garage img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;border-radius:6px}
+.race .garage img[hidden]{display:none}
+.circuit{position:relative;height:30px;margin:14px 0 4px;border-bottom:3px dashed #fff8}
+.circuit span{position:absolute;bottom:2px;left:0;font-size:26px;line-height:1;transform:scaleX(-1);transition:left .6s cubic-bezier(.3,.8,.4,1)}
+.laps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.laps button{min-width:0;padding:8px 2px;border:2px solid #e5231b;border-radius:4px;background:none;color:#f4efe4;font:900 italic 13px/1.25 var(--sans);text-transform:uppercase;cursor:pointer}
+.laps button small{display:block;font-size:10px;opacity:.75}
+.laps button[aria-pressed="true"]{background:#e5231b;color:#fff}
+@media(prefers-reduced-motion:reduce){.circuit span{transition:none}}
+.oasis{position:relative;overflow:hidden;max-width:640px;margin-top:32px;padding:40px 16px;border-radius:12px;text-align:center;color:#06323d;background:linear-gradient(#EBDDFB,#BDEBEA 45%,#59C3D1)}
+.oasis h3{margin:10px 0;font:400 clamp(60px,19vw,112px)/.95 'Pinyon Script','Cormorant Garamond',cursive;color:#5B2A86}
+.oasis .step{margin:32px 0 14px}
+.oasis .float,.oasis .pool{display:block;margin:0}
+.oasis .float img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:999px 999px 16px 16px;box-shadow:0 24px 30px #06323d44}
+.oasis .pool img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 50%;border:8px solid #fff;border-radius:28px;box-shadow:0 16px 26px #06323d55}
+.oasis .pool img[hidden]{display:none}
+.floats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.floats button{min-width:0;aspect-ratio:1;padding:8px;border:11px solid var(--r);border-radius:50%;background:#ffffffb3;color:#06323d;font:700 11px/1.25 var(--sans);text-transform:uppercase;overflow-wrap:break-word;cursor:pointer;max-width:130px;width:100%;justify-self:center}
+.floats button[aria-pressed="true"]{background:#fff;box-shadow:0 0 0 4px #5B2A86}
+.splash{position:absolute;width:40px;height:40px;margin:-20px 0 0 -20px;border:3px solid #fff;border-radius:50%;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){.oasis .float img{animation:rise 5s ease-in-out infinite}.floats button{animation:bob 3s ease-in-out infinite}.floats button:nth-child(even){animation-delay:-1.5s}}
+@keyframes rise{50%{transform:translateY(-14px)}}
+@keyframes bob{50%{transform:translateY(-7px) rotate(5deg)}}
+.igt{max-width:640px;margin-top:40px;padding:32px 16px;background:#4A140E;color:#FBEBD8;border-radius:200px 200px 12px 12px;text-align:center}
+.igt>p:first-child{padding-top:24px}
+.igt h3{margin:12px 0;font:400 clamp(52px,17vw,104px)/.98 'Shrikhand','Alfa Slab One',serif;color:#FBEBD8}
+.igt h3 em{font-style:normal;color:#E4572E}
+.igt .step{margin:36px 0 12px}
+.gift{position:relative;aspect-ratio:1000/1064;perspective:1100px}
+.gift>div{position:absolute;inset:0}
+.gift img{display:block;width:100%;height:100%;object-fit:cover;border-radius:8px}
+.gift .lid{transform-origin:top;backface-visibility:hidden;transition:transform 1s cubic-bezier(.4,.1,.2,1),opacity .4s .5s;cursor:pointer;box-shadow:0 18px 30px #0007}
+.gift.open .lid{transform:rotateX(112deg);opacity:0;pointer-events:none}
+.untie{width:100%;margin-top:10px;padding:16px;border:0;border-radius:30px;background:#D9A425;color:#2a0b07;font:900 15px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.igt .table{display:block;margin:0}
+.igt .table img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:8px;object-position:50% 50%}
+.igt .favs{display:block;margin:0}
+.igt .favs img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 50%;border-radius:8px}
+.igt .favs img[hidden]{display:none}
+.coasters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.coasters button{min-width:0;min-height:48px;padding:8px 4px;border:2px solid #E4572E;border-radius:30px;background:none;color:#FBEBD8;font:400 15px/1.2 'Shrikhand',serif;cursor:pointer}
+.coasters button[aria-pressed="true"]{background:#E4572E;color:#fff}
+@media(prefers-reduced-motion:reduce){.gift .lid{transition:none}}
+.domkit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 8px;max-width:760px;margin-top:16px}
+.domkit figure{min-width:0;margin:0;padding:6px 6px 10px;background:#fff;color:#161412;box-shadow:0 10px 24px #0003}
+.domkit figure:first-child{grid-column:1/-1}
+.domkit img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.domkit figure:first-child img{aspect-ratio:1/1}
+.domkit figcaption{margin-top:8px;font-size:9px;letter-spacing:.1em;text-align:center}
+.domkit figure:nth-child(2){transform:rotate(-2.5deg)}.domkit figure:nth-child(4){transform:rotate(2.5deg)}
+.domkit figure:hover,.domkit figure:focus-within{transform:rotate(0) scale(1.04)}
+@media(prefers-reduced-motion:no-preference){.domkit figure{transition:transform .3s}}
+.day .champ{display:block;margin-top:36px;text-align:center}
+.champ .cup{position:relative;overflow:hidden;margin-top:12px;padding:40px 12% 16px;background:radial-gradient(circle at 50% 40%,#5a4a17,#0C1410 70%)}
+.champ .cup img{display:block;width:100%;height:auto;aspect-ratio:auto;border-radius:6px;transition:transform .7s cubic-bezier(.2,1.5,.4,1),box-shadow .7s}
+.champ.up .cup img{transform:translateY(-28px) scale(1.04);box-shadow:0 30px 60px #d8c94a99}
+.lift{width:100%;padding:16px;border:0;background:#D8C94A;color:#0C1410;font:900 16px var(--sans);text-transform:uppercase;cursor:pointer}
+.champ .medals img{display:block;width:100%;height:auto;aspect-ratio:auto;margin-top:6px}
+.merch{display:block;max-width:640px;margin-top:12px}
+.merch img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+.merch img[hidden]{display:none}
+.tags{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-width:640px;margin-top:22px}
+.tags button{position:relative;min-width:0;padding:22px 2px 12px;border:0;background:#E9E2D0;color:#161412;font:700 12px 'Space Mono',monospace;text-transform:uppercase;cursor:pointer;clip-path:polygon(22% 0,78% 0,100% 22%,100% 100%,0 100%,0 22%);transform-origin:top;transition:transform .25s,background .25s}
+.tags button::before{content:'';position:absolute;top:7px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#161412}
+.tags button[aria-pressed="true"]{background:#8d1f26;color:#fff;transform:rotate(-4deg) translateY(4px)}
+@media(prefers-reduced-motion:reduce){.champ .cup img,.tags button{transition:none}}
+.day.pil{transition:background-color .8s,color .8s}
+.day.pil.dim{--b:#170D14;--f:#F6D9DF}
+.pil .flow img{transition:filter .8s,box-shadow .8s}
+.pil.dim .flow img{filter:brightness(.78) saturate(1.2) sepia(.2) hue-rotate(-18deg);box-shadow:0 0 44px #e8829f88}
+.lights{display:flex;align-items:center;gap:12px;margin-top:28px;padding:0;border:0;background:none;color:inherit;font:700 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.lights i{position:relative;width:52px;height:28px;border-radius:14px;border:1px solid currentColor}
+.lights i::after{content:'';position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:currentColor;transition:transform .3s}
+.lights[aria-pressed="true"] i::after{transform:translateX(24px)}
+.mats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:14px}
+.mats button{height:64px;min-width:0;padding:0;border:0;border-radius:6px;background:var(--m);cursor:pointer;box-shadow:inset 0 10px 0 #0003,inset 0 13px 0 #fff4;transition:transform .25s}
+.mats button[aria-pressed="true"]{transform:translateY(-8px);outline:2px solid currentColor;outline-offset:2px}
+.breathe{margin-top:32px;text-align:center}
+.breathe button{position:relative;display:grid;place-items:center;width:200px;height:200px;margin:14px auto 0;border:1px solid currentColor;border-radius:50%;background:none;color:inherit;cursor:pointer}
+.breathe button i{position:absolute;inset:16px;border-radius:50%;background:#e8a7b455;transform:scale(.55);transition:transform 3s ease-in-out}
+.breathe button.in i{transform:scale(1)}
+@media(prefers-reduced-motion:reduce){.breathe button i,.mats button,.day.pil,.pil .flow img{transition:none}}
+.breathe button span{position:relative;font:italic 500 32px/1.15 'Cormorant Garamond',Georgia,serif}
+.day .flow{display:block;margin-top:12px}
+.flow img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 60%;border-radius:200px 200px 4px 4px}
+.flow img[data-step="Welcome"]{object-position:30% 50%}
+.flow img[hidden]{display:none}
+.flownav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}
+.flownav button{width:48px;height:48px;flex:none;border-radius:50%;border:1px solid currentColor;background:none;color:inherit;font-size:20px;cursor:pointer}
+.flownav p{min-width:0;text-align:center;font:italic 500 30px/1.1 'Cormorant Garamond',Georgia,serif}
+.flownav small{display:block;font:11px 'Space Mono',monospace;letter-spacing:.2em;font-style:normal}
+.phases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:12px;background:#D8C94A;border:2px solid #D8C94A}
+.phases button{min-width:0;padding:14px 4px;border:0;background:#0C1410;color:#E9E9E2;font:900 15px var(--sans);text-transform:uppercase;cursor:pointer}
+.phases button[aria-pressed="true"]{background:#D8C94A;color:#0C1410}
+.tv{margin-top:12px;padding:10px;border-radius:22px;background:linear-gradient(#2b2f2d,#101211);box-shadow:0 20px 40px #0008}
+.match{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:14px;background:#000;touch-action:pan-y}
+.day .match .phase{position:absolute;inset:0;display:block;margin:0}
+.match .phase img{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 60%}
+.match img[src="cc-yellow.jpg"]{object-fit:contain}
+.match [hidden]{display:none!important}
+.match::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(#0000 0 3px,#0002 3px 4px);box-shadow:inset 0 0 50px #000a}
+.bug,.third{position:absolute;z-index:2;pointer-events:none}
+.bug{top:10px;left:10px;display:flex;font:900 13px var(--sans);text-transform:uppercase}
+.bug b{background:#D8C94A;color:#0C1410;padding:6px 8px}.bug i{font-style:normal;background:#0C1410;color:#fff;padding:6px 8px;min-width:3.6em;text-align:center}
+.third{left:0;bottom:16px;max-width:90%;margin:0;padding:8px 12px;background:#0C1410e6;border-left:6px solid #D8C94A;color:#fff;font:700 13px/1.35 var(--sans)}
+.time{height:5px;margin:10px 4px 0;background:#fff2}.time i{display:block;height:100%;width:100%;background:#D8C94A;transform-origin:left;transform:scaleX(0)}
+.remote{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 0 2px}
+.remote button{min-width:56px;height:44px;border-radius:22px;border:1px solid #fff5;background:none;color:#fff;font:900 14px var(--sans);cursor:pointer}
+.remote button[data-play]{min-width:110px;background:#D8C94A;color:#0C1410;border:0;text-transform:uppercase}
+.pen{margin-top:28px;text-align:center}
+.net{position:relative;height:190px;margin-top:12px;overflow:hidden;background:linear-gradient(#14301f 78%,#2f7a3a 78%)}
+.mouth{position:absolute;left:6%;right:6%;top:14px;bottom:42px;border:6px solid #fff;border-bottom:0;background:repeating-linear-gradient(90deg,#fff3 0 1px,#0000 1px 16px),repeating-linear-gradient(#fff3 0 1px,#0000 1px 16px)}
+.keeper{position:absolute;left:50%;bottom:38px;width:34px;height:74px;margin-left:-17px;border-radius:16px 16px 6px 6px;background:#ff4f9a;transition:transform .35s ease-out}
+.keeper::before{content:'';position:absolute;left:5px;top:-24px;width:24px;height:24px;border-radius:50%;background:#ff4f9a}
+.keeper::after{content:'';position:absolute;left:-18px;right:-18px;top:8px;height:10px;border-radius:5px;background:#ff4f9a}
+.ball{position:absolute;left:50%;bottom:8px;margin-left:-16px;font-size:32px;line-height:1;transition:transform .4s cubic-bezier(.3,.7,.5,1)}
+.shout{position:absolute;inset:0;display:grid;place-items:center;font:900 clamp(48px,15vw,80px)/1 var(--sans);font-stretch:62%;text-transform:uppercase;color:#D8C94A;text-shadow:0 4px 0 #000;pointer-events:none}
+.aim{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.aim button{min-width:0;padding:14px 4px;border:2px solid #D8C94A;background:none;color:#D8C94A;font:900 14px var(--sans);text-transform:uppercase;cursor:pointer}
+.aim button:disabled{opacity:.45}
+.confetti{position:absolute;top:0;width:8px;height:12px}
+.exclusive{display:inline-block;border:2px solid currentColor;border-radius:99px;padding:8px 16px;font:900 13px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+
+/* wider screens: one centred column */
+@media(min-width:700px){
+:is(#lp,#cup,#hike,#dom,#goslow,#meet,.owa>.band)>:not(.brush){margin-left:auto!important;margin-right:auto!important}
+:is(#lp,#cup,#hike,#dom,#goslow,#meet,.owa>.band)>:is(p,h2,h3){text-align:center}
+:is(#lp,#cup,#hike,#dom,#goslow,#meet,.owa>.band)>:is(.score,.whistle,.domgram,.stoplight){display:flex;width:fit-content}
+:is(#lp,#cup,#hike,#dom,#goslow,#meet,.owa>.band)>img.flyer:not(.wide){display:block}
+.owa>.band>.games{justify-content:center}
+#lp .weekend>*{margin-left:auto!important;margin-right:auto!important}
+footer.band{text-align:center}
+}
+.picks{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:360px;margin-inline:auto!important}
+@media(min-width:600px){.picks{grid-template-columns:repeat(4,minmax(0,1fr));max-width:560px}}
+@media(max-width:699px){.v25barkeys{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* condensed edition */
+.tuck{display:none!important}
+.band{padding-block:64px}
+.cover{padding-block:16px 32px;min-height:70svh}
+.toc a,.toc div{padding:14px 0;font-size:clamp(26px,6vw,64px)}
+.front{width:100%;max-width:560px;margin:28px auto 0!important;padding:22px 16px;border-radius:18px;text-align:center;overflow:hidden}
+.front.penfront{background:#0C1410;color:#E9E9E2;--b:#0C1410;--f:#E9E9E2}.front .pen{margin-top:0}
+.front.track{background:#A9432F;color:#fff}.front.track>.brush{margin:0 0 20px}
+.front.race{background:#0b0b0b;color:#fff}.front.race>*{margin-left:auto;margin-right:auto}.front.race>.go,.front.race>.result{margin-top:16px}
+footer.band{text-align:center}
+.hire{display:inline-block;margin-top:22px;padding:16px 28px;border-radius:99px;background:#C4122F;color:#fff;font:800 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;transition:transform .2s}.hire:hover{transform:scale(1.04)}.hire:active{transform:scale(.96)}
+.band.ccup{background:radial-gradient(60% 40% at 15% 0,rgba(255,244,200,.28),transparent 70%),radial-gradient(60% 40% at 85% 0,rgba(255,244,200,.22),transparent 70%),#07140D;color:#F4EBD0;text-align:center;overflow:hidden}
+.ccup .label{color:#D9B86A}.ccup a{color:#F4EBD0}
+.ccticker{overflow:hidden;white-space:nowrap;margin:-8px -24px 26px;padding:9px 0;background:#D9B86A;color:#07140D;font:800 11px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.ccticker div{display:inline-block;animation:ccslide 28s linear infinite}
+@keyframes ccslide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ccticker div{animation:none}}
+.ccup h2.title{font-family:'Racing Sans One',sans-serif;font-weight:400;font-style:normal;font-size:clamp(54px,16vw,150px);line-height:.95;margin:10px 0 8px;color:#D9B86A;text-shadow:0 0 30px rgba(217,184,106,.5)}
+.ccup h2.title em{font-style:normal;color:#F4EBD0}
+.ccfirst{display:inline-block;margin:6px 0 24px;padding:8px 16px;border:2px solid #D9B86A;border-radius:6px;font:400 17px 'Racing Sans One',sans-serif;letter-spacing:.06em;text-transform:uppercase;transform:rotate(-2deg)}
+.ccpass{position:relative;width:200px;margin:0 auto 26px;padding:34px 16px 18px;border-radius:14px;background:#F4EBD0;color:#07140D;text-align:left;transform:rotate(3deg);transform-origin:50% -40px;box-shadow:0 12px 24px rgba(0,0,0,.5);animation:ccsway 4s ease-in-out infinite}
+.ccpass::before{content:'';position:absolute;left:50%;top:-44px;width:10px;height:50px;margin-left:-5px;background:#D9B86A}
+.ccpass i{position:absolute;left:50%;top:12px;width:44px;height:8px;margin-left:-22px;border-radius:99px;background:#07140D}
+.ccpass small{display:block;font:800 9px var(--sans);letter-spacing:.2em;text-transform:uppercase;opacity:.7}
+.ccpass b{display:block;margin:8px 0 2px;font:400 30px/1 'Racing Sans One',sans-serif;text-transform:uppercase}
+.ccpass span{font:italic 400 18px var(--serif)}
+@keyframes ccsway{50%{transform:rotate(-3deg)}}
+@media (prefers-reduced-motion:reduce){.ccpass{animation:none}}
+.ccup .lead{max-width:34ch;margin:0 auto 26px;color:#F4EBD0}
+.ccteams{display:flex;justify-content:center;gap:10px;margin:8px 0 12px}
+.ccteams button{width:62px;height:62px;border:2px solid #D9B86A;border-radius:50%;background:transparent;color:#D9B86A;font:400 28px 'Racing Sans One',sans-serif;cursor:pointer;transition:transform .25s cubic-bezier(.2,1.6,.4,1),background .2s}
+.ccteams button[aria-pressed="true"]{background:#D9B86A;color:#07140D;transform:scale(1.18)}
+.ccpick{min-height:2.6em;margin:0 auto 28px;max-width:30ch;font:italic 400 20px/1.3 var(--serif)}
+.ccflyer{display:block;width:100%;max-width:420px;height:auto;margin:0 auto;border:3px solid #D9B86A;border-radius:14px;box-shadow:0 0 40px rgba(217,184,106,.3)}
+.film.ccfilm{margin:0 auto}.film.ccfilm video{border-color:#D9B86A;border-radius:22px;box-shadow:0 0 40px rgba(217,184,106,.3)}
+.film.ccfilm .sound{border-color:#D9B86A;background:#D9B86A;color:#07140D}
+.ccup .ccnote{margin-top:22px}
+.band{padding-block:44px!important}
+.ccfilm{max-width:300px!important}
+.ccflyer{max-width:320px}
+#owambe .flyer,#cup .flyer,#hike .flyer{max-width:230px!important;margin-left:auto!important;margin-right:auto!important}
+.teaser{display:none!important}
+.ccfilm{max-width:260px!important}
+.band.why{background:#2F4FA3;color:#fff;text-align:center}
+.why .label{color:#fff;opacity:.85}
+.why h2.title{font-family:var(--serif);font-weight:400;font-size:clamp(64px,19vw,170px);line-height:.95;margin:10px 0 28px}
+.why h2.title em{font-style:italic}
+.trio{display:flex;justify-content:center;gap:10px;margin:0 auto 22px;flex-wrap:nowrap}
+.trio button{flex:1;max-width:150px;padding:18px 0 14px;border:3px solid #fff;border-radius:22px;background:transparent;color:#fff;font:400 clamp(38px,12vw,64px)/1 Bungee,sans-serif;cursor:pointer;transition:transform .25s cubic-bezier(.2,1.6,.4,1),background .2s,color .2s}
+.trio button:nth-child(1){transform:rotate(-4deg)}.trio button:nth-child(2){transform:translateY(-8px) rotate(2deg)}.trio button:nth-child(3){transform:rotate(5deg)}
+.trio button:hover{background:rgba(255,255,255,.15)}
+.trio button.lit{background:var(--c);border-color:#FFF3C4;color:#FFF3C4;text-shadow:2px 2px 0 rgba(0,0,0,.25)}
+.trio button[aria-pressed="true"]{transform:scale(1.14) rotate(0)}
+.trio button[data-i="1"].lit{color:#2A1B00;text-shadow:none}
+.jkjcard{max-width:420px;min-height:150px;margin:0 auto;padding:22px;border:1.5px solid rgba(255,255,255,.5);border-radius:18px;text-align:center}
+.jkjcard b{display:block;font:800 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.jkjcard span{font:400 19px/1.45 var(--sans)}
+.whylist{list-style:none;counter-reset:w;margin:0 auto;padding:0;max-width:560px;text-align:left}
+.whylist li{counter-increment:w;position:relative;padding:18px 0 18px 56px;border-top:1.5px solid rgba(255,255,255,.45);font:400 18px/1.45 var(--sans)}
+.whylist li:last-child{border-bottom:1.5px solid rgba(255,255,255,.45)}
+.whylist li::before{content:counter(w);position:absolute;left:0;top:10px;font:italic 400 40px/1 var(--serif)}
+.whylist b{display:block;font:800 12px var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-bottom:4px}
+.whynote{max-width:36ch;margin:26px auto 0;font:italic 400 17px/1.4 var(--serif);opacity:.9}
+.front.race+.label{margin-top:28px!important;text-align:center}
+.front.juggle{background:#0F2A1F;color:#F2E8CF;border:1.5px solid rgba(242,232,207,.35)}
+.juggle .pitch{position:relative;height:320px;margin:14px 0;border-radius:12px;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none;background:repeating-linear-gradient(90deg,#2F7A3A 0 12.5%,#2A6E34 12.5% 25%)}
+.juggle .pitch::after{content:'';position:absolute;left:50%;bottom:-60px;width:120px;height:120px;margin-left:-60px;border:2px solid rgba(255,255,255,.5);border-radius:50%}
+.juggle .kick{position:absolute;left:0;top:0;z-index:1;width:84px;height:84px;padding:0;border:0;border-radius:50%;background:none;font-size:62px;line-height:84px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.juggle .tally{display:block;font:400 54px/1 'Alfa Slab One',Georgia,serif}
+.front.era{background:#fff;color:#0B3D24}
+.era .song{font:400 24px/1.3 'Rubik Dirt',sans-serif;margin:16px auto!important;min-height:2.6em;display:flex;align-items:center;justify-content:center;text-align:center}
+.erakeys{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.erakeys[hidden]{display:none}
+.era button{padding:14px 6px;border:2px solid #008751;border-radius:10px;background:#fff;color:#0B3D24;font:900 15px var(--sans);cursor:pointer}
+.era button.yes{background:#008751;color:#fff}.era button.no{background:#C8202F;border-color:#C8202F;color:#fff}
+.era .again{display:block;margin:14px auto 0;padding:12px 24px}.era .again[hidden]{display:none}
+.teaser{display:block;width:100%;max-width:520px;height:auto;aspect-ratio:4/3;object-fit:cover;margin:20px auto 0}
+.seemore{display:block;margin:24px auto 0;padding:14px 28px;border:1.5px solid currentColor;border-radius:99px;background:none;color:inherit;font:400 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;cursor:pointer}
+.cards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;max-width:100%;margin:24px 0 8px!important;padding:6px 2px 14px}
+.cards::-webkit-scrollbar{display:none}
+.cards button{flex:0 0 min(74%,290px);scroll-snap-align:center}
+.cards button.more{display:none}.cards.all button.more{display:block}
+.cardcount{margin:0 0 14px!important;text-align:center}
+.cards button:last-child:nth-child(odd){aspect-ratio:4/5!important}
+.cards button{position:relative;padding:0;border:0;border-radius:12px;overflow:hidden;background:#222;cursor:pointer;aspect-ratio:4/5}
+.cards button:last-child:nth-child(odd){grid-column:1/-1;aspect-ratio:16/9}
+.cards img{width:100%;height:100%;object-fit:cover;display:block}
+.cards span{position:absolute;left:0;right:0;bottom:0;padding:34px 10px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));color:#fff;text-align:left;font:italic 400 19px/1.15 var(--serif)}
+.cards small{display:block;margin-top:3px;font:400 9px var(--sans);font-style:normal;letter-spacing:.18em;text-transform:uppercase}
+.cards button[aria-expanded="true"]{outline:3px solid #C4122F;outline-offset:2px}
+.facts25{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
+.fact{padding:14px 30px 14px 12px;font-size:13px}.fact b{font-size:17px}.fact i{right:10px;top:12px}
+#cup>.score b::after{content:'+'}
+.fact:last-child:nth-child(odd){grid-column:1/-1}
+.propbadge{display:inline-block;margin:0 0 14px;padding:8px 14px;border:2px dashed currentColor;border-radius:999px;font:600 12px/1.3 system-ui,sans-serif;letter-spacing:.04em;color:#FFB000;background:rgba(255,176,0,.1)}.propbadge b{text-transform:uppercase;letter-spacing:.12em;margin-right:2px}
+.outcome{display:block;margin:10px 0 0;padding-left:12px;border-left:3px solid currentColor;font:600 14px/1.4 system-ui,sans-serif;opacity:.92}.outcome b{text-transform:uppercase;letter-spacing:.12em;font-size:11px;margin-right:8px}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Shrikhand&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Alfa+Slab+One&family=Cormorant+Garamond:ital,wght@1,500&display=swap">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Bungee&family=Graduate&family=Rubik+Dirt&family=Danfo&family=Racing+Sans+One&family=Rye&family=Berkshire+Swash&display=swap">
+<style>
+/* each section speaks in its own type */
+#lp h2.title{font-family:'Rubik Mono One',sans-serif;font-weight:400;line-height:1.08}
+#owambe h2.brush{font-family:'Bungee',sans-serif;text-shadow:4px 4px 0 #111}
+#cup h2.title{font-family:'Graduate',Georgia,serif;font-weight:400}
+#hike h2.title{font-family:'Rubik Dirt',sans-serif;font-style:normal;font-weight:400;font-stretch:normal}
+#dom h2.title em{font-family:'Pinyon Script',cursive;font-style:normal;text-transform:none;font-size:1.12em;color:#9A7426}
+#goslow h2.title{font-family:'Danfo',serif;font-style:normal;font-weight:400;font-stretch:normal;color:#F7C614}
+#meet h2.title{font-family:var(--serif);font-weight:400;font-size:clamp(60px,17vw,170px)}
+#meet h2.title em{font-style:italic;color:#C4122F}
+#meet .play{margin-inline:auto}
+#meet h2.title{text-align:center}
+.toc a[href="#lp"]{font-family:'Rubik Mono One',sans-serif;font-size:clamp(21px,5.6vw,70px)}
+.toc a[href="#owambe"]{font-family:'Bungee',sans-serif;font-size:clamp(22px,6vw,76px)}
+.toc a[href="#cup"]{font-family:'Graduate',serif}
+.toc a[href="#hike"]{font-family:'Rubik Dirt',sans-serif}
+.toc a[href="#goslow"]{font-family:'Danfo',serif;white-space:nowrap}
+.toc a[href="#meet"]{font-family:var(--serif);font-style:italic}
+.toc a:not([href="#dom"]){font-weight:400;font-stretch:normal;font-synthesis:none;line-height:1.15}
+.toc a small{font-family:var(--sans);min-width:0;max-width:11em;white-space:normal}
+.cards button[data-f="1"] span{font-family:'Cormorant Garamond',serif;font-size:23px}
+.cards button[data-f="2"] span{font-family:'Shrikhand',serif;font-style:normal;font-size:18px}
+.cards button[data-f="3"] span{font-family:'Racing Sans One',sans-serif;font-style:normal;font-size:26px}
+.cards button[data-f="4"] span{font-family:'Pinyon Script',cursive;font-style:normal;font-size:28px}
+.cards button[data-f="5"] span{font-family:'Berkshire Swash',serif;font-style:normal;font-size:23px}
+.cards button[data-f="6"] span{font-family:'Rye',serif;font-style:normal;font-size:16px}
+.cards button[data-f="7"] span{font-family:'Space Mono',monospace;font-style:normal;font-size:17px}
+.cards button{transition:transform .25s}.cards button:hover{transform:rotate(-1.5deg) scale(1.03)}.cards button:active{transform:scale(.96)}
+h2 .wd{display:inline-block;white-space:nowrap}h2 .ch{display:inline-block}
+.play{display:block;width:fit-content;margin:0 0 20px;padding:11px 20px;border:1.5px solid currentColor;border-radius:99px;background:transparent;color:inherit;font:700 11px var(--sans);letter-spacing:.18em;text-transform:uppercase;cursor:pointer}
+.play:active{transform:scale(.95)}
+.bit{position:fixed;z-index:60;pointer-events:none;line-height:1;will-change:transform,opacity}
+</style>
+
+<section class="band cover">
+  <div class="top label"><span>Event Portfolio</span><span>Issue 001 · 2026</span></div>
+  <h1 class="mast" data-grow>Curated</h1>
+  
+  <div class="under"><p>by Muna Okeke.</p><p class="label">Fashion · Culture<br>Design · Experiences</p></div>
+</section>
+
+<div class="tick" aria-hidden="true"><div><span>Concept ✦ Culture ✦ Design ✦ Experiences ✦</span><span>Concept ✦ Culture ✦ Design ✦ Experiences ✦</span><span>Concept ✦ Culture ✦ Design ✦ Experiences ✦</span><span>Concept ✦ Culture ✦ Design ✦ Experiences ✦</span><span>Concept ✦ Culture ✦ Design ✦ Experiences ✦</span><span>Concept ✦ Culture ✦ Design ✦ Experiences ✦</span></div></div>
+
+<section class="band light">
+  <p class="label" style="margin-bottom:32px">Contents</p>
+  <nav class="toc">
+    <a href="#dom">DOMCURATED <small>01 · The studio</small></a>
+    <a href="#cup">World Cup Party <small>02 · The crowd</small></a>
+    <a href="#culturecup">Culture Cup <small>03 · The pitch</small></a>
+    <a href="#owambe">Owambe Olympics <small>04 · The culture</small></a>
+    <a href="#lp">Lost Pieces <small>05 · The brand</small></a>
+    <a href="#hike">The Naija Route <small>06 · The trail</small></a>
+    <a href="#goslow">Go-Slow <small>07 · Proposed concept</small></a>
+    <a href="#why">Why Je Ka Jo <small>08 · My pitch</small></a>
+    <a href="#meet">Meet Me <small>09 · The founder</small></a>
+  </nav>
+</section>
+
+<section class="band dom" id="dom">
+  <p class="label">Merch, planning and concept</p>
+  <h2 class="title serif">DOM<em>curated</em></h2>
+  <p class="lead">Bringing the vision to life through concept, planning, custom merch and decor.</p>
+  <p class="outcome"><b>Result</b> 7 projects featured here, from custom favors and apparel to full event decor.</p>
+  <a class="domgram" href="https://www.instagram.com/domcurated?lqvp=ZWFranphbjEyM2xq&amp;utm_source=qr" target="_blank" rel="noopener">Instagram · @domcurated ↗</a>
+  <div class="igt">
+    <p class="label">DOMCURATED presents</p>
+    <h3>In Good<br><em>Taste</em></h3>
+    <p class="label">Josh’s Friendsgiving ’26</p>
+    <p class="label step">01 · The gift at every seat</p>
+    <div class="gift"><div class="inside"><img src="gt-open.jpg" width="1000" height="1064" alt="The open gift box: flask, tumbler, monogrammed passport holder and luggage tag, magnet and a bottle" loading="lazy"></div><div class="lid"><img src="gt-lid.jpg" width="1000" height="956" alt="Black gift box lid with a gold In Good Taste logo" loading="lazy"></div></div>
+    <button type="button" class="untie" aria-pressed="false">Open the box</button>
+    <p class="label step">02 · The table</p>
+    <div class="shots table"><img class="shot zoom" src="gt-table.jpg" width="1000" height="1333" alt="A long table dressed with a rust runner, pampas grass, candles and a black gift box at every seat" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label step">03 · One identity, every detail</p>
+    <div class="shots favs"><img class="shot zoom" src="gt-magnet.jpg" width="1000" height="956" alt="A Good Taste Club fridge magnet stamped Attended" data-name="Magnet" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="gt-tumbler.jpg" width="1000" height="907" alt="A glass tumbler with a bamboo lid and the In Good Taste logo" data-name="Tumbler" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="gt-flask.jpg" width="1000" height="933" alt="A steel flask with the In Good Taste logo" data-name="Flask" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="gt-bottles.jpg" width="1000" height="960" alt="Two water bottles with In Good Taste labels" data-name="Water labels" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="gt-cups.jpg" width="1000" height="840" alt="A stack of clear cups printed In Good Taste" data-name="Drink cups" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="gt-food.jpg" width="1000" height="1333" alt="Rows of food cups with In Good Taste stickers and autumn picks" data-name="Food cups" tabindex="0" role="button" loading="lazy"></div>
+  </div>
+  <div class="oasis">
+    <p class="label">Pool party · Arizona</p>
+    <h3>Ivie’s<br>Oasis</h3>
+    <p class="label step">The welcome gift · tees, fans and keepsakes in a hot air balloon</p>
+    <div class="shots float"><img class="shot zoom" src="iv-baskets.jpg" width="1000" height="946" alt="Hot air balloon gift baskets filled with Ivie’s Oasis tops, fans and name tags" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label step">Dive in · tap a float</p>
+    <div class="shots pool"><img class="shot zoom" src="iv-arch.jpg" width="1000" height="1218" alt="A pastel balloon arch with brown bows around a cream backdrop" data-name="Balloon arch" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="iv-buns.jpg" width="1000" height="1111" alt="Slider buns being branded with the Ivie’s Oasis logo" data-name="Branded buns" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="iv-pouches.jpg" width="948" height="1300" alt="Rows of drink pouches with face stickers" data-name="Drink pouches" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="iv-fan.jpg" width="807" height="792" alt="A handheld fan spelling out a message in red lights" data-name="LED fans" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="iv-hat.jpg" width="1000" height="1186" alt="A lilac party hat with a childhood photo beside an Ivie’s Oasis keychain" data-name="Hat + keychain" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="iv-table.jpg" width="1000" height="950" alt="A table lined with hot air balloon gift baskets" data-name="Gift table" tabindex="0" role="button" loading="lazy"></div>
+  </div>
+  <div class="race">
+    <div class="gantry" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <h3>M23</h3>
+    <p class="label">Formula 1 birthday · Muna’s 23rd lap</p>
+    <p class="vibes">No brakes. Just vibes.</p>
+    <p class="label step">Race fuel · the drink menu</p>
+    <div class="shots solo"><img class="shot zoom" src="m23-menu.jpg" width="1000" height="1020" alt="Printed M23 Race Fuel menu with five laps of cocktails and mocktails, beside M23 cups" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label step">Pit crew garage · choose your lap</p>
+    <div class="shots garage"><img class="shot zoom" src="m23-hats.jpg" width="1000" height="1026" alt="Black trucker caps embroidered with the red M23 logo" data-name="Caps" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="m23-tees.jpg" width="1000" height="1067" alt="Stacks of packaged black M23 tees" data-name="Tees" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="m23-flasks.jpg" width="1000" height="1031" alt="Rows of steel flasks printed Muna 23rd Lap Pit Crew" data-name="Flasks" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="m23-bottles.jpg" width="1000" height="1078" alt="Water bottles printed Muna 23rd Lap Pit Crew" data-name="Bottles" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="m23-cups.jpg" width="1000" height="1060" alt="Silver rimmed cups with the red M23 crest" data-name="Shot cups" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="m23-party.jpg" width="1000" height="1132" alt="Stacks of black M23 party cups with shot glasses" data-name="Party cups" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="m23-candy.jpg" width="1000" height="957" alt="Wrapped candies printed Muna 23rd Lap Pit Crew" data-name="Candy" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label note">Garage images are styled product shots</p>
+    <p class="label step">The crew, suited up</p>
+    <div class="shots solo"><img class="shot zoom" src="m23-crew.jpg" width="1000" height="627" alt="Three guests wearing black M23 race car tees" tabindex="0" role="button" loading="lazy"></div>
+  </div>
+  <div class="virgo">
+    <p class="label">25th birthday · All black cocktail</p>
+    <h3><em>Virgo</em><b>N°25</b></h3>
+    <p class="vibes25">Black on black. Martinis up. Her face on everything.</p>
+    <div class="lines25" aria-label="25 shots in, 25% sober, theee 25, it’s a frontal lobe party, virgo baby"><div aria-hidden="true"><span>25 shots in ✦ 25% sober ✦ theee 25!!! ✦ it’s a frontal lobe party ✦ virgo baby ✦ </span><span>25 shots in ✦ 25% sober ✦ theee 25!!! ✦ it’s a frontal lobe party ✦ virgo baby ✦ </span></div></div>
+    <button type="button" class="martini" aria-label="Pour the martini"><svg viewBox="0 0 120 170" aria-hidden="true"><clipPath id="bowl25"><path d="M8 12H112L60 88Z"/></clipPath><g clip-path="url(#bowl25)"><rect class="pour25" x="0" y="26" width="120" height="64" fill="#E8467C" opacity=".85"/></g><g class="olive" style="--y:66px"><ellipse cx="60" cy="66" rx="13" ry="11" fill="#8a9a3b"/><circle cx="55" cy="66" r="4" fill="#b3261e"/></g><g class="olive" style="--y:47px"><ellipse cx="49" cy="47" rx="13" ry="11" fill="#8a9a3b"/><circle cx="44" cy="47" r="4" fill="#b3261e"/></g><g class="olive" style="--y:32px"><ellipse cx="71" cy="32" rx="13" ry="11" fill="#8a9a3b"/><circle cx="66" cy="32" r="4" fill="#b3261e"/></g><path d="M8 12H112L60 88ZM60 88V154M30 158H90" fill="none" stroke="#F4EADB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span aria-live="polite">Tap to pour</span></button>
+    <p class="label step">01 · At the bar</p>
+    <div class="shots v25bar"><img class="shot zoom" src="v25-drink.jpg" width="900" height="1126" alt="A hand holding a salt-rimmed pink drink with a 25 Shots In sticker and a paper umbrella" data-name="The pour" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="v25-cups.jpg" width="900" height="1238" alt="Clear cups with 25 Shots In and 25 percent Sober stickers beside the sticker sheets" data-name="The cups" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="v25-shots.jpg" width="900" height="1027" alt="A sheet of 25 Shots In stickers" data-name="25 shots in" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="v25-lines.jpg" width="900" height="780" alt="Temporary tattoo sheets reading Theee 25 and It’s a frontal lobe party" data-name="The tattoos" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label step">02 · Wear it · temporary tattoo</p>
+    <div class="tat"><div class="shots v25tat"><img class="shot zoom" src="v25-tattoo.jpg" width="475" height="803" alt="The Theee 25 temporary tattoo on skin" tabindex="0" role="button" loading="lazy"></div><div class="backing" aria-hidden="true"><b>THEEE<br>25!!!</b><span>peel · press · reveal</span></div><i class="soak"></i></div>
+    <button type="button" class="press">Press and hold to apply</button>
+    <p class="label step">03 · The party table</p>
+    <button type="button" class="pap">📸 Paparazzi</button>
+    <div class="shots v25party"><img class="shot zoom" src="v25-fans.jpg" width="900" height="1200" alt="Virgo Baby photo fans fanned out beside face-print party hats" data-name="Virgo baby fans" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="v25-table.jpg" width="900" height="1200" alt="Black and white N 25 photo fans, a face-print hat and a pink tray of tattoos" data-name="Favour table" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="v25-flat.jpg" width="900" height="1117" alt="Party hats, N 25 cut-outs, wooden handles and sticker sheets laid out before assembly" data-name="Before assembly" tabindex="0" role="button" loading="lazy"></div>
+  </div>
+  <div class="isi">
+    <p class="label">30th birthday · IsiWorld</p>
+    <h3 class="isimark"><img src="isi-logo.png" width="775" height="570" alt="Walt IsiWorld logo with a castle and fireworks: the most magical 30th on Earth" loading="lazy"></h3>
+    <p class="label tapsky">✦ Tap the sky for fireworks ✦</p>
+    <p class="label step">01 · The merch</p>
+    <div class="shots isiv"><img class="shot zoom" src="isi-row.jpg" width="900" height="1270" alt="Cream IsiWorld tank tops laid out in a row, each with a matching two-tone cap" data-name="Tanks + caps" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="isi-tee.jpg" width="900" height="945" alt="Close-up of the IsiWorld print on a white tank beside an embroidered cap" data-name="The print" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="isi-cup.jpg" width="900" height="1061" alt="A hand holding a white IsiWorld cup printed with a photo collage" data-name="Photo cup" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="isi-cookies.jpg" width="900" height="940" alt="Pastel iced cookies including an IsiWorld banner, theme park shapes and a gold 30" data-name="Cookies" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label step">02 · Shot glasses · tap to pour</p>
+    <div class="shotbar"><button type="button" class="sg" aria-pressed="false" aria-label="Pour shot glass 1"><span class="body"><i></i><img src="isi-logo.png" alt="" width="775" height="570"></span></button><button type="button" class="sg" aria-pressed="false" aria-label="Pour shot glass 2"><span class="body"><i></i><img src="isi-logo.png" alt="" width="775" height="570"></span></button><button type="button" class="sg" aria-pressed="false" aria-label="Pour shot glass 3"><span class="body"><i></i><img src="isi-logo.png" alt="" width="775" height="570"></span></button></div>
+    <p class="label toast" aria-live="polite">Three glasses waiting</p>
+    <p class="label note">Mockup made from the logo · the real glasses weren’t photographed</p>
+  </div>
+  <div class="camp">
+    <p class="label">Cabin trip · Total Drama theme</p>
+    <h3>Weekend<br>Survival</h3>
+    <p class="campline">3 days. One house. Good luck.</p>
+    <p class="label role">My role · planning, activities and the experience</p>
+    <div class="meter"><span class="m1">🎒</span><span class="m2">🪢</span><span class="m3">🔥</span><b aria-live="polite">Survive 3 challenges · 0/3</b></div>
+    <p class="label note">Camp games made for this page</p>
+    <p class="label step">01 · The call to camp</p>
+    <div class="dusk"><div class="shots day1"><img class="shot zoom" src="tdi-poster.jpg" width="900" height="1032" alt="Cartoon poster for Total Drama Weekend Survival with wooden signs, a lake and a dock" tabindex="0" role="button" loading="lazy"></div><div class="shots night" hidden><img class="shot zoom" src="tdi-flag.jpg" width="1000" height="649" alt="Printed Total Drama Weekend Survival banner with a campfire and full moon" tabindex="0" role="button" loading="lazy"></div></div>
+    <button type="button" class="fire" aria-pressed="false">🔥 Light the campfire</button>
+    <p class="label step">02 · Pick your team</p>
+    <div class="teams">
+      <button type="button" class="team wolves" aria-pressed="false"><img src="tdi-wolves.jpg" width="222" height="333" alt="" loading="lazy"><span>Dire Wolves</span></button>
+      <b aria-hidden="true">VS</b>
+      <button type="button" class="team bears" aria-pressed="false"><img src="tdi-bears.jpg" width="118" height="225" alt="" loading="lazy"><span>Grizzly Bears</span></button>
+    </div>
+    <p class="label verdict" aria-live="polite">Tap a banner to join</p>
+    <div class="tug"><div class="rope"><i></i></div><button type="button" class="pull" disabled>Pick a team first</button></div>
+    <p class="label step">03 · Unzip your contestant kit</p>
+    <div class="zipwrap"><div class="bag" aria-hidden="true"><b>WEEKEND<br>SURVIVAL</b><span>Drag the zipper below →</span></div><div class="shots campkit"><img class="shot zoom" src="tdi-kit.jpg" width="900" height="1071" alt="Welcome kit: a plum duffel, black Drama tee, name tag, lanyard, cartoon portrait and welcome card" data-name="Welcome kit" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="tdi-navy.jpg" width="900" height="655" alt="Navy duffel bag with the Weekend Survival logo and a blue luggage tag" data-name="The duffel" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="tdi-pastel.jpg" width="900" height="673" alt="Lilac and cream duffel bags printed with the Weekend Survival logo" data-name="Colourways" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="tdi-table.jpg" width="900" height="1227" alt="Kits laid out on the long table in the cabin under the banner" data-name="Kit drop" tabindex="0" role="button" loading="lazy"></div></div>
+    <input type="range" class="zipper" min="0" max="100" value="0" aria-label="Unzip the kit">
+    <p class="label step">04 · Inside the cabin · lights out?</p>
+    <div class="torch"><div class="shots cabin"><img class="shot zoom" src="tdi-wall.jpg" width="900" height="1200" alt="The cabin great room dressed with the Weekend Survival banner and both team flags" tabindex="0" role="button" loading="lazy"></div><div class="darkness" aria-hidden="true" hidden></div></div>
+    <button type="button" class="fire lamp" aria-pressed="false">🔦 Lights out</button>
+    <p class="label step">05 · Roast the marshmallow</p>
+    <div class="roast"><div class="mallow" aria-hidden="true"><i></i></div><div class="flame" aria-hidden="true">🔥</div></div>
+    <button type="button" class="fire toast5">Hold to roast, let go when golden</button>
+    <p class="label roasted" aria-live="polite">Don’t burn it</p>
+    <p class="survived" hidden>You survived!</p>
+  </div>
+  <p class="label" style="margin-top:40px">Custom merch · Lost Pieces Weekend ’26 · tap to look closer</p>
+  <div class="domkit shots"><figure><img class="shot zoom" src="lm-all.jpg" width="1000" height="1045" alt="Lost Pieces Weekend 26 tote bags, black tee and water bottles" tabindex="0" role="button" loading="lazy"><figcaption class="label">The full kit</figcaption></figure><figure><img class="shot zoom" src="lm-tees.jpg" width="1000" height="1141" alt="Black Lost Pieces Weekend 26 T-shirts" tabindex="0" role="button" loading="lazy"><figcaption class="label">Tees</figcaption></figure><figure><img class="shot zoom" src="lm-totes.jpg" width="1000" height="1067" alt="Cream Lost Pieces Weekend 26 tote bags with two water bottles" tabindex="0" role="button" loading="lazy"><figcaption class="label">Tote bags</figcaption></figure><figure><img class="shot zoom" src="lm-bottles.jpg" width="1000" height="1039" alt="Black and white Lost Pieces Weekend 26 water bottles" tabindex="0" role="button" loading="lazy"><figcaption class="label">Water bottles</figcaption></figure></div>
+</section>
+
+<section class="band cup" id="cup">
+  <p class="label">Matchday programme / Lost Pieces presents</p>
+  <h2 class="title slab">World Cup<br>Watch Party</h2>
+  <p class="lead">The Final, plus an LP pop-up shop. More than a screening: matchday branding, promotion, entertainment and community.</p>
+  <p class="label">Sunday, July 19, 2026 · Kickoff 3PM · Spain vs Argentina</p>
+  <p class="lead" style="margin-top:20px">My role: creative brainstorming, event planning and experience development.</p>
+  <div class="score"><b data-count="300">300</b><span>pulled up · open event</span></div>
+  <img class="flyer zoom" src="cup-flyer.jpg" width="1072" height="1600" alt="Lost Pieces watch party flyer for the World Cup final, Spain vs Argentina, July 19, with an LP pop-up shop" tabindex="0" role="button">
+  <p class="label" style="margin-top:48px">The Starting XI · tap a player</p>
+  <div class="pitch"><p class="line">Attack: the final</p><div class="row"><figure class="player"><img class="shot zoom" src="cup-cheer.jpg" width="1200" height="1578" alt="A woman in a Lost Pieces top waving a jersey while the room celebrates" tabindex="0" role="button"><figcaption><b>11</b>Cheer</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-final.jpg" width="1200" height="1600" alt="Guests packed into a lounge watching the World Cup final on a large screen" tabindex="0" role="button"><figcaption><b>9</b>Final</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-room.jpg" width="902" height="1600" alt="A standing-room crowd watching the match" tabindex="0" role="button"><figcaption><b>10</b>Full house</figcaption></figure></div><p class="line">Midfield: pop-up and overflow</p><div class="row"><figure class="player"><img class="shot zoom" src="cup-shop.jpg" width="1200" height="1600" alt="Guests browsing clothing at the Lost Pieces pop-up table" tabindex="0" role="button"><figcaption><b>8</b>Shop</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-merch.jpg" width="1200" height="1600" alt="A cup with a Lost Pieces watch party label, held over a table of clothing" tabindex="0" role="button"><figcaption><b>6</b>Merch</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-patio.jpg" width="1200" height="1600" alt="A crowded outdoor patio of guests in football jerseys" tabindex="0" role="button"><figcaption><b>7</b>Patio</figcaption></figure></div><p class="line">Defense: the fits</p><div class="row"><figure class="player"><img class="shot zoom" src="cup-fits.jpg" width="1200" height="1537" alt="Two guests in yellow football jerseys" tabindex="0" role="button"><figcaption><b>2</b>Fits</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-jerseys.jpg" width="900" height="1600" alt="Two women, both wearing Lost Pieces jerseys" tabindex="0" role="button"><figcaption><b>4</b>Jerseys</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-crew.jpg" width="900" height="1600" alt="Two men posing, one in a Lost Pieces shirt" tabindex="0" role="button"><figcaption><b>5</b>Crew</figcaption></figure><figure class="player"><img class="shot zoom" src="cup-vibes.jpg" width="900" height="1600" alt="A lively crowd outside, guests dancing" tabindex="0" role="button"><figcaption><b>3</b>Vibes</figcaption></figure></div><p class="line">In goal: load-in</p><div class="row"><figure class="player"><img class="shot zoom" src="cup-loadin.jpg" width="1200" height="1052" alt="A moving truck loaded with folding chairs, coolers, drinks, napkins and boxes" tabindex="0" role="button"><figcaption><b>1</b>Load-in</figcaption></figure></div></div>
+  <p class="label" style="margin-top:48px">Matchday film · feel the room</p>
+  <div class="film wcfilm"><video src="wc-film.mp4" poster="wc-film-still.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="Highlight video from the World Cup watch party: a packed room in football jerseys watching the match on screens and celebrating"></video><button type="button" class="sound" aria-pressed="false">🔊 Tap for sound</button></div>
+</section>
+
+<section class="band ccup" id="culturecup">
+  <div class="ccticker" aria-hidden="true"><div><span>★ Billed as the first celebrity soccer game in the DMV ★ Rooftop ★ Hi Lawn · Washington DC ★ Music · Culture · Food · Vibes </span><span>★ Billed as the first celebrity soccer game in the DMV ★ Rooftop ★ Hi Lawn · Washington DC ★ Music · Culture · Food · Vibes </span></div></div>
+  <p class="label">Media and Event Volunteer · September 2026</p>
+  <h2 class="title">Culture <em>Cup.</em></h2>
+  <p class="ccfirst">Billed as the DMV’s first celebrity soccer game</p>
+  <div class="ccpass" role="img" aria-label="Media pass: Muna Okeke, media and event team, Culture Cup"><i></i><small>Culture Cup · Access</small><b>Media &amp; Event</b><span>Muna Okeke</span></div>
+  <p class="lead">Rooftop turf, big names on the pitch, and a camera in my hand. It’s a once-a-year event and it was their show; I was on the media and event team, so this is my footage from the day. Follow <a href="https://www.instagram.com/culturecupofficial" target="_blank" rel="noopener">@culturecupofficial</a>.</p>
+  <p class="outcome"><b>Result</b> Footage from the DMV’s first celebrity soccer game, billed as such, on a Hi Lawn rooftop.</p>
+  <div class="film ccfilm"><video src="culturecup.mp4" poster="culturecup-poster.jpg" width="540" height="960" muted loop playsinline controls preload="metadata" aria-label="Video from Culture Cup: players warming up on the rooftop turf, a vendor table, a TV interview, fans under the tents and the winning team with medals"></video><button type="button" class="sound" aria-pressed="false">🔊 Tap for sound</button></div>
+  <p class="label ccnote">Filmed by me · event by Culture Cup</p>
+  <p class="label cchint">Pick a team · the captains on the flyer</p>
+  <div class="ccteams" role="group" aria-label="Pick a team">
+    <button type="button" data-t="Enzo" data-n="1">1</button><button type="button" data-t="Teni" data-n="2">2</button><button type="button" data-t="Ruger" data-n="3">3</button><button type="button" data-t="Ini Cash &amp; Lamii Wonder" data-n="4">4</button>
+  </div>
+  <p class="ccpick" aria-live="polite">Tap a team to meet its captain</p>
+  <img class="ccflyer" src="culturecup-flyer.jpg" width="1000" height="998" alt="Culture Cup flyer: Rooftop Soccer Tournament and Day Party, September 7, 2026, Hi Lawn, Washington DC, with team captains and DJs" loading="lazy">
+  <p class="label ccnote" style="margin:10px 0 28px">Event flyer · by Culture Cup</p>
+</section>
+
+<div class="owa">
+<section class="band opener" id="owambe" style="padding-bottom:48px">
+  <div class="bunting" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="label">Inter-house sports / grown-up edition</p>
+  <h2 class="brush">Owambe<br><span>Olympics</span></h2>
+  <p class="dek">Bringing back the energy of Nigerian inter-house sports, with a grown-up twist.</p>
+  <p class="label">Saturday, July 25, 2026 · 12–6PM · Maury Wills Field, DC · All-black sportswear</p>
+  <div class="score" style="margin-top:20px"><b data-count="100" data-suffix="+">100+</b><span>pulled up · open event</span></div>
+  <img class="flyer zoom" src="owa-poster.jpg" width="1200" height="1321" alt="Owambe Olympics poster: a referee shouting into a megaphone above hand-painted lettering, inter-house sports field day" tabindex="0" role="button" loading="lazy">
+  <p class="label" style="margin-top:32px">My role</p>
+  <p class="dek owarole">If you grew up in Nigeria, you know second-term inter-house sports was serious business. I curated and brought that nostalgia back to life. No school uniforms this time, just vibes, rivalry, and bragging rights.</p>
+</section>
+<img class="flyer wide zoom" src="owa-warmup.jpg" width="1600" height="876" alt="All the houses warming up on the field while referees lead" tabindex="0" role="button" loading="lazy">
+
+<section class="band light"><div class="facts">
+  <div><p class="label">The idea</p><p>Recreate the nostalgia of Nigerian inter-house sports in a modern social setting.</p></div>
+  <div><p class="label">The experience</p><p>Team houses, referees, games, medals, trophies and Nigerian culture.</p></div>
+</div></section>
+
+<section class="band">
+  <p class="quote">One house<br>will win.</p>
+  <p class="dek" style="text-align:center;margin:20px auto">Everyone else will have excuses.</p>
+  <p class="label" style="text-align:center;margin-top:32px">Pick your house · named after Nigerian snacks</p>
+  <div class="houses"><figure class="house" data-house="red"><img class="flyer zoom" src="owa-red.jpg" width="1000" height="1165" alt="The red house posing with medals, wearing red bandanas" tabindex="0" role="button" loading="lazy"><figcaption>Gala</figcaption></figure><figure class="house" data-house="blue"><img class="flyer zoom" src="owa-blue.jpg" width="1000" height="1453" alt="The blue house holding gold medals and mini trophies" tabindex="0" role="button" loading="lazy"><figcaption>Baba Blue ♛ Champions</figcaption></figure><figure class="house" data-house="yellow"><img class="flyer zoom" src="owa-yellow.jpg" width="1000" height="991" alt="The yellow house in bibs wearing medals" tabindex="0" role="button" loading="lazy"><figcaption>Lemon Plus</figcaption></figure><figure class="house" data-house="green"><img class="flyer zoom" src="owa-green.jpg" width="1200" height="1363" alt="Two players in bright green bibs on the field" tabindex="0" role="button" loading="lazy"><figcaption>Bobo</figcaption></figure></div>
+</section>
+
+<div class="tape" aria-hidden="true"></div>
+<section class="band track">
+  <p class="label">The track</p>
+  <h3 class="brush small">On your marks</h3>
+  <div class="lanes">
+    <div class="lane-row" data-name="Baba Blue" style="--h:#1F63C6"><span>Baba Blue</span><div class="run"><i></i></div></div>
+    <div class="lane-row" data-name="Lemon Plus" style="--h:#F2C417"><span>Lemon Plus</span><div class="run"><i></i></div></div>
+    <div class="lane-row" data-name="Gala" style="--h:#C8202F"><span>Gala</span><div class="run"><i></i></div></div>
+    <div class="lane-row" data-name="Bobo" style="--h:#B6EC2A"><span>Bobo</span><div class="run"><i></i></div></div>
+  </div>
+  <button type="button" class="whistle">Blow the whistle</button>
+  <p class="call" aria-live="polite">Just for fun: anyone can win. Blow the whistle.</p>
+  <p class="label" style="margin-top:40px">Final standings</p>
+  <ol class="podium">
+    <li style="--h:#1F63C6;--t:#fff"><span class="crown" aria-hidden="true">♛</span><b>1st</b>Baba Blue</li>
+    <li style="--h:#C8202F;--t:#fff"><b>2nd</b>Gala</li>
+    <li style="--h:#F2C417;--t:#141414"><b>3rd</b>Lemon Plus</li>
+    <li style="--h:#B6EC2A;--t:#141414"><b>4th</b>Bobo</li>
+  </ol>
+</section>
+<div class="tape" aria-hidden="true"></div>
+
+<section class="band light">
+  <p class="label">The games</p>
+  <ul class="games"><li>100m Dash</li><li>Egg Race</li><li>4×1 Mixed Relay</li><li>Fill the Basket</li><li>Wheelbarrow Race</li><li>3-Legged Race</li><li>Sack Race</li><li>Soccer with a Twist</li><li>Flag Football</li><li>Tug of War</li></ul>
+  <p class="label" style="margin-top:48px">On the field · swipe, or tap to enlarge</p>
+  <div class="bibs" tabindex="0" aria-label="Field day photos, swipe sideways"><figure class="bib" style="--h:#1F63C6;--t:#fff"><figcaption><b>01</b><span>On your marks</span></figcaption><img class="shot zoom" src="owa-line.jpg" width="1200" height="1016" alt="All the houses lined up across the field" tabindex="0" role="button" loading="lazy"></figure><figure class="bib" style="--h:#C8202F;--t:#fff"><figcaption><b>02</b><span>Photo finish</span></figcaption><img class="shot zoom" src="owa-finish.jpg" width="1200" height="1075" alt="Runners crossing the finish tape on the track" tabindex="0" role="button" loading="lazy"></figure><figure class="bib" style="--h:#F2C417;--t:#141414"><figcaption><b>03</b><span>Tug of war</span></figcaption><img class="shot zoom" src="owa-tug.jpg" width="1200" height="897" alt="Two teams pulling in a tug of war while others watch" tabindex="0" role="button" loading="lazy"></figure><figure class="bib" style="--h:#B6EC2A;--t:#141414"><figcaption><b>04</b><span>Victory dance</span></figcaption><img class="shot zoom" src="owa-cheer.jpg" width="1200" height="1161" alt="The yellow house celebrating together on the field" tabindex="0" role="button" loading="lazy"></figure></div>
+  <div class="bibnav"><button type="button" data-go="-1" aria-label="Previous photo">←</button><span aria-live="polite">1 / 4</span><button type="button" data-go="1" aria-label="Next photo">→</button></div>
+</section>
+
+<section class="band">
+  <p class="label">Motion</p>
+  <p class="label" style="margin-top:48px">Highlight film · press play on the games</p>
+  <div class="film owafilm"><video src="owa-film.mp4" poster="owa-film-still.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="Highlight video from Owambe Olympics: warm-ups, referee, relay, sack race and tug of war with teams in coloured bibs"></video><button type="button" class="sound" aria-pressed="false">🔊 Tap for sound</button></div>
+</section>
+
+</div>
+
+<section class="band lp" id="lp">
+  <p class="label">Lost Pieces / LP Weekend</p>
+  <h2 class="title mono">Beyond the garment</h2>
+  <p class="lead">A clothing and lifestyle brand I collaborate with. LP Weekend took it beyond clothing with Pilates, soccer and a beach day.</p>
+  <p class="outcome"><b>Result</b> LP Weekend ran three days: Pilates, a 7v7 soccer tournament and a beach day, with 161 at the Community Cup.</p>
+  <p class="lead">My role: Creative and Brand Collaborator. I help with clothing ideas, marketing, pop-ups and more. For LP Weekend I planned the field day activities and organized the Pilates classes.</p>
+  <p class="label" style="margin-top:32px">The weekend pass · August 21–23, 2026</p>
+  <div class="weekend"><div class="day pil" data-tab="Fri 21">
+    <h3>Mat Pilates After Dark</h3>
+    <p class="label">Friday, August 21 · 8–9PM · Baltimore, MD</p>
+    <p class="lead" style="margin-top:14px">Bring your own mat, with a limited exclusive set available on site.</p>
+    <p class="exclusive">Exclusive · Girls only</p>
+    <img class="flyer zoom" src="lp-pilates.jpg" width="1000" height="1586" alt="LP Pilates class flyer in white script over a warm studio photo" tabindex="0" role="button" loading="lazy">
+    <p class="label" style="margin-top:28px">Move through the class</p>
+    <div class="shots flow"><img class="shot zoom" src="mp-welcome.jpg" width="1100" height="1188" alt="LP Mat Pilates welcome sign on an easel beside a rack of Lost Pieces apparel" data-step="Welcome" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="mp-bridge.jpg" width="1100" height="1100" alt="A mirrored studio filled with women on mats holding a bridge" data-step="Bridge" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="mp-hold.jpg" width="1100" height="1086" alt="The class in a single-leg bridge" data-step="Hold" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="mp-lift.jpg" width="1100" height="851" alt="Legs raised in unison across the studio" data-step="Lift" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="mp-side.jpg" width="1100" height="1100" alt="Women lying on their sides on mats during the side series" data-step="Side series" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="mp-room.jpg" width="1100" height="1041" alt="A wide view of the full room following along" data-step="Full room" tabindex="0" role="button" loading="lazy"></div>
+    <p class="label" style="margin-top:14px">Personalized merch by @domcurated</p>
+    <p class="label" style="margin-top:36px">Class film · after dark, on the mat</p>
+    <div class="film plfilm"><video src="pl-film.mp4" poster="pl-film-still.jpg" width="576" height="1024" muted loop playsinline controls preload="metadata" aria-label="Highlight video from LP Mat Pilates After Dark: the welcome sign, guests arriving, a full studio of women on mats and a group photo"></video><button type="button" class="sound" aria-pressed="false">🔊 Tap for sound</button></div>
+  </div><div class="day com" data-tab="Sat 22">
+    <h3>Community Cup ’26</h3>
+    <p class="label">Saturday, August 22 · 2–8PM · Potomac, MD</p>
+    <p class="lead" style="margin-top:14px">A 7v7 soccer tournament: 6 teams, 1 champion. “More than a game. It’s ours.”</p>
+    <div class="score"><b data-count="161">161</b><span>people went</span></div>
+    <img class="flyer zoom" src="lp-cup.jpg" width="1000" height="999" alt="Community Cup 2026 flyer styled as an old television showing a stadium" tabindex="0" role="button" loading="lazy">
+    <p class="label" style="margin-top:28px">Match replay · change the channel</p>
+    <div class="match"><div class="shots phase" data-tab="Set up"><img class="shot zoom" src="cc-setup.jpg" width="1100" height="900" alt="Unboxing the equipment on the empty field" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-huddle.jpg" width="1100" height="1076" alt="Captains gathered in a circle for the briefing" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-ref.jpg" width="1100" height="1213" alt="The referee and a coach laughing it out on the sideline" tabindex="0" role="button" loading="lazy"></div><div class="shots phase" data-tab="Tactics"><img class="shot zoom" src="cc-coach.jpg" width="1022" height="1400" alt="A coach studying a magnetic tactics board" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-board.jpg" width="1100" height="1174" alt="A team around a whiteboard by the bleachers" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-talk.jpg" width="1100" height="865" alt="Two players talking it through on the pitch" tabindex="0" role="button" loading="lazy"></div><div class="shots phase" data-tab="Kick-off"><img class="shot zoom" src="cc-duel.jpg" width="1100" height="1056" alt="Two players racing for the ball" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-run.jpg" width="1100" height="958" alt="Players running toward goal" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-shape.jpg" width="1100" height="1027" alt="Both teams spread across the pitch" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-mark.jpg" width="1100" height="836" alt="A player marking an opponent" tabindex="0" role="button" loading="lazy"></div><div class="shots phase" data-tab="Squads"><img class="shot zoom" src="cc-squad.jpg" width="1100" height="1173" alt="The Lost Pieces team posing in green striped jerseys" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="cc-yellow.jpg" width="1100" height="733" alt="A team in yellow being photographed in front of the goal" tabindex="0" role="button" loading="lazy"></div></div>
+    <div class="champ shots"><p class="label">Full time · the silverware</p><div class="cup"><img class="shot zoom" src="cc-trophy.jpg" width="914" height="1300" alt="Bronze football trophy engraved LP Community Cup ’26 Champions, For the Community" tabindex="0" role="button" loading="lazy"></div><button type="button" class="lift">🏆 Lift the trophy</button><div class="medals"><img class="shot zoom" src="cc-medals.jpg" width="1000" height="1045" alt="Gold and silver Lost Pieces Community Cup ’26 medals on red, white and blue ribbons" tabindex="0" role="button" loading="lazy"></div></div>
+    <p class="label" style="margin-top:36px">Highlight film · turn your phone sideways</p>
+    <div class="film cupfilm"><video src="cc-match.mp4" poster="cc-film-still.jpg" width="1280" height="720" muted loop playsinline controls preload="metadata" aria-label="LP Community Cup 26 highlight video: teams posing, match action, the referee showing a red card and players celebrating"></video><button type="button" class="sound" aria-pressed="false">🔊 Tap for sound</button></div>
+  </div><div class="day bea" data-tab="Sun 23">
+    <h3>Beach Day</h3>
+    <p class="label">Sunday, August 23</p>
+    <p class="lead" style="margin-top:14px">Volleyball, water games, good music and good people. Sun, sand, community.</p>
+    <p class="exclusive">Exclusive · LP holders only</p>
+    <img class="flyer zoom" src="lp-beach.jpg" width="1000" height="1500" alt="Lost Pieces Beach Day flyer showing friends playing on a beach" tabindex="0" role="button" loading="lazy">
+  </div></div>
+  <p class="label" style="margin-top:40px">The weekend merch · tap a tag</p>
+  <div class="merch shots"><img class="shot zoom" src="lm-all.jpg" width="1000" height="1045" alt="Lost Pieces Weekend 26 tote bags, black tee and water bottles" data-tag="The kit" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="lm-tees.jpg" width="1000" height="1141" alt="Black Lost Pieces Weekend 26 T-shirts" data-tag="Tees" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="lm-totes.jpg" width="1000" height="1067" alt="Cream Lost Pieces Weekend 26 tote bags with two water bottles" data-tag="Totes" tabindex="0" role="button" loading="lazy"><img class="shot zoom" src="lm-bottles.jpg" width="1000" height="1039" alt="Black and white Lost Pieces Weekend 26 water bottles" data-tag="Bottles" tabindex="0" role="button" loading="lazy"></div>
+</section>
+<section class="band hike" id="hike">
+  <div class="naija" aria-hidden="true"><i></i><i></i><i></i></div>
+  <p class="label">Moonskii × Lost Pieces present / Independence Weekend '26</p>
+  <h2 class="title wide">The Naija<br>Route</h2>
+  <p class="lead">A Nigerian music time-capsule hike: hike, sing along and move through the eras.</p>
+  <p class="label">Saturday, October 3, 2026 · 9AM · Great Falls, Potomac, MD</p>
+  <img class="flyer zoom" src="naija-route.jpg" width="900" height="1133" alt="Event flyer for The Naija Route: four hikers with motion-blurred faces in front of a waterfall, with the date, location and Gatorade as hydration partner" tabindex="0" role="button">
+  <p class="label" style="margin-top:12px">Event flyer · Hydration partner: Gatorade</p>
+  <p class="label" style="margin-top:40px">The trail was the timeline · tap to walk it</p>
+  <ol class="trail">
+    <li><b>2000s</b><span>The nostalgia that starts the walk.</span> <a href="https://www.youtube.com/results?search_query=2Face+Idibia+African+Queen+official" target="_blank" rel="noopener" style="color:inherit">Era pick: “African Queen” by 2Face Idibia</a></li>
+    <li><b>2010s</b><span>Keep climbing, keep singing.</span> <a href="https://www.youtube.com/results?search_query=Davido+Fall+official" target="_blank" rel="noopener" style="color:inherit">Era pick: “Fall” by Davido</a></li>
+    <li><b>2020s</b><span>Into the new wave.</span> <a href="https://www.youtube.com/results?search_query=Rema+Calm+Down+official" target="_blank" rel="noopener" style="color:inherit">Era pick: “Calm Down” by Rema</a></li>
+    <li><b>Now</b><span>The sound of today.</span> <a href="https://www.youtube.com/results?search_query=Mavo+Find+My+Babe+official" target="_blank" rel="noopener" style="color:inherit">Era pick: “Find My Babe” by Mavo</a></li>
+  </ol>
+  <p class="label" style="margin-top:48px">The turnout · tap to enlarge</p>
+  <div class="shots"><figure><img class="shot zoom" src="hike-meetup.jpg" width="1320" height="1464" alt="A large group with umbrellas gathered on the grass under trees before the hike" tabindex="0" role="button" loading="lazy"><figcaption class="label">The meet-up, rain and all</figcaption></figure><figure><img class="shot zoom" src="hike-rocks.jpg" width="1224" height="1600" alt="A big crowd of hikers gathered on the sand between the rocks and the water" tabindex="0" role="button" loading="lazy"><figcaption class="label">Gathered at the water</figcaption></figure><figure><img class="shot zoom" src="hike-crowd.jpg" width="1251" height="1600" alt="Hikers standing close together on the trail, watching and smiling" tabindex="0" role="button" loading="lazy"><figcaption class="label">The crowd</figcaption></figure><figure><img class="shot zoom" src="hike-river.jpg" width="1275" height="1600" alt="Hikers taking in the river view from the rocky shore, one holding up a phone" tabindex="0" role="button" loading="lazy"><figcaption class="label">Along the river</figcaption></figure></div>
+  <p class="label" style="margin-top:48px">On the trail · rain and all</p>
+  <div class="film"><video src="hike-trail.mp4" poster="hike-poster.jpg" width="720" height="1280" muted loop playsinline controls preload="metadata" aria-label="Video from the hike: the group in rain jackets walking the trail, climbing the rocks at Great Falls and crossing a bridge"></video><button type="button" class="sound" aria-pressed="false">🔊 Tap for sound</button></div>
+</section>
+
+<section class="band jkj" id="goslow">
+  <p class="propbadge"><b>Proposed concept</b> · An idea for Je Ka Jo. Not a past event, not yet produced.</p>
+  <p class="label">Made for Je Ka Jo</p>
+  <div class="stoplight" aria-hidden="true"><i></i><i></i><i></i></div>
+  <h2 class="title wide neon">Go-Slow<br>After Dark</h2>
+  <p class="lead">The best party you've ever been stuck in: a Lagos traffic jam, reimagined for the night.</p>
+  <p class="label">The invitation</p>
+  <div class="ticket">
+    <div class="head"><span>Traffic ticket</span><span>Je Ka Jo concept</span></div>
+    <p class="charge">You are charged with <em>being outside.</em></p>
+    <dl>
+      <div><dt>Offence</dt><dd>Moving too fast to enjoy the night</dd></div>
+      <div><dt>Location</dt><dd>To be announced</dd></div>
+      <div><dt>Date + time</dt><dd>After dark, date to be announced</dd></div>
+      <div><dt>Dress code</dt><dd>Black + one reflective color</dd></div>
+      <div><dt>Penalty</dt><dd>One night in the go-slow</dd></div>
+    </dl>
+    <p class="stamp">No excuses.<br>Just show up.</p>
+  </div>
+  <div class="lane"></div>
+  <p class="label">One room, three corners · tap a corner</p>
+  <div class="room">
+    <button type="button" class="zone amber" data-zone="amber" aria-pressed="false"><b>Amber</b>The Junction</button>
+    <button type="button" class="zone green" data-zone="green" aria-pressed="false"><b>Green</b>The Expressway</button>
+    <div class="zebra" aria-hidden="true"></div>
+    <button type="button" class="zone red" data-zone="red" aria-pressed="false"><b>Red</b>The Hold-Up</button>
+    <div class="door">Entrance<br>toll gate</div>
+  </div>
+  <p class="label" style="margin-top:12px">Concept layout, to adapt to the venue</p>
+  <div class="signals">
+    <div style="--c:#E32636"><i></i><p><b>Red: The Hold-Up.</b> Arrive and chill. Bus bench lounge and night hawkers with plantain chips, puff puff and cold drinks.</p></div>
+    <div style="--c:#FFB000"><i></i><p><b>Amber: The Junction.</b> Play and create. Yellow bus photo spot, games and a number plate merch stand.</p></div>
+    <div style="--c:#18C463"><i></i><p><b>Green: The Expressway.</b> DJ and dance floor. Horns sound, the floor opens and everyone gets the big flash photo.</p></div>
+  </div>
+  <p class="lead" style="margin-top:20px">The zebra crossing runway links all three corners.</p>
+  <div class="lane"></div>
+  <div class="plan">
+    <div><p class="label">Decor</p><p>Tail-light entrance, glowing toll gate, hanging road signs and lane lines across the floor.</p></div>
+    <div><p class="label">Dress code</p><p>Black with one reflective or road-sign color.</p></div>
+    <div><p class="label">Merch</p><p>Reflective tees and totes, glow wristbands, custom number plates.</p></div>
+    <div><p class="label">The film shot</p><p>One flash, and every reflective detail lights up at once.</p></div>
+  </div>
+</section>
+
+<section class="band why" id="why">
+  <p class="label">Why Je Ka Jo</p>
+  <h2 class="title">Why <em>you.</em></h2>
+  <div class="trio" role="group" aria-label="Tap a word to read why">
+    <button type="button" aria-pressed="false" data-i="0" style="--c:#E4452A">Je</button>
+    <button type="button" aria-pressed="false" data-i="1" style="--c:#F5AE1B">Ka</button>
+    <button type="button" aria-pressed="false" data-i="2" style="--c:#08906A">Jo</button>
+  </div>
+  <div class="jkjcard" aria-live="polite"><b>Tap a word</b><span>Three reasons, one for each part of the name.</span></div>
+  <p class="whynote">The Go-Slow concept above is a proposal, an idea of what we could build together, not a past event.</p>
+</section>
+
+<section class="band meet" id="meet">
+  <p class="label">Meet the founder</p>
+  <h2 class="title serif">Meet <em>Me.</em></h2>
+  <p class="lead">I’m Muna Okeke, a Nigerian creative and the founder and owner of DOMCURATED. I bring ideas to life through concept, planning, custom merch and decor.</p>
+  <div class="meetphoto">
+    <button type="button" class="coverstage" aria-label="Next photo">
+      <img class="on" src="cover-1b.jpg" width="1200" height="1600" alt="Muna Okeke in a navy pinstripe suit, arms crossed">
+      <img src="cover-2.jpg" width="1200" height="1600" alt="Muna Okeke in a red jacket, seated with a drink and a phone">
+      <span class="swaphint">Tap to change the look</span>
+    </button>
+    <div class="coverkeys" role="group" aria-label="Choose a photo">
+      <button type="button" aria-pressed="true">Look 01</button><button type="button" aria-pressed="false">Look 02</button>
+    </div>
+  </div>
+  <p class="label">Fun facts · tap to reveal</p>
+  <div class="facts25"><button type="button" class="fact" aria-expanded="false"><b>Where am I from?</b><span hidden>I’m Nigerian, born in America and raised between Lagos and the States, going back and forth.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>Who’s on repeat?</b><span hidden>Future and Davido. Atlanta energy meets Naija pride, which is basically my whole event taste.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>In the kitchen?</b><span hidden>Cooking is another creative outlet for me. The kitchen is just a different studio.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>Hidden talent?</b><span hidden>I play the trumpet, saxophone, clarinet and tuba. Clearly, one instrument wasn’t enough.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>What can’t I plan an event without?</b><span hidden>At least three random ideas that have absolutely no business being together. Somehow, by the end of the night, they become one solid concept.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>When do the ideas hit?</b><span hidden>Around 3am. The early hours are when they come together and I start mixing different ideas and concepts.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>Off the clock?</b><span hidden>Catching flights, hitting hiking trails, exploring new cities and finding good food along the way. Lagos remains undefeated for its culture, nightlife and energy.</span><i aria-hidden="true">+</i></button><button type="button" class="fact" aria-expanded="false"><b>Who inspires me?</b><span hidden>I’m surrounded by solid people. My friends and family are the inspiration behind a lot of what I create. Good company deserves great experiences, and I enjoy making those happen.</span><i aria-hidden="true">+</i></button></div>
+</section>
+
+<footer class="band light">
+  <h2 class="heavy">Until the<br>next idea</h2>
+  <p class="lead" style="margin:28px auto 0;max-width:30ch">Let’s build the next Je Ka Jo night together.</p>
+  <a class="hire" href="mailto:jekajoglobal@gmail.com?subject=Creative%20Director%20Application%20%E2%80%94%20Muna%20Okeke&amp;cc=munaokeke02@gmail.com">Hire me · Creative Director</a>
+  <p class="serif" style="font-size:34px;margin-top:32px"><em>Muna Okeke</em></p>
+  <p class="label" style="margin-top:20px;line-height:3;overflow-wrap:anywhere">Email: <a href="mailto:munaokeke02@gmail.com" style="color:inherit">munaokeke02@gmail.com</a><br>Phone: <a href="tel:+12402673827" style="color:inherit">(240) 267-3827</a><br>Instagram: <a href="https://www.instagram.com/munaokeke?jplx=MXNmbjc5NGNmenJ3Zg%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" style="color:inherit">@munaokeke</a><br>DOMCURATED: <a href="https://www.instagram.com/domcurated?lqvp=ZWFranphbjEyM2xq&amp;utm_source=qr" target="_blank" rel="noopener" style="color:inherit">@domcurated</a><br>Pinterest: <a href="https://www.pinterest.com/withmoonskii" target="_blank" rel="noopener" style="color:inherit">withmoonskii</a></p>
+</footer>
+
+<dialog id="box"><div class="ph"><b id="cap"></b></div><form method="dialog"><button>Close</button></form></dialog>
+<script>
+const box=document.getElementById('box'),cap=document.getElementById('cap');
+document.querySelectorAll('.frame').forEach(f=>f.addEventListener('click',()=>{cap.textContent=f.querySelector('b').textContent;box.showModal()}));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const m=document.querySelector('[data-grow]');
+  addEventListener('scroll',()=>{m.style.letterSpacing=(-0.04+Math.min(scrollY,400)/400*0.03)+'em'},{passive:true});
+}
+</script>
+<div class="bar" aria-hidden="true"></div>
+<script>
+(()=>{
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const bar=document.querySelector('.bar');
+const prog=()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.transform='scaleX('+(h>0?scrollY/h:0)+')'};
+addEventListener('scroll',prog,{passive:true});prog();
+
+// tap any photo to enlarge
+document.querySelectorAll('.grid .ph,.ph.full').forEach(el=>{
+  el.classList.add('zoom');el.tabIndex=0;el.setAttribute('role','button');
+  const open=()=>{cap.textContent=el.querySelector('b').textContent;box.showModal()};
+  el.addEventListener('click',open);
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+});
+
+// real images open full size
+const big=new Image();big.style.cssText='display:none;width:100%;height:auto;max-height:75vh;object-fit:contain';
+box.prepend(big);
+const slot=box.querySelector('.ph');
+let gallery=[],current=-1;
+const flip=document.createElement('div');flip.className='flip';flip.hidden=true;
+flip.innerHTML='<button type="button" data-step="-1">← Previous</button><button type="button" data-step="1">Next →</button>';
+box.querySelector('form').before(flip);
+flip.addEventListener('click',e=>{
+  const step=Number(e.target.dataset.step);if(!step)return;
+  current=(current+step+gallery.length)%gallery.length;
+  big.src=gallery[current].getAttribute('src');big.alt=gallery[current].alt;
+});
+document.querySelectorAll('.flyer,.shot').forEach(img=>{
+  const show=()=>{big.src=img.getAttribute('src');big.alt=img.alt;big.style.display='block';slot.style.display='none';box.showModal()};
+  img.addEventListener('click',()=>{gallery=img.matches('.shot')?[...img.closest('.shots,.pitch,.bibs').querySelectorAll('.shot')]:[];current=gallery.indexOf(img);flip.hidden=gallery.length<2;show()});
+  img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();img.click()}});
+});
+box.addEventListener('close',()=>{big.style.display='none';slot.style.display='';flip.hidden=true});
+
+// each headcount rolls up when it comes into view
+if(!calm&&'IntersectionObserver' in window)document.querySelectorAll('[data-count]').forEach(count=>{
+  const end=Number(count.dataset.count),suffix=count.dataset.suffix||'';
+  count.textContent='0'+suffix;
+  const co=new IntersectionObserver(e=>{
+    if(!e[0].isIntersecting)return;co.disconnect();
+    const t0=performance.now();
+    const step=t=>{const k=Math.max(0,Math.min(1,(t-t0)/1400));count.textContent=Math.round(end*k)+suffix;if(k<1)requestAnimationFrame(step)};
+    requestAnimationFrame(step);
+  },{threshold:.6});
+  co.observe(count);
+});
+
+// Owambe: just-for-fun house race, a new finishing order every run
+const lanes=[...document.querySelectorAll('.lane-row')],whistle=document.querySelector('.whistle'),call=document.querySelector('.call');
+const shuffle=list=>{for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list};
+let champion=-1;
+whistle.addEventListener('click',()=>{
+  whistle.disabled=true;call.textContent='And they are off!';
+  // never the same winner twice in a row
+  let order=shuffle(lanes.map((l,i)=>i));
+  if(order[0]===champion)order.push(order.shift());
+  const first=champion=order[0],times=lanes.map((l,i)=>[1900,2300,2650,3000][order.indexOf(i)]);
+  lanes.forEach((l,i)=>{
+    l.classList.remove('won');
+    const dot=l.querySelector('i'),end=l.querySelector('.run').clientWidth-30;
+    dot.getAnimations&&dot.getAnimations().forEach(a=>a.cancel());
+    dot.style.left=end+'px';
+    if(!calm&&dot.animate)dot.animate([{left:'0px'},{left:end*(.2+Math.random()*.5)+'px',offset:.5},{left:end+'px'}],{duration:times[i],easing:'ease-in-out'});
+  });
+  setTimeout(()=>{
+    lanes[first].classList.add('won');
+    const names=order.map(i=>lanes[i].dataset.name);
+    call.textContent=names[0]+' takes it! Then '+names[1]+', '+names[2]+' and '+names[3]+'.';
+    whistle.disabled=false;whistle.textContent='Run it back';
+  },calm?0:3100);
+});
+
+// Owambe: race bib cards
+const rail=document.querySelector('.bibs'),bibCards=[...rail.children],where=document.querySelector('.bibnav span');
+const here=()=>{
+  if(rail.scrollLeft>=rail.scrollWidth-rail.clientWidth-4)return bibCards.length-1;
+  return bibCards.reduce((best,c,i)=>Math.abs(c.offsetLeft-bibCards[0].offsetLeft-rail.scrollLeft)<Math.abs(bibCards[best].offsetLeft-bibCards[0].offsetLeft-rail.scrollLeft)?i:best,0);
+};
+rail.addEventListener('scroll',()=>{where.textContent=(here()+1)+' / '+bibCards.length},{passive:true});
+document.querySelectorAll('.bibnav button').forEach(b=>b.addEventListener('click',()=>{
+  const i=(here()+Number(b.dataset.go)+bibCards.length)%bibCards.length;
+  rail.scrollTo({left:bibCards[i].offsetLeft-bibCards[0].offsetLeft,behavior:calm?'instant':'smooth'});
+}));
+
+// Owambe: pick your house
+const grid=document.querySelector('.houses'),picks=document.createElement('div');picks.className='picks';
+picks.innerHTML=[...grid.children].map(h=>'<button type="button" aria-pressed="false" data-house="'+h.dataset.house+'">'+h.querySelector('figcaption').textContent.replace(' ♛ Champions','')+'</button>').join('');
+grid.before(picks);
+picks.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const on=b.getAttribute('aria-pressed')!=='true';
+  [...picks.children].forEach(o=>o.setAttribute('aria-pressed',String(on&&o===b)));
+  grid.classList.toggle('picked',on);
+  [...grid.children].forEach(h=>h.classList.toggle('mine',on&&h.dataset.house===b.dataset.house));
+});
+
+{
+// Community Cup: TV replay + penalty kick
+const match=document.querySelector('.match'),phases=[...match.children],shots=[...match.querySelectorAll('img')];
+const make=(tag,cls,html)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html||'';return e};
+const channels=make('div','phases',phases.map(p=>'<button type="button" aria-pressed="false">'+p.dataset.tab+'</button>').join(''));
+const tv=make('div','tv'),time=make('div','time','<i></i>'),remote=make('div','remote','<button type="button" data-step="-1" aria-label="Previous photo">←</button><button type="button" data-play></button><button type="button" data-step="1" aria-label="Next photo">→</button>');
+const bug=make('div','bug','<b></b><i></i>'),third=make('p','third');
+match.before(channels,tv);tv.append(match,time,remote);match.append(bug,third);
+const playBtn=remote.querySelector('[data-play]');
+let at=0,playing=!calm,seen=false,timer,run;
+const show=(i,dir=1)=>{
+  at=(i+shots.length)%shots.length;
+  const img=shots[at],ph=img.parentElement,n=phases.indexOf(ph);
+  phases.forEach(p=>p.hidden=p!==ph);
+  shots.forEach(s=>s.hidden=s!==img);
+  shots[(at+1)%shots.length].loading='eager';
+  [...channels.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+  bug.firstChild.textContent='CC26 · '+ph.dataset.tab;
+  bug.lastChild.textContent=Math.round(at/(shots.length-1)*90)+'\u2019';
+  third.textContent=img.alt;
+  if(!calm&&img.animate){
+    img.animate([{opacity:0,transform:'translateX('+dir*60+'px) scale(1.08)'},{opacity:1,transform:'none'}],{duration:450,easing:'ease-out'});
+    third.animate([{transform:'translateX(-110%)'},{transform:'none'}],{duration:500,delay:200,easing:'ease-out',fill:'backwards'});
+  }
+  schedule();
+};
+const schedule=()=>{
+  clearTimeout(timer);if(run)run.cancel();
+  playBtn.textContent=playing?'❚❚ Pause':'▶ Play';
+  if(!playing||!seen)return;
+  if(!calm&&time.firstChild.animate)run=time.firstChild.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:3200,fill:'forwards'});
+  timer=setTimeout(()=>document.querySelector('#box').open?schedule():show(at+1),3200);
+};
+playBtn.addEventListener('click',()=>{playing=!playing;schedule()});
+remote.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>show(at+Number(b.dataset.step),Number(b.dataset.step))));
+[...channels.children].forEach((b,k)=>b.addEventListener('click',()=>show(shots.indexOf(phases[k].firstElementChild))));
+let x0=null,swiped=false;
+shots.forEach(i=>i.draggable=false);
+match.addEventListener('pointerdown',e=>{x0=e.clientX;swiped=false});
+match.addEventListener('pointerup',e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40){swiped=true;const d=e.clientX<x0?1:-1;show(at+d,d)}x0=null});
+match.addEventListener('click',e=>{if(swiped){e.stopPropagation();swiped=false}},true);
+show(0);
+if(window.IntersectionObserver)new IntersectionObserver(es=>{seen=es[0].isIntersecting;schedule()},{threshold:.4}).observe(match);
+
+const pen=make('div','pen','<p class="label">Your turn · take a penalty</p><div class="net" aria-hidden="true"><div class="mouth"></div><div class="keeper"></div><span class="ball">⚽</span><div class="shout"></div></div><div class="aim"><button type="button">Left</button><button type="button">Middle</button><button type="button">Right</button></div><p class="label" style="margin-top:12px" aria-live="polite">Pick a corner</p>');
+tv.after(pen);
+const net=pen.querySelector('.net'),keeper=pen.querySelector('.keeper'),ball=pen.querySelector('.ball'),shout=pen.querySelector('.shout'),tally=pen.querySelector('[aria-live]'),aims=[...pen.querySelectorAll('.aim button')];
+let goals=0,taken=0;
+aims.forEach((b,side)=>b.addEventListener('click',()=>{
+  aims.forEach(a=>a.disabled=true);
+  const dive=Math.floor(Math.random()*3),w=net.clientWidth*.3,goal=dive!==side;
+  ball.style.transform='translate('+(side-1)*w+'px,-100px) rotate(540deg) scale(.8)';
+  keeper.style.transform='translateX('+(dive-1)*w+'px) rotate('+(dive-1)*65+'deg)';
+  taken++;if(goal)goals++;
+  setTimeout(()=>{
+    shout.textContent=goal?'Goal!':'Saved!';
+    tally.textContent=(goal?'Goal! ':'Saved! ')+goals+' scored from '+taken;
+    if(!calm&&shout.animate){
+      shout.animate([{transform:'scale(.2)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:450});
+      if(goal)for(let i=0;i<36;i++){const c=make('i','confetti');c.style.left=Math.random()*100+'%';c.style.background=['#D8C94A','#fff','#2f9e55','#ff4f9a'][i%4];net.append(c);
+        c.animate([{transform:'translateY(-20px)'},{transform:'translate('+(Math.random()*60-30)+'px,210px) rotate('+Math.random()*720+'deg)'}],{duration:900+Math.random()*600,fill:'forwards'}).onfinish=()=>c.remove();}
+    }
+  },400);
+  setTimeout(()=>{ball.style.transform=keeper.style.transform='';shout.textContent='';aims.forEach(a=>a.disabled=false)},1900);
+}));
+}
+
+// Mat Pilates: one pose at a time
+{
+const flow=document.querySelector('.flow'),poses=[...flow.children],nav=document.createElement('div');nav.className='flownav';
+nav.innerHTML='<button type="button" aria-label="Previous pose">←</button><p aria-live="polite"></p><button type="button" aria-label="Next pose">→</button>';
+flow.after(nav);
+let at=0;
+let pose=i=>{
+  at=(i+poses.length)%poses.length;
+  poses.forEach((p,n)=>p.hidden=n!==at);
+  nav.querySelector('p').innerHTML=poses[at].dataset.step+'<small>'+(at+1)+' / '+poses.length+'</small>';
+};
+nav.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>pose(at+(i?1:-1))));
+
+// pick a mat, and it unrolls onto that pose
+const mats=document.createElement('div');mats.className='mats';
+mats.innerHTML=poses.map((p,i)=>'<button type="button" aria-label="'+p.dataset.step+' mat" aria-pressed="false" style="--m:'+['#F2B8C6','#6B3A7D','#1d1d1f','#2F5DA8','#E5488A','#B9CDA8'][i]+'"></button>').join('');
+nav.after(mats);
+const base=pose;
+pose=i=>{
+  base(i);
+  [...mats.children].forEach((m,n)=>m.setAttribute('aria-pressed',String(n===at)));
+  if(!calm&&flow.animate)poses[at].animate([{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0 0 0)'}],{duration:700,easing:'ease-in-out'});
+};
+[...mats.children].forEach((m,i)=>m.addEventListener('click',()=>pose(i)));
+pose(0);
+
+// After Dark light switch
+const room=flow.closest('.day'),lights=document.createElement('button');lights.type='button';lights.className='lights';
+lights.setAttribute('aria-pressed','false');lights.innerHTML='<i></i>After Dark mode';
+flow.previousElementSibling.before(lights);
+lights.addEventListener('click',()=>lights.setAttribute('aria-pressed',String(room.classList.toggle('dim'))));
+
+// hold the pose: 12 seconds, breathing in and out every 3
+const breathe=document.createElement('div');breathe.className='breathe';
+breathe.innerHTML='<p class="label">Your turn · hold the bridge</p><button type="button"><i></i><span aria-live="polite">Tap to<br>start</span></button>';
+mats.nextElementSibling.after(breathe);
+const orb=breathe.querySelector('button'),word=orb.querySelector('span');
+let tick,left=0;
+const rest=text=>{clearInterval(tick);tick=null;orb.classList.remove('in');word.innerHTML=text};
+const beat=()=>{
+  if(!left)return rest('You held it ✨<br>Again?');
+  const inhale=Math.floor((12-left)/3)%2===0;
+  orb.classList.toggle('in',inhale);
+  word.innerHTML=(inhale?'Inhale':'Exhale')+'<br>'+left;
+  left--;
+};
+orb.addEventListener('click',()=>{
+  if(tick)return rest('Tap to<br>start');
+  left=12;beat();tick=setInterval(beat,1000);
+});
+}
+
+// the silverware and the merch drop
+{
+const champ=document.querySelector('.champ'),cup=champ.querySelector('.cup'),lift=champ.querySelector('.lift');
+lift.addEventListener('click',()=>{
+  const up=champ.classList.toggle('up');
+  lift.textContent=up?'🏆 Champions! Put it down':'🏆 Lift the trophy';
+  if(!up||calm||!cup.animate)return;
+  for(let i=0;i<60;i++){
+    const c=document.createElement('i');c.className='confetti';c.style.left=Math.random()*100+'%';c.style.background=['#D8C94A','#fff','#b8860b','#2f9e55'][i%4];cup.append(c);
+    c.animate([{transform:'translateY(-20px)'},{transform:'translate('+(Math.random()*80-40)+'px,'+(cup.clientHeight+20)+'px) rotate('+Math.random()*720+'deg)'}],{duration:1200+Math.random()*1200,delay:Math.random()*300,fill:'both'}).onfinish=()=>c.remove();
+  }
+});
+const rack=document.querySelector('.merch'),items=[...rack.children],tags=document.createElement('div');tags.className='tags';
+tags.innerHTML=items.map(i=>'<button type="button" aria-pressed="false">'+i.dataset.tag+'</button>').join('');
+rack.after(tags);
+const drop=n=>{
+  items.forEach((i,k)=>i.hidden=k!==n);
+  [...tags.children].forEach((t,k)=>t.setAttribute('aria-pressed',String(k===n)));
+  if(!calm&&rack.animate)items[n].animate([{transform:'translateY(-40px) rotate(-3deg)',opacity:0},{transform:'translateY(6px) rotate(1deg)',opacity:1,offset:.7},{transform:'none'}],{duration:600,easing:'ease-out'});
+};
+[...tags.children].forEach((t,k)=>t.addEventListener('click',()=>drop(k)));
+drop(0);
+}
+
+// In Good Taste: open the gift, pick a detail
+{
+const gift=document.querySelector('.gift'),untie=document.querySelector('.untie'),favs=document.querySelector('.favs'),things=[...favs.children];
+const open=()=>{const o=gift.classList.toggle('open');untie.setAttribute('aria-pressed',String(o));untie.textContent=o?'Close the box':'Open the box'};
+untie.addEventListener('click',open);gift.querySelector('.lid').addEventListener('click',open);
+const row=document.createElement('div');row.className='coasters';
+row.innerHTML=things.map(t=>'<button type="button" aria-pressed="false">'+t.dataset.name+'</button>').join('');
+favs.after(row);
+const pick=n=>{
+  things.forEach((t,k)=>t.hidden=k!==n);
+  [...row.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+  if(!calm&&favs.animate)things[n].animate([{transform:'scale(.85) rotate(-4deg)',opacity:0},{transform:'scale(1.02) rotate(1deg)',opacity:1,offset:.7},{transform:'none'}],{duration:500,easing:'ease-out'});
+};
+[...row.children].forEach((b,k)=>b.addEventListener('click',()=>pick(k)));
+pick(0);
+}
+
+// Ivie's Oasis: tap a float, make a splash
+{
+const oasis=document.querySelector('.oasis'),pool=oasis.querySelector('.pool'),things=[...pool.children],row=document.createElement('div');row.className='floats';
+row.innerHTML=things.map((t,i)=>'<button type="button" aria-pressed="false" style="--r:'+['#FF8FB1','#FFD25E','#9B7BE0','#FF8A5B','#7FD1A8','#4FA9E8'][i]+'">'+t.dataset.name+'</button>').join('');
+pool.after(row);
+const dive=n=>{
+  things.forEach((t,k)=>t.hidden=k!==n);
+  [...row.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+  if(!calm&&pool.animate)things[n].animate([{transform:'translateY(40px) scale(.9)',opacity:0},{transform:'translateY(-8px)',opacity:1,offset:.65},{transform:'none'}],{duration:650,easing:'ease-out'});
+};
+[...row.children].forEach((b,k)=>b.addEventListener('click',()=>dive(k)));
+oasis.addEventListener('pointerdown',e=>{
+  if(calm||!oasis.animate)return;
+  const box=oasis.getBoundingClientRect();
+  [0,150].forEach(delay=>{
+    const r=document.createElement('i');r.className='splash';r.style.left=e.clientX-box.left+'px';r.style.top=e.clientY-box.top+'px';oasis.append(r);
+    r.animate([{transform:'scale(.3)',opacity:1},{transform:'scale(4)',opacity:0}],{duration:800,delay,fill:'both'}).onfinish=()=>r.remove();
+  });
+});
+dive(0);
+}
+
+// M23: starting lights and the pit crew garage
+{
+const race=document.querySelector('.race'),lamps=[...race.querySelectorAll('.gantry i')],garage=race.querySelector('.garage'),items=[...garage.children];
+const track=document.createElement('div');track.className='circuit';track.innerHTML='<span aria-hidden="true">🏎️</span>';
+const row=document.createElement('div');row.className='laps';
+row.innerHTML=items.map((t,i)=>'<button type="button" aria-pressed="false"><small>Lap '+(i+1)+'</small>'+t.dataset.name+'</button>').join('');
+garage.after(track,row);
+const car=track.firstChild;
+const lap=n=>{
+  items.forEach((t,k)=>t.hidden=k!==n);
+  [...row.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+  car.style.left='calc('+(n/(items.length-1))*100+'% - '+(n/(items.length-1))*30+'px)';
+  if(!calm&&garage.animate)items[n].animate([{transform:'translateX(100%) skewX(-12deg)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'cubic-bezier(.2,.8,.3,1)'});
+};
+[...row.children].forEach((b,k)=>b.addEventListener('click',()=>lap(k)));
+lap(0);
+// reaction game: five lights on, random wait, lights out, hit GO
+const gantry=race.querySelector('.gantry'),make=(tag,cls,html)=>{const e=document.createElement(tag);e.className=cls;e.innerHTML=html;return e};
+const go=make('button','go','Start the race'),result=make('p','label result','Test your reaction time');go.type='button';result.setAttribute('aria-live','polite');
+race.querySelector('.vibes').after(go,result);
+let timers=[],state='idle',out=0,best=Infinity;
+const reset=(word,text)=>{timers.forEach(clearTimeout);state='idle';go.textContent=word;go.classList.remove('live');result.textContent=text};
+go.addEventListener('click',()=>{
+  if(state==='out'){
+    const t=(performance.now()-out)/1000;best=Math.min(best,t);
+    return reset('Race again',t.toFixed(3)+'s · your best '+best.toFixed(3)+'s');
+  }
+  if(state==='lights'){lamps.forEach(l=>l.classList.remove('on'));return reset('Try again','Jump start! Wait for lights out')}
+  state='lights';go.textContent='Wait…';result.textContent='Tap when all the lights go out';lamps.forEach(l=>l.classList.remove('on'));
+  timers=lamps.map((l,i)=>setTimeout(()=>l.classList.add('on'),300+i*500));
+  timers.push(setTimeout(()=>{lamps.forEach(l=>l.classList.remove('on'));state='out';out=performance.now();go.textContent='GO!';go.classList.add('live')},2900+Math.random()*1800));
+});
+
+// race fuel bar: mix a lap from the printed menu
+const drinks=[
+ ['Apex Drift','#2e8fe0','Vodka, blue curaçao, lemonade','Blue Gatorade, lemonade, club soda'],
+ ['Fast Lane Sunrise','#f39a1e','Tequila, orange juice, grenadine','Orange juice, grenadine, lemon-lime soda'],
+ ['Slipstream Punch','#f0557f','Vodka, pink lemonade, splash of cranberry','Pink lemonade, splash of cranberry'],
+ ['Pit Stop Paloma','#e8624a','Tequila, grapefruit juice, lemonade, lime','Grapefruit juice, lemonade, lime'],
+ ['Victory Lap Citrus Smash','#f2c31b','Vodka, lemonade, pineapple juice, lime','Lemonade, pineapple juice, lime']];
+const bar=make('div','fuel','<p class="label step">Mix your race fuel</p><div class="glass" aria-hidden="true"><i></i></div><div class="recipe" aria-live="polite"><b>Pick a lap</b><span>Five drinks, two ways</span></div><div class="pour">'
+ +drinks.map((d,i)=>'<button type="button" aria-pressed="false" style="--c:'+d[1]+'">Lap '+(i+1)+'</button>').join('')+'</div><button type="button" class="zero" aria-pressed="false">Make it a mocktail</button>');
+race.querySelector('.solo').after(bar);
+const liquid=bar.querySelector('.glass i'),recipe=bar.querySelector('.recipe'),taps=[...bar.querySelectorAll('.pour button')],zero=bar.querySelector('.zero');
+let mix=-1,virgin=false;
+const pour=()=>{
+  if(mix<0)return;
+  const d=drinks[mix];
+  taps.forEach((t,k)=>t.setAttribute('aria-pressed',String(k===mix)));
+  liquid.style.background=d[1];liquid.style.height='82%';
+  recipe.innerHTML='<b>'+d[0]+'</b><span>'+(virgin?'Mocktail: ':'Cocktail: ')+d[virgin?3:2]+'</span>';
+  if(!calm&&liquid.animate)liquid.animate([{height:'0%'},{height:'82%'}],{duration:700,easing:'ease-out'});
+};
+taps.forEach((t,k)=>t.addEventListener('click',()=>{mix=k;pour()}));
+zero.addEventListener('click',()=>{virgin=!virgin;zero.setAttribute('aria-pressed',String(virgin));zero.textContent=virgin?'Mocktail on':'Make it a mocktail';pour()});
+}
+
+// LP Weekend: one day at a time
+const week=document.querySelector('.weekend'),days=[...week.children],pass=document.createElement('div');pass.className='pass';
+pass.innerHTML=days.map(d=>'<button type="button" aria-pressed="false">'+d.dataset.tab+'</button>').join('');
+week.before(pass);
+const day=i=>{
+  days.forEach((d,n)=>d.hidden=n!==i);
+  [...pass.children].forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+  if(!calm&&days[i].animate)days[i].animate([{opacity:0,transform:'translateY(30px)'},{opacity:1,transform:'none'}],{duration:500,easing:'ease-out'});
+};
+[...pass.children].forEach((b,i)=>b.addEventListener('click',()=>day(i)));
+day(0);
+
+// Naija Route: walk the eras
+const list=document.querySelector('.trail'),stops=[...list.children].map(li=>[li.querySelector('b').textContent,li.querySelector('span').textContent,li.querySelector('a')]);
+const w=document.createElement('div');w.className='walker';
+w.innerHTML='<div class="path"><span class="done"></span>'+stops.map(x=>'<button type="button" aria-pressed="false">'+x[0]+'</button>').join('')+'</div><div class="screen" aria-live="polite"><b></b><p></p><p class="song"></p><a class="next listen" target="_blank" rel="noopener">▶ Listen on YouTube</a><div class="eq" aria-hidden="true">'+'<i></i>'.repeat(11)+'</div><button type="button" class="next">Keep walking →</button></div>';
+list.replaceWith(w);
+const btns=[...w.querySelectorAll('.path button')],scr=w.querySelector('.screen'),yr=scr.querySelector('b'),tones=[['#F1E7CF','#12301F'],['#F7C614','#12301F'],['#008751','#FFFFFF'],['#FFFFFF','#00583A']];
+let at=0;
+const walk=i=>{
+  at=i;
+  btns.forEach((b,n)=>b.setAttribute('aria-pressed',String(n===i)));
+  w.querySelector('.done').style.width=(i*25)+'%';
+  yr.textContent=stops[i][0];scr.querySelector('p').textContent=stops[i][1];
+  scr.querySelector('.song').textContent=stops[i][2].textContent.replace('Era pick: ','');
+  scr.querySelector('.listen').href=stops[i][2].href;
+  scr.style.background=tones[i][0];scr.style.color=tones[i][1];
+  yr.classList.remove('pop');void yr.offsetWidth;yr.classList.add('pop');
+  scr.querySelector('button.next').textContent=i===stops.length-1?'Walk it again ↺':'Keep walking →';
+};
+btns.forEach((b,i)=>b.addEventListener('click',()=>walk(i)));
+scr.querySelector('button.next').addEventListener('click',()=>walk((at+1)%stops.length));
+walk(0);
+
+// Go-Slow: each corner changes the room
+const go=document.getElementById('goslow'),zones=[...go.querySelectorAll('[data-zone]')],cards=[...go.querySelectorAll('.signals>div')],order=['red','amber','green'];
+zones.forEach(z=>z.addEventListener('click',()=>{
+  const k=z.dataset.zone,on=z.getAttribute('aria-pressed')!=='true';
+  zones.forEach(o=>o.setAttribute('aria-pressed',String(on&&o===z)));
+  cards.forEach((c,i)=>c.classList.toggle('on',on&&order[i]===k));
+  if(on)go.dataset.light=k;else delete go.dataset.light;
+}));
+
+// Virgo N°25: pick a photo, hold to apply the tattoo
+{
+[['.v25bar','v25barkeys'],['.v25party','v25partykeys']].forEach(([view,keys])=>{
+  const v=document.querySelector(view),things=[...v.children],row=document.createElement('div');row.className='chips '+keys;
+  row.innerHTML=things.map(t=>'<button type="button" aria-pressed="false">'+t.dataset.name+'</button>').join('');
+  v.after(row);
+  const pick=n=>{
+    things.forEach((t,k)=>t.hidden=k!==n);
+    [...row.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+    if(!calm&&v.animate)things[n].animate([{transform:'rotate(-6deg) scale(.88)',opacity:0},{transform:'rotate(2deg) scale(1.02)',opacity:1,offset:.7},{transform:'none'}],{duration:520,easing:'ease-out'});
+  };
+  [...row.children].forEach((b,k)=>b.addEventListener('click',()=>pick(k)));
+  pick(0);
+});
+const glass=document.querySelector('.martini'),olives=[...glass.querySelectorAll('.olive')],word=glass.querySelector('span');
+let n=0;
+const room=document.querySelector('.virgo'),juice=glass.querySelector('.pour25');
+const sparkle=(x,y,count,spread)=>{
+  if(calm||!room.animate)return;
+  for(let i=0;i<count;i++){
+    const t=document.createElement('i');t.className='spark';t.textContent=i%3?'✦':'✧';t.setAttribute('aria-hidden','true');
+    t.style.left=x+'px';t.style.top=y+'px';t.style.fontSize=(10+Math.random()*18)+'px';
+    if(i%4===0)t.style.color='#FF5C97';
+    room.appendChild(t);
+    const a=Math.random()*6.28,d=20+Math.random()*spread;
+    t.animate([{transform:'translate(-50%,-50%) scale(.2)',opacity:1},{transform:'translate('+(Math.cos(a)*d)+'px,'+(Math.sin(a)*d)+'px) scale(1.2) rotate(90deg)',opacity:0}],{duration:600+Math.random()*600,easing:'ease-out'}).onfinish=()=>t.remove();
+  }
+};
+const spot=e=>{const r=room.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
+glass.addEventListener('click',()=>{
+  if(n===4){n=0;juice.style.transform='';olives.forEach(o=>o.classList.remove('in'));word.textContent='Tap to pour';return}
+  if(n===0)juice.style.transform='translateY(0)';else olives[n-1].classList.add('in');
+  word.textContent=['Now add an olive','One more','Last one','Cheers to 25 🥂'][n];
+  n++;
+  if(n===4){const r=room.getBoundingClientRect(),g=glass.getBoundingClientRect();sparkle(g.left-r.left+g.width/2,g.top-r.top+40,40,190)}
+});
+room.addEventListener('pointerdown',e=>sparkle(...spot(e),6,50));
+const pap=room.querySelector('.pap'),flash=document.createElement('div');flash.className='flash25';room.appendChild(flash);
+pap.addEventListener('click',()=>{
+  const b=[...room.querySelector('.v25partykeys').children],at=b.findIndex(k=>k.getAttribute('aria-pressed')==='true');
+  b[(at+1)%b.length].click();
+  if(!calm&&flash.animate)flash.animate([{opacity:0},{opacity:.85,offset:.08},{opacity:0,offset:.3},{opacity:.6,offset:.4},{opacity:0}],{duration:600});
+});
+const tat=document.querySelector('.tat'),press=document.querySelector('.press'),soak=tat.querySelector('.soak'),photo=tat.querySelector('img');
+let timer=null,level=0;
+photo.tabIndex=-1;
+const show=()=>{soak.style.height=level+'%'};
+const stop=()=>{
+  clearInterval(timer);timer=null;
+  if(!tat.classList.contains('done')){level=0;show();press.textContent='Press and hold to apply'}
+};
+const done=()=>{clearInterval(timer);timer=null;tat.classList.add('done');photo.tabIndex=0;press.textContent='Tattoo on. Do it again?';const r=room.getBoundingClientRect(),q=tat.getBoundingClientRect();sparkle(q.left-r.left+q.width/2,q.top-r.top+q.height/2,26,170)};
+const start=()=>{
+  if(timer||tat.classList.contains('done'))return;
+  press.textContent='Hold it… hold it…';
+  timer=setInterval(()=>{level+=4;show();if(level>=100)done()},60);
+};
+let fresh=false;
+press.addEventListener('pointerdown',e=>{
+  fresh=tat.classList.contains('done');
+  if(fresh){tat.classList.remove('done');photo.tabIndex=-1;level=0;show();press.textContent='Press and hold to apply';return}
+  press.setPointerCapture(e.pointerId);start();
+});
+['pointerup','pointercancel','lostpointercapture'].forEach(n=>press.addEventListener(n,stop));
+press.addEventListener('contextmenu',e=>e.preventDefault());
+press.addEventListener('click',e=>{
+  if(e.detail)return;
+  if(tat.classList.contains('done')){tat.classList.remove('done');photo.tabIndex=-1;level=0;show();press.textContent='Press and hold to apply'}else done();
+});
+}
+
+// IsiWorld: fireworks, merch viewer, pour the shots
+{
+const isi=document.querySelector('.isi'),view=isi.querySelector('.isiv'),things=[...view.children],row=document.createElement('div');row.className='chips isikeys';
+row.innerHTML=things.map(t=>'<button type="button" aria-pressed="false">'+t.dataset.name+'</button>').join('');
+view.after(row);
+const pick=n=>{
+  things.forEach((t,k)=>t.hidden=k!==n);
+  [...row.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+  if(!calm&&view.animate)things[n].animate([{transform:'translateY(30px) scale(.92)',opacity:0},{transform:'none',opacity:1}],{duration:550,easing:'cubic-bezier(.2,1.4,.4,1)'});
+};
+[...row.children].forEach((b,k)=>b.addEventListener('click',()=>pick(k)));
+pick(0);
+const boom=(x,y)=>{
+  if(calm||!isi.animate)return;
+  const colour=['#FFD978','#FF9FCB','#9FE3FF','#fff','#C9B2FF'][Math.floor(Math.random()*5)];
+  for(let i=0;i<28;i++){
+    const d=document.createElement('i');d.className='boom';d.setAttribute('aria-hidden','true');
+    d.style.left=x+'px';d.style.top=y+'px';d.style.background=colour;d.style.boxShadow='0 0 8px 2px '+colour;
+    isi.appendChild(d);
+    const a=i/28*6.283,r=i%2?90:55;
+    d.animate([{transform:'none',opacity:1},{transform:'translate('+(Math.cos(a)*r)+'px,'+(Math.sin(a)*r)+'px)',opacity:1,offset:.6},{transform:'translate('+(Math.cos(a)*r*1.15)+'px,'+(Math.sin(a)*r*1.15+34)+'px) scale(.3)',opacity:0}],{duration:1100,easing:'ease-out'}).onfinish=()=>d.remove();
+  }
+};
+isi.addEventListener('pointerdown',e=>{
+  if(e.target.closest('button,img.shot'))return;
+  const r=isi.getBoundingClientRect();boom(e.clientX-r.left,e.clientY-r.top);
+});
+const cups=[...isi.querySelectorAll('.sg')],toast=isi.querySelector('.toast');
+cups.forEach(c=>c.addEventListener('click',()=>{
+  c.setAttribute('aria-pressed',String(c.getAttribute('aria-pressed')!=='true'));
+  const full=cups.filter(k=>k.getAttribute('aria-pressed')==='true').length;
+  toast.textContent=['Three glasses waiting','One down','One more to go','Cheers to 30! 🎆'][full];
+  if(full===3){
+    const r=isi.getBoundingClientRect(),b=isi.querySelector('.shotbar').getBoundingClientRect();
+    [.15,.8,.5].forEach((f,i)=>setTimeout(()=>boom(r.width*f,b.top-r.top-20-i*30),i*220));
+  }
+}));
+if(!calm&&'IntersectionObserver' in window){
+  const watch=new IntersectionObserver(([en])=>{
+    if(!en.isIntersecting)return;
+    watch.disconnect();
+    const w=isi.clientWidth;
+    [[.2,150],[.8,200],[.5,90]].forEach(([f,y],i)=>setTimeout(()=>boom(w*f,y),i*350));
+  },{threshold:.6});
+  watch.observe(isi.querySelector('.isimark'));
+}
+}
+
+// Cabin trip: light the fire, pick a team, open the kit
+{
+const camp=document.querySelector('.camp'),fire=camp.querySelector('.fire'),by=camp.querySelector('.day1'),dark=camp.querySelector('.night'),dusk=camp.querySelector('.dusk');
+const embers=(x,y,count)=>{
+  if(calm||!camp.animate)return;
+  for(let i=0;i<count;i++){
+    const e=document.createElement('i');e.className='ember';e.setAttribute('aria-hidden','true');
+    e.style.left=(x+(Math.random()-.5)*160)+'px';e.style.top=y+'px';
+    camp.appendChild(e);
+    e.animate([{transform:'none',opacity:1},{transform:'translate('+((Math.random()-.5)*120)+'px,'+(-120-Math.random()*220)+'px) scale(.2)',opacity:0}],{duration:900+Math.random()*1100,delay:Math.random()*500,easing:'ease-out',fill:'backwards'}).onfinish=()=>e.remove();
+  }
+};
+const above=el=>{const r=camp.getBoundingClientRect(),q=el.getBoundingClientRect();return[q.left-r.left+q.width/2,q.top-r.top]};
+fire.addEventListener('click',()=>{
+  const lit=camp.classList.toggle('lit');
+  fire.setAttribute('aria-pressed',String(lit));
+  fire.textContent=lit?'☀️ Back to daytime':'🔥 Light the campfire';
+  by.hidden=lit;dark.hidden=!lit;
+  const shown=lit?dark:by;
+  if(!calm&&dusk.animate)shown.animate([{opacity:0,filter:'brightness(2)'},{opacity:1,filter:'none'}],{duration:700});
+  if(lit)embers(...above(fire),34);
+});
+const teams=camp.querySelector('.teams'),sides=[...teams.querySelectorAll('.team')],verdict=camp.querySelector('.verdict');
+sides.forEach((t,i)=>t.addEventListener('click',()=>{
+  teams.classList.add('chosen');
+  sides.forEach(k=>k.setAttribute('aria-pressed',String(k===t)));
+  verdict.textContent=['You’re a Dire Wolf. Howl! 🐺','You’re a Grizzly Bear. Roar! 🐻'][i];
+  const [x,y]=above(t);embers(x,y+t.offsetHeight,18);
+}));
+const view=camp.querySelector('.campkit'),things=[...view.children],row=document.createElement('div');row.className='chips campkeys';
+row.innerHTML=things.map(t=>'<button type="button" aria-pressed="false">'+t.dataset.name+'</button>').join('');
+camp.querySelector('.zipper').after(row);
+const pick=n=>{
+  things.forEach((t,k)=>t.hidden=k!==n);
+  [...row.children].forEach((b,k)=>b.setAttribute('aria-pressed',String(k===n)));
+  if(!calm&&view.animate)things[n].animate([{transform:'translateX(50px) rotate(5deg)',opacity:0},{transform:'none',opacity:1}],{duration:480,easing:'cubic-bezier(.2,1.4,.4,1)'});
+};
+[...row.children].forEach((b,k)=>b.addEventListener('click',()=>pick(k)));
+pick(0);
+// camp games: tug of war, unzip, flashlight, marshmallow
+const won=new Set(),meter=camp.querySelector('.meter');
+const win=n=>{
+  if(won.has(n))return;
+  won.add(n);
+  const b=meter.querySelector('.m'+n);b.classList.add('won');
+  if(!calm&&b.animate)b.animate([{transform:'scale(2) rotate(-30deg)'},{transform:'none'}],{duration:500,easing:'cubic-bezier(.2,1.5,.4,1)'});
+  meter.querySelector('b').textContent=won.size===3?'All 3 done · you made it':'Survive 3 challenges · '+won.size+'/3';
+  if(won.size===3){
+    const badge=camp.querySelector('.survived');badge.hidden=false;
+    if(!calm&&badge.animate)badge.animate([{transform:'scale(3) rotate(12deg)',opacity:0},{transform:'rotate(-6deg)',opacity:1}],{duration:600,easing:'ease-in'});
+    embers(camp.clientWidth/2,camp.clientHeight-20,60);
+  }
+};
+const pull=camp.querySelector('.pull'),knot=camp.querySelector('.rope i');
+let rope=0,round=null,over=false;
+const draw=()=>{knot.style.left=(50-rope)+'%'};
+const reset=text=>{clearInterval(round);round=null;over=false;rope=0;draw();pull.disabled=false;pull.textContent=text};
+const finish=victory=>{
+  clearInterval(round);round=null;over=true;
+  pull.textContent=victory?'You won! Play again':'They got you. Rematch?';
+  if(victory){win(2);embers(...above(pull),30)}
+};
+sides.forEach((t,i)=>t.addEventListener('click',()=>{reset('Tap fast to PULL!');knot.style.background=i?'#E8352B':'#2F6BD8'}));
+pull.addEventListener('click',()=>{
+  if(over){reset('Tap fast to PULL!');return}
+  if(!round){const grip=.9+Math.random()*1.6;round=setInterval(()=>{rope-=grip;draw();if(rope<=-45)finish(false)},100)}
+  rope+=6;draw();
+  if(rope>=45)finish(true);else pull.textContent='PULL! PULL!';
+});
+const wrap=camp.querySelector('.zipwrap'),bag=wrap.querySelector('.bag'),zip=camp.querySelector('.zipper');
+zip.addEventListener('input',()=>{
+  const v=+zip.value;
+  bag.style.clipPath='inset(0 0 0 '+v+'%)';
+  if(v>=92){
+    wrap.classList.add('open');bag.hidden=true;bag.style.display='none';
+    win(1);embers(...above(row),22);
+  }
+});
+const shade=camp.querySelector('.darkness'),lamp=camp.querySelector('.lamp');
+const aim=e=>{const r=shade.getBoundingClientRect();shade.style.setProperty('--x',(e.clientX-r.left)+'px');shade.style.setProperty('--y',(e.clientY-r.top)+'px')};
+shade.addEventListener('pointermove',aim);shade.addEventListener('pointerdown',aim);
+lamp.addEventListener('click',()=>{
+  shade.hidden=!shade.hidden;
+  lamp.setAttribute('aria-pressed',String(!shade.hidden));
+  lamp.textContent=shade.hidden?'🔦 Lights out':'💡 Lights on';
+});
+const roast=camp.querySelector('.roast'),mallow=camp.querySelector('.mallow'),cook=camp.querySelector('.toast5'),said=camp.querySelector('.roasted');
+let heat=0,timer=null;
+const tint=()=>{mallow.style.background=heat<25?'#fffaf0':heat<45?'#f8e3b0':heat<75?'#d8912f':heat<90?'#7a4318':'#1d1410'};
+const light=()=>{
+  if(timer)return;
+  heat=0;tint();roast.classList.add('on');said.textContent='Roasting…';
+  const blaze=1.3+Math.random()*1.7;
+  timer=setInterval(()=>{heat=Math.min(100,heat+blaze);tint()},60);
+};
+const off=()=>{
+  if(!timer)return;
+  clearInterval(timer);timer=null;roast.classList.remove('on');
+  if(heat<45)said.textContent='Still raw. Hold longer';
+  else if(heat<75){said.textContent='Golden! Perfect roast ✨';win(3);embers(...above(cook),20)}
+  else said.textContent='Burnt! Try again';
+};
+cook.addEventListener('pointerdown',e=>{cook.setPointerCapture(e.pointerId);light()});
+['pointerup','pointercancel','lostpointercapture'].forEach(n=>cook.addEventListener(n,off));
+cook.addEventListener('contextmenu',e=>e.preventDefault());
+cook.addEventListener('click',e=>{if(!e.detail){if(timer)off();else light()}});
+}
+
+// films: play quietly while on screen, sound on request
+document.querySelectorAll('.film').forEach(film=>{
+  const v=film.querySelector('video'),btn=film.querySelector('.sound');
+  v.muted=true;
+  const label=()=>{const on=!v.muted;btn.setAttribute('aria-pressed',String(on));btn.textContent=on?'🔇 Sound off':'🔊 Tap for sound'};
+  btn.addEventListener('click',()=>{v.muted=!v.muted;if(!v.muted)v.play().catch(()=>{});label()});
+  v.addEventListener('volumechange',label);
+  if(!calm&&'IntersectionObserver' in window){
+    new IntersectionObserver(([en])=>{
+      if(en.isIntersecting)v.play().catch(()=>{});else v.pause();
+    },{threshold:.5}).observe(v);
+  }else if('IntersectionObserver' in window){
+    new IntersectionObserver(([en])=>{if(!en.isIntersecting)v.pause()}).observe(v);
+  }
+});
+
+// cover swap
+{
+  const stage=document.querySelector('.coverstage'),looks=[...stage.querySelectorAll('img')],keys=[...document.querySelectorAll('.coverkeys button')];
+  let at=0;
+  const wear=n=>{
+    at=n;
+    looks.forEach((img,i)=>img.classList.toggle('on',i===n));
+    keys.forEach((k,i)=>k.setAttribute('aria-pressed',i===n));
+    if(!calm&&looks[n].animate)looks[n].animate([{clipPath:'inset(0 0 0 100%)',transform:'scale(1.12)',filter:'brightness(2.2)'},{clipPath:'inset(0 0 0 0)',transform:'none',filter:'none'}],{duration:650,easing:'cubic-bezier(.2,.7,.2,1)'});
+  };
+  stage.addEventListener('click',()=>wear((at+1)%looks.length));
+  keys.forEach((k,i)=>k.addEventListener('click',()=>wear(i)));
+}
+
+// jump straight to a section, and stay on it while photos above finish loading
+const land=to=>{
+  let moved=false;
+  ['pointerdown','wheel','touchstart','keydown'].forEach(t=>setTimeout(()=>addEventListener(t,()=>{moved=true},{once:true,passive:true}),50));
+  const go=()=>{if(!moved)to.scrollIntoView({behavior:'instant'})};
+  go();[60,200,500,1000,1800].forEach(ms=>setTimeout(go,ms));
+};
+
+// always open on the cover, never where the last visit left off
+{
+  try{history.scrollRestoration='manual'}catch(e){}
+  let touched=false;
+  ['pointerdown','wheel','touchstart','keydown'].forEach(t=>addEventListener(t,()=>{touched=true},{once:true,passive:true}));
+  const top=()=>{if(!touched)scrollTo({top:0,left:0,behavior:'instant'})};
+  top();
+  addEventListener('load',top);
+  addEventListener('pageshow',top);
+  [100,400,1000].forEach(ms=>setTimeout(top,ms));
+  // contents links jump without being saved in the address
+  document.querySelectorAll('.toc a[href^="#"]').forEach(link=>link.addEventListener('click',e=>{
+    const to=document.querySelector(link.getAttribute('href'));if(!to)return;
+    e.preventDefault();land(to);
+  }));
+}
+
+// fun facts
+{
+  document.querySelectorAll('.fact').forEach(card=>card.addEventListener('click',()=>{
+    const open=card.getAttribute('aria-expanded')!=='true',answer=card.querySelector('span');
+    card.setAttribute('aria-expanded',open);answer.hidden=!open;
+    card.querySelector('i').textContent=open?'×':'+';
+    if(open&&!calm&&answer.animate)answer.animate([{opacity:0,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:400,easing:'ease-out'});
+  }));
+}
+
+// every photo responds: swipe the viewers, tilt the pictures, swipe full screen
+{
+const swipe=(el,act)=>{
+  let x=null,y=0,moved=false;
+  el.addEventListener('pointerdown',e=>{x=e.clientX;y=e.clientY;moved=false});
+  el.addEventListener('pointerup',e=>{
+    if(x===null)return;
+    const dx=e.clientX-x;
+    if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(e.clientY-y)){act(dx<0?1:-1);moved=true;setTimeout(()=>moved=false,50)}
+    x=null;
+  });
+  el.addEventListener('pointercancel',()=>x=null);
+  el.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+  el.querySelectorAll('img').forEach(i=>i.draggable=false);
+};
+[['.flow','.mats'],['.favs','.coasters'],['.pool','.floats'],['.garage','.laps'],['.merch','.tags'],['.v25bar','.v25barkeys'],['.v25party','.v25partykeys'],['.isiv','.isikeys'],['.campkit','.campkeys']].forEach(([view,keys])=>{
+  const v=document.querySelector(view),k=document.querySelector(keys);
+  if(!v||!k)return;
+  swipe(v,d=>{
+    const b=[...k.children],at=b.findIndex(n=>n.getAttribute('aria-pressed')==='true');
+    b[(at+d+b.length)%b.length].click();
+  });
+  const hint=document.createElement('p');hint.className='label swipehint';hint.textContent='← Swipe the photo →';v.after(hint);
+});
+
+const big=document.getElementById('box');
+big.addEventListener('dragstart',e=>e.preventDefault());
+big.style.touchAction='pan-y';
+swipe(big,d=>{
+  const b=big.querySelectorAll('.flip button');
+  if(b.length&&b[0].offsetParent)b[d>0?b.length-1:0].click();
+});
+
+if(!calm)document.querySelectorAll('.shot,.flyer').forEach(img=>{
+  if(img.closest('.cup,.float,.match,.tat,.torch'))return;
+  let run;
+  const tilt=e=>{
+    const r=img.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;
+    if(run)run.cancel();
+    img.style.transform='perspective(700px) rotateX('+(-py*14)+'deg) rotateY('+(px*14)+'deg) scale(1.03)';
+    img.style.filter='brightness('+(1.04-py*.12)+') saturate(1.08)';
+  };
+  const flat=()=>{img.style.transform=img.style.filter=''};
+  img.addEventListener('pointermove',tilt);img.addEventListener('pointerdown',tilt);
+  ['pointerleave','pointerup','pointercancel'].forEach(n=>img.addEventListener(n,flat));
+});
+}
+
+// condensed edition: headline first, the rest on request
+{
+  const make=(tag,cls,text)=>{const el=document.createElement(tag);el.className=cls;if(text)el.textContent=text;return el};
+  const roast=[...document.querySelectorAll('.camp>.step')].find(el=>/marshmallow/i.test(el.textContent));if(roast)roast.classList.add('roaststep');
+  const fold=(host,rest,after,name,teaser)=>{
+    const button=make('button','seemore','See more +');button.type='button';button.setAttribute('aria-expanded','false');button.setAttribute('aria-label','See more of '+name);
+    rest.forEach(el=>el.classList.add('tuck'));
+    after.after(button);
+    button.addEventListener('click',()=>{
+      const open=button.getAttribute('aria-expanded')!=='true';
+      button.setAttribute('aria-expanded',open);button.setAttribute('aria-label',(open?'See less of ':'See more of ')+name);
+      button.textContent=open?'See less −':'See more +';
+      rest.forEach(el=>el.classList.toggle('tuck',!open));
+      if(teaser)teaser.classList.toggle('tuck',open);
+      if(!open)land(host);
+    });
+  };
+  const following=el=>{const out=[];while((el=el.nextElementSibling))out.push(el);return out};
+
+  const lp=document.getElementById('lp'),role=lp.querySelectorAll(':scope>.lead')[1];
+  const teaser=make('img','teaser');teaser.src='lm-all.jpg';teaser.alt='Lost Pieces Weekend tees, tote bags and bottles';teaser.loading='lazy';
+  const lpRest=following(role);role.after(teaser);fold(lp,lpRest,teaser,'LP Weekend',teaser);
+
+  const cup=document.getElementById('cup'),cupFlyer=cup.querySelector(':scope>img.flyer');
+  fold(cup,following(cupFlyer),cupFlyer,'the watch party');
+
+  const hike=document.getElementById('hike'),hikeCaption=hike.querySelector(':scope>img.flyer').nextElementSibling;
+  fold(hike,following(hikeCaption),hikeCaption,'The Naija Route');
+
+  const owambe=document.getElementById('owambe'),owaRest=following(owambe);
+  const mine=owambe.querySelector('.owarole');
+  fold(owambe,owaRest,mine,'Owambe Olympics');
+
+  const slow=document.getElementById('goslow'),ticket=slow.querySelector(':scope>.ticket');
+  fold(slow,following(ticket),ticket,'Go-Slow After Dark');
+
+  const cc=document.getElementById('culturecup'),ccNote=cc.querySelector('.ccnote');
+  fold(cc,following(ccNote),ccNote,'Culture Cup');
+
+  const dom=document.getElementById('dom'),kit=dom.querySelector(':scope>.domkit');
+  const stories=[
+    ['.igt','In Good Taste','Friendsgiving','gt-table.jpg',1],
+    ['.oasis','Ivie’s Oasis','Pool party','iv-arch.jpg',2],
+    ['.race','M23','Formula 1 birthday','m23-hats.jpg',3],
+    ['.virgo','Virgo N°25','25th birthday','v25-drink.jpg',4],
+    ['.isi','IsiWorld','30th birthday','isi-row.jpg',5],
+    ['.camp','Weekend Survival','Cabin trip','tdi-wall.jpg',6],
+    [null,'LP Weekend merch','Custom merch','lm-all.jpg',7]
+  ].sort((a,b)=>[1,3,4,2,5,6,7].indexOf(a[4])-[1,3,4,2,5,6,7].indexOf(b[4])).map(([sel,name,kind,src,f])=>({name,kind,src,f,parts:sel?[dom.querySelector(':scope>'+sel)]:[kit.previousElementSibling,kit]}));
+  const grid=make('div','cards');
+  const back=make('button','seemore tuck','Close ×');back.type='button';
+  let shown=null;
+  const show=story=>{
+    shown=story;
+    stories.forEach(one=>{one.parts.forEach(el=>el.classList.toggle('tuck',one!==story));one.card.setAttribute('aria-expanded',one===story)});
+    back.classList.toggle('tuck',!story);
+  };
+  stories.forEach(story=>{
+    const card=make('button',stories.indexOf(story)>3?'more':'');card.type='button';card.dataset.f=story.f;
+    const img=make('img','');img.src=story.src;img.alt='';img.loading='lazy';
+    const words=make('span','',story.name);words.append(make('small','',story.kind));
+    card.append(img,words);story.card=card;grid.append(card);
+    card.addEventListener('click',()=>{const next=shown===story?null:story;show(next);if(next)land(next.parts[0])});
+  });
+  const count=make('p','label cardcount','Swipe · 1 / 4'),moreBtn=make('button','seemore','View more +');
+  moreBtn.type='button';moreBtn.setAttribute('aria-expanded','false');
+  const total=()=>grid.classList.contains('all')?stories.length:4;
+  const slide=()=>{
+    const first=grid.querySelector('button');if(!first)return;
+    const step=first.offsetWidth+12,at=Math.min(total(),Math.round(grid.scrollLeft/step)+1);
+    count.textContent='Swipe · '+at+' / '+total();
+  };
+  grid.addEventListener('scroll',slide,{passive:true});
+  moreBtn.addEventListener('click',()=>{
+    const open=!grid.classList.contains('all');
+    grid.classList.toggle('all',open);moreBtn.setAttribute('aria-expanded',open);moreBtn.textContent=open?'View less −':'View more +';
+    if(!open)grid.scrollTo({left:0});
+    slide();
+  });
+  dom.querySelector(':scope>.domgram').after(grid,count,moreBtn);
+  kit.after(back);
+  back.addEventListener('click',()=>{show(null);land(grid)});
+  show(null);
+
+  // World Cup: keepy-uppy, tap the ball before it hits the grass
+  {
+    const game=make('div','front juggle'),pitch=make('div','pitch'),ball=make('button','kick','⚽'),tally=make('b','tally','0'),note=make('p','label','Tap the ball to start');
+    ball.type='button';ball.setAttribute('aria-label','Kick the ball');note.setAttribute('aria-live','polite');
+    pitch.append(ball);game.append(make('p','label','Matchday mini game · keep it up'),tally,pitch,note);
+    cupFlyer.after(game);
+    let x=0,y=0,vx=0,vy=0,spin=0,score=0,best=0,live=false,last=0;
+    const SIZE=84,wide=()=>pitch.clientWidth-SIZE,tall=()=>pitch.clientHeight-SIZE;
+    const draw=()=>{ball.style.transform=`translate(${x}px,${y}px) rotate(${spin}deg)`};
+    const rest=()=>{x=wide()/2;y=tall()-8;spin=0;draw()};
+    const frame=t=>{
+      if(!live)return;
+      const dt=Math.min(.032,Math.max(0,(t-last)/1000));last=t;
+      vy+=1100*dt;x+=vx*dt;y+=vy*dt;spin+=vx*dt;
+      if(x<0||x>wide()){x=Math.max(0,Math.min(wide(),x));vx=-vx}
+      if(y<0){y=0;vy=Math.abs(vy)*.4}
+      if(y>=tall()){
+        live=false;y=tall();draw();best=Math.max(best,score);
+        note.textContent=(score>=10?'Baller! ':'Dropped it! ')+score+' touches · your best '+best+' · tap to go again';return;
+      }
+      draw();requestAnimationFrame(frame);
+    };
+    const kick=push=>{
+      if(!live){live=true;score=0;last=performance.now();requestAnimationFrame(frame)}
+      score++;tally.textContent=score;
+      vy=-(540+Math.random()*80);vx=push*260+(Math.random()*160-80);
+      note.textContent=score>=10?'You’re on fire':'Keep it up';
+    };
+    ball.addEventListener('pointerdown',e=>{e.preventDefault();const r=ball.getBoundingClientRect();kick(Math.max(-1,Math.min(1,(r.left+r.width/2-e.clientX)/(r.width/2))))});
+    ball.addEventListener('click',e=>{if(e.detail===0)kick(0)});
+    rest();addEventListener('resize',()=>{if(!live)rest()});
+    if('ResizeObserver' in window)new ResizeObserver(()=>{if(!live)rest()}).observe(pitch);
+  }
+
+  // Naija Route: which era is the song from?
+  {
+    const pool={'2000s':[['African Queen','2Face Idibia'],['Yahooze','Olu Maintain'],['Gongo Aso','9ice']],'2010s':[['Fall','Davido'],['Ojuelegba','Wizkid'],['Johnny','Yemi Alade'],['Ye','Burna Boy']],'2020s':[['Calm Down','Rema'],['Last Last','Burna Boy'],['Essence','Wizkid ft. Tems'],['Rush','Ayra Starr']]};
+    let songs=[],heard='';
+    const deal=()=>{
+      do songs=shuffle(Object.keys(pool).flatMap(era=>shuffle([...pool[era]]).slice(0,2).map(t=>[...t,era])));
+      while(songs[0][0]===heard);
+      heard=songs[0][0];
+    };
+    deal();
+    const box=make('div','front era'),song=make('p','song'),keys=make('div','erakeys'),note=make('p','label'),again=make('button','again','Play again');
+    note.setAttribute('aria-live','polite');again.type='button';
+    let at=0,right=0,wait=false;
+    const ask=()=>{
+      wait=false;again.hidden=true;keys.hidden=false;
+      song.textContent=`“${songs[at][0]}” · ${songs[at][1]}`;
+      note.textContent=`Song ${at+1} of ${songs.length} · which era?`;
+      keys.querySelectorAll('button').forEach(b=>b.className='');
+    };
+    ['2000s','2010s','2020s'].forEach(era=>{
+      const key=make('button','',era);key.type='button';keys.append(key);
+      key.addEventListener('click',()=>{
+        if(wait)return;wait=true;
+        const answer=songs[at][2],ok=era===answer;
+        if(ok)right++;
+        key.className=ok?'yes':'no';
+        note.textContent=ok?'Correct!':`Nope, that one is ${answer}`;
+        setTimeout(()=>{
+          if(++at<songs.length)return ask();
+          keys.hidden=true;again.hidden=false;
+          song.textContent=`${right} / ${songs.length}`;
+          note.textContent=right===songs.length?'You know your Naija music!':right>=4?'Solid. You can walk the route.':'Back to the playlist for you.';
+        },1100);
+      });
+    });
+    again.addEventListener('click',()=>{at=0;right=0;deal();ask()});
+    box.append(make('p','label','Trail mini game · guess the era'),song,keys,note,again);
+    ask();
+    hikeCaption.after(box);
+  }
+
+  // one game up front in each of these, so there is something to play before "See more"
+  const front=(cls,parts)=>{const box=make('div','front '+cls);box.append(...parts.filter(Boolean));return box};
+  const penalty=lp.querySelector('.pen');
+  if(penalty)teaser.after(front('penfront',[penalty]));
+  const track=document.querySelector('.band.track');
+  mine.after(front('track',['.brush','.lanes','.whistle','.call'].map(q=>track.querySelector(':scope>'+q))));
+  const m23=dom.querySelector(':scope>.race');
+  grid.before(front('race',[make('p','label','M23 mini game · beat the starting lights'),...['.gantry','.go','.result'].map(q=>m23.querySelector(':scope>'+q))]));
+  dom.querySelector(':scope>.front.race').after(make('p','label','Now pick an event'));
+}
+
+// every section has its own type, its own button and its own tap effect
+{
+  const themes=[
+    {at:'#lp',play:'🧩 Scatter the pieces',bits:['🧩'],letter:()=>[{transform:`translate(${Math.random()*90-45}px,${Math.random()*90-45}px) rotate(${Math.random()*160-80}deg)`,opacity:0},{transform:'none',opacity:1}]},
+    {at:'#owambe',area:'.owa',play:'🎉 Throw confetti',bits:['■','●','▲'],colors:['#F2A413','#1E6FD9','#E2342C','#2BA84A','#fff'],letter:()=>[{transform:'none'},{transform:'translateY(-28px) scale(1.15)',offset:.4},{transform:'translateY(5px)',offset:.75},{transform:'none'}]},
+    {at:'#cup',play:'⚽ Kick off',bits:['⚽'],letter:()=>[{transform:'rotateX(90deg)',opacity:0},{transform:'rotateX(-25deg)',opacity:1,offset:.7},{transform:'none'}]},
+    {at:'#culturecup',play:'📸 Roll camera',bits:['📸','⚽','🎙️','🏆'],letter:()=>[{transform:'scale(1)'},{transform:'scale(1.25) rotate(-6deg)',offset:.4},{transform:'scale(.95)',offset:.7},{transform:'none'}]},
+    {at:'#hike',play:'👣 Take a step',bits:['👣','🍃'],letter:i=>[{transform:`translateY(${26+i*2}px)`,opacity:0},{transform:'none',opacity:1}]},
+    {at:'#dom',play:'✨ Add the sparkle',bits:['✦','✧'],colors:['#D9B86A','#F6E7B4','#fff'],letter:()=>[{transform:'none',filter:'brightness(1)'},{transform:'translateY(-10px)',filter:'brightness(2.4) drop-shadow(0 0 10px #D9B86A)',offset:.5},{transform:'none',filter:'brightness(1)'}]},
+    {at:'#goslow',play:'🚕 Honk',bits:['🚕','🚦','📣'],letter:()=>[{opacity:0},{opacity:1,offset:.25},{opacity:.1,offset:.4},{opacity:1,offset:.6},{opacity:.4,offset:.75},{opacity:1}]},
+    {at:'#meet',play:'🎺 Say hi',bits:['🎺','🎷','🍳','✈️','🥾','🎧'],letter:()=>[{transform:'none'},{transform:'translateY(-18px) rotate(-12deg)',offset:.35},{transform:'translateY(0) rotate(9deg)',offset:.7},{transform:'none'}]}
+  ];
+  const pick=list=>list[Math.floor(Math.random()*list.length)];
+  const burst=(theme,x,y,n)=>{
+    if(calm||!document.body.animate)return;
+    for(let i=0;i<n;i++){
+      const bit=document.createElement('span');bit.className='bit';bit.setAttribute('aria-hidden','true');bit.textContent=pick(theme.bits);
+      bit.style.cssText=`left:${x}px;top:${y}px;font-size:${14+Math.random()*18}px;color:${theme.colors?pick(theme.colors):'inherit'}`;
+      document.body.append(bit);
+      const dx=Math.random()*260-130,up=60+Math.random()*130,spin=Math.random()*540-270;
+      bit.animate([{transform:'translate(-50%,-50%) scale(.3)',opacity:1},{transform:`translate(calc(-50% + ${dx*.6}px),calc(-50% - ${up}px)) rotate(${spin*.6}deg)`,opacity:1,offset:.45},{transform:`translate(calc(-50% + ${dx}px),calc(-50% + ${40+Math.random()*80}px)) rotate(${spin}deg)`,opacity:0}],{duration:900+Math.random()*600,easing:'cubic-bezier(.2,.6,.4,1)'}).onfinish=()=>bit.remove();
+    }
+  };
+  const split=title=>{
+    title.setAttribute('aria-label',title.innerHTML.replace(/<br[^>]*>/g,' ').replace(/<[^>]+>/g,''));
+    const walk=node=>[...node.childNodes].forEach(child=>{
+      if(child.nodeType===1)return walk(child);
+      if(child.nodeType!==3||!child.textContent.trim())return;
+      const frag=document.createDocumentFragment();
+      child.textContent.split(/(\s+)/).forEach(word=>{
+        if(!word.trim()){frag.append(word);return}
+        const w=document.createElement('span');w.className='wd';w.setAttribute('aria-hidden','true');
+        [...word].forEach(c=>{const l=document.createElement('span');l.className='ch';l.textContent=c;w.append(l)});
+        frag.append(w);
+      });
+      child.replaceWith(frag);
+    });
+    walk(title);
+    return [...title.querySelectorAll('.ch')];
+  };
+  const titles=[];
+  themes.forEach(theme=>{
+    const home=document.querySelector(theme.at),title=home.querySelector('h2'),letters=split(title);
+    titles.push(title);
+    const dance=()=>{if(!calm&&title.animate)letters.forEach((l,i)=>l.animate(theme.letter(i),{duration:750,delay:i*45,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'}))};
+    if(!calm){
+      const button=document.createElement('button');button.type='button';button.className='play';button.textContent=theme.play;
+      title.after(button);
+      const go=from=>{const r=from.getBoundingClientRect();dance();burst(theme,r.left+r.width/2,r.top+r.height/2,22)};
+      button.addEventListener('click',()=>go(button));
+      title.addEventListener('click',()=>go(title));
+      (theme.area?document.querySelector(theme.area):home).addEventListener('click',e=>{
+        if(e.target.closest('a,button,input,label,img,video,canvas,dialog,figure,h2,[role="button"],.shots,.ticket,.coverstage,.juggle,.torch,.zipwrap,.room,.breathe,.pen,.match,.race,.virgo,.camp,.track,.day,.front'))return;
+        burst(theme,e.clientX,e.clientY,7);
+      });
+      if('IntersectionObserver' in window){
+        const seen=new IntersectionObserver(list=>{if(!list[0].isIntersecting)return;seen.disconnect();dance()},{threshold:.5});
+        seen.observe(title);
+      }
+    }
+  });
+  // Je Ka Jo: tap a word, get a reason
+  {
+    const why=[['Culture first','I grew up between Lagos and the States. Afrobeats, nostalgia and Naija energy aren’t a theme for me, they’re home.'],['Concept to night','I carry an event from idea and mood board to planning, merch, decor and the final run of show.'],['Built for the crowd','From open-to-all watch parties and trail hikes to sports days, I design nights people actually show up for and talk about after.']];
+    const keys=[...document.querySelectorAll('.trio button')],card=document.querySelector('.jkjcard');
+    keys.forEach((k,i)=>k.addEventListener('click',()=>{
+      keys.forEach(o=>o.setAttribute('aria-pressed',String(o===k)));k.classList.add('lit');
+      card.style.borderColor=k.style.getPropertyValue('--c');card.innerHTML='<b></b><span></span>';card.firstChild.textContent=why[i][0];card.lastChild.textContent=why[i][1];
+      if(!calm&&card.animate){card.animate([{transform:'scale(.92) rotate(-2deg)',opacity:0},{transform:'none',opacity:1}],{duration:380,easing:'cubic-bezier(.2,1.5,.4,1)'});
+        const r=k.getBoundingClientRect();burst({bits:['✦','●','▲','■'],colors:[k.style.getPropertyValue('--c'),'#fff','#FFF3C4']},r.left+r.width/2,r.top+r.height/2,18)}
+    }));
+  }
+  // Culture Cup: pick a team, meet the captain
+  {
+    const keys=[...document.querySelectorAll('.ccteams button')],out=document.querySelector('.ccpick');
+    keys.forEach(k=>k.addEventListener('click',()=>{
+      keys.forEach(o=>o.setAttribute('aria-pressed',String(o===k)));
+      out.textContent='Team '+k.dataset.n+' · captain '+k.dataset.t+(k.dataset.n==='4'?' (co-captains)':'');
+      if(!calm&&out.animate){out.animate([{transform:'translateY(10px)',opacity:0},{transform:'none',opacity:1}],{duration:320});
+        const r=k.getBoundingClientRect();burst({bits:['⚽','🏆','★'],colors:['#D9B86A','#F4EBD0']},r.left+r.width/2,r.top+r.height/2,14)}
+    }));
+  }
+  // wider typefaces must still fit a phone
+  const fit=()=>titles.forEach(title=>{
+    title.style.fontSize='';
+    let size=parseFloat(getComputedStyle(title).fontSize);
+    while(title.scrollWidth>title.clientWidth+1&&size>24)title.style.fontSize=(size-=2)+'px';
+  });
+  fit();addEventListener('resize',fit);
+  if(document.fonts){document.fonts.ready.then(fit);document.fonts.addEventListener('loadingdone',fit)}
+}
+
+if(calm||!('IntersectionObserver' in window)||!document.body.animate)return;
+
+// cover entrance
+[['.cover .top',0],['.mast',150],['.under',800]].forEach(([q,d])=>
+  document.querySelector(q).animate([{opacity:0,transform:'translateY(36px)'},{opacity:1,transform:'none'}],{duration:900,delay:d,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'}));
+
+// each story moves in its own way
+const rise=[{opacity:0,transform:'translateY(46px)'},{opacity:1,transform:'none'}];
+function move(el){
+  const title=el.matches('.title,.heavy,.quote');
+  if(el.closest('.lp')&&title)return[[{opacity:1,clipPath:'inset(0 100% 0 0)'},{opacity:1,clipPath:'inset(0 0 0 0)'}],1400,'steps(18)'];
+  if(el.matches('.ticket'))return[[{opacity:0,transform:'rotate(-7deg) translateY(60px)'},{opacity:1,offset:.45},{opacity:.35,offset:.55},{opacity:1,offset:.65},{opacity:1,transform:'none'}],1200];
+  if(el.matches('.brush'))return[[{opacity:0,transform:'rotate(-14deg) scale(1.5)'},{opacity:1,transform:'rotate(-4deg) scale(1)'}],600];
+  if(el.matches('.player'))return[[{opacity:0,transform:'translateY(-40px) scale(.3)'},{opacity:1,transform:'translateY(6px) scale(1.12)',offset:.7},{opacity:1,transform:'none'}],650];
+  if(el.matches('.stub'))return[[{opacity:0,transform:'scale(2.4) rotate(-18deg)'},{opacity:1,transform:'scale(1) rotate(-4deg)'},{opacity:1,transform:'none'}],700];
+  if(el.closest('.cup'))return[[{opacity:0,transform:'translateX(-70px)'},{opacity:1,transform:'none'}],700];
+  if(el.closest('.hike'))return[[{opacity:0,filter:'blur(14px)'},{opacity:1,filter:'blur(0)'}],1600];
+  if(el.closest('.owa')&&title)return[[{opacity:0,transform:'scale(.7)'},{opacity:1,transform:'scale(1)'}],900];
+  if(el.closest('.dom')&&el.matches('.ph'))return[[{opacity:0,transform:'scale(.82) rotate(-3deg)'},{opacity:1,transform:'none'}],700];
+  if(el.closest('.jkj')&&title)return[[{opacity:0},{opacity:1,offset:.2},{opacity:.15,offset:.3},{opacity:1,offset:.45},{opacity:.3,offset:.6},{opacity:1}],1300];
+  if(el.matches('.ph'))return[[{opacity:0,clipPath:'inset(100% 0 0 0)'},{opacity:1,clipPath:'inset(0 0 0 0)'}],1000];
+  return[rise,800];
+}
+const io=new IntersectionObserver(list=>{
+  let n=0;
+  list.forEach(e=>{
+    if(!e.isIntersecting)return;
+    const el=e.target;io.unobserve(el);
+    const[k,t,ease]=move(el);
+    el.classList.remove('rv');
+    el.animate(k,{duration:t,delay:Math.min(n++,5)*110,easing:ease||'cubic-bezier(.2,.7,.2,1)',fill:'backwards'});
+  });
+},{threshold:0,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.band:not(.cover) .label:not(.frame .label):not(figcaption),.title:not(.brush),.heavy,.dek,.quote,.lead,.toc a,.facts>div,.stub,.ticket,.walker,.flyer,.score,#hike .shots figure,.domkit figure,.bibs,.house,.games li,.brush,.lanes,.podium li,.player,.band:not(.cover) .ph:not(dialog .ph),.ph.full,.signals>div,.plan>div,.room')
+  .forEach(el=>{if(el.closest('dialog,.weekend')||el.parentElement.closest('.facts>div,.signals>div,.plan>div'))return;el.classList.add('rv');io.observe(el)});
+})();
+</script>
