@@ -773,6 +773,18 @@ footer.band{text-align:center}
 .vouch{margin:4px 0 26px;padding:2px 0 2px 16px;border-left:3px solid currentColor;max-width:30em}
 .vouch p{margin:0 0 6px;font:italic 400 22px/1.3 var(--serif)}
 .vouch cite{font:700 10px var(--sans);letter-spacing:.2em;text-transform:uppercase;font-style:normal;opacity:.7}
+.proposalbar{display:flex;flex-direction:column;gap:10px;margin:0 0 22px;padding:16px 16px 18px;border:2px dashed #FFB000;border-radius:16px;background:rgba(255,176,0,.12);color:#FFE7A8;text-align:left}
+.proposalbar .pbtag{align-self:flex-start;padding:6px 14px;border-radius:999px;background:#FFB000;color:#1a1200;font:800 13px/1 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+.proposalbar p{margin:0;font:400 16px/1.45 system-ui,sans-serif}
+.proposalbar b{color:#fff}
+.proptitle{display:inline-block;margin:0 0 6px;max-width:100%;padding:9px 18px;border:2px dashed #FFB000;border-radius:999px;background:rgba(255,176,0,.14);color:#FFD66B;font:800 13px/1.2 system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.proptag{text-decoration:none;padding:1px 7px;border:1px dashed currentColor;border-radius:999px;font-weight:700}
+.jkjcard.partied{background:#FFF3C4;color:#1b1b1b;border-color:#FFF3C4}.jkjcard.partied span{font-weight:600}
+.gsvision{display:grid;gap:12px;margin:0 0 26px;text-align:left}
+.gsvision>div{padding:14px 16px 16px;border-left:4px solid var(--c);border-radius:4px 14px 14px 4px;background:rgba(255,255,255,.06)}
+.gsvision b{display:block;margin-bottom:6px;font:800 12px/1 system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--c)}
+.gsvision p{margin:0;font:400 16px/1.5 system-ui,sans-serif;color:#f1f1f1}
+@media(min-width:700px){.gsvision{grid-template-columns:1fr 1fr}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Shrikhand&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap">
@@ -837,7 +849,7 @@ h2 .wd{display:inline-block;white-space:nowrap}h2 .ch{display:inline-block}
     <a href="#owambe">Owambe Olympics <small>p. 14 · Feature</small></a>
     <a href="#lp">Lost Pieces <small>p. 16 · Collaboration</small></a>
     <a href="#hike">The Naija Route <small>p. 20 · Feature</small></a>
-    <a href="#goslow">Go-Slow <small>p. 22 · Proposed concept</small></a>
+    <a href="#goslow">Proposal: Go-Slow <small>p. 22 · <u class="proptag">Proposal</u></small></a>
     <a href="#plan90">First 90 Days <small>p. 24 · Proposed plan</small></a>
     <a href="#meet">Meet Me <small>p. 26 · About the editor</small></a>
     <a href="#souvenir">Your Cover <small>Back page · Take-home</small></a>
@@ -1128,14 +1140,22 @@ h2 .wd{display:inline-block;white-space:nowrap}h2 .ch{display:inline-block}
 </section>
 
 <section class="band jkj" id="goslow">
-  <p class="propbadge"><b>Proposed concept</b> · An idea for Je Ka Jo. Not a past event, not yet produced.</p>
+  <div class="proposalbar" role="note"><span class="pbtag">Proposal</span><p><b>Go-Slow is my project proposal for Je Ka Jo.</b> It is a new idea I would bring to you, not an event I have already produced. The projects before this one are finished work; this is what I would build next.</p></div>
   <p class="label">Made for Je Ka Jo</p>
+  <p class="proptitle">A project proposal for Je Ka Jo</p>
   <div class="stoplight" aria-hidden="true"><i></i><i></i><i></i></div>
   <h2 class="title wide neon">Go-Slow<br>After Dark</h2>
   <p class="lead">The best party you've ever been stuck in: a Lagos traffic jam, reimagined for the night.</p>
+  <p class="label">The vision</p>
+  <div class="gsvision">
+    <div style="--c:#E32636"><b>The feeling</b><p>Everyone has been stuck in Lagos traffic. Nobody remembers the road, they remember the people in the car. Go-Slow turns being stuck into the reason to stay.</p></div>
+    <div style="--c:#FFB000"><b>The look</b><p>The whole night reads as the road: danfo yellow, streetlight glow, a toll gate at the door. Guests recognise it the second they walk in, and every corner is made to be photographed.</p></div>
+    <div style="--c:#18C463"><b>The build</b><p>It starts slow and settles you in, then lets you play, then the light turns green and the room goes full speed. The night has a shape, not just a playlist.</p></div>
+    <div style="--c:#fff"><b>The memory</b><p>Every guest leaves with something they can hold and a story to retell, so the next Je Ka Jo night is the one everybody has to be at.</p></div>
+  </div>
   <p class="label">The invitation</p>
   <div class="ticket">
-    <div class="head"><span>Traffic ticket</span><span>Je Ka Jo concept</span></div>
+    <div class="head"><span>Traffic ticket</span><span>Je Ka Jo proposal</span></div>
     <p class="charge">You are charged with <em>being outside.</em></p>
     <dl>
       <div><dt>Offence</dt><dd>Moving too fast to enjoy the night</dd></div>
@@ -1162,7 +1182,7 @@ h2 .wd{display:inline-block;white-space:nowrap}h2 .ch{display:inline-block}
   </div>
   <p class="lead" style="margin-top:20px">The zebra crossing runway links all three corners.</p>
   <div class="lane"></div>
-  <p class="whynote">The full run-of-show, decor and vendor plan is available in conversation.</p>
+  <p class="whynote">This is the vision. The full run-of-show, decor and vendor plan is something I would walk you through in person.</p>
 </section>
 
 
@@ -2355,7 +2375,7 @@ document.querySelectorAll('.band:not(.cover) .label:not(.frame .label):not(figca
 
 <script>
 (function(){
-  const C={why:'p. 02 · Editor’s letter',cup:'p. 04 · Feature',wedding:'p. 06 · Cover story',dom:'p. 10 · The studio',culturecup:'p. 12 · Feature',owambe:'p. 14 · Feature',lp:'p. 16 · Collaboration',hike:'p. 20 · Feature',goslow:'p. 22 · Proposed concept',plan90:'p. 24 · Proposed plan',meet:'p. 26 · About the editor',souvenir:'Back page · Take-home'};
+  const C={why:'p. 02 · Editor’s letter',cup:'p. 04 · Feature',wedding:'p. 06 · Cover story',dom:'p. 10 · The studio',culturecup:'p. 12 · Feature',owambe:'p. 14 · Feature',lp:'p. 16 · Collaboration',hike:'p. 20 · Feature',goslow:'p. 22 · Proposal for Je Ka Jo',plan90:'p. 24 · Proposed plan',meet:'p. 26 · About the editor',souvenir:'Back page · Take-home'};
   Object.keys(C).forEach(id=>{const sec=document.getElementById(id);if(!sec)return;const c=document.createElement('p');c.className='cue';c.setAttribute('aria-hidden','true');c.textContent=C[id];sec.insertBefore(c,sec.firstChild)});
 })();
 </script>
@@ -2471,7 +2491,7 @@ document.querySelectorAll('.band:not(.cover) .label:not(.frame .label):not(figca
   const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const seen=new Set();let done=false;
   const party=()=>{
-    card.textContent='';
+    card.textContent='';card.classList.add('partied');
     const b=document.createElement('b'),sp=document.createElement('span');
     b.textContent='Je Ka Jo';sp.textContent='You found all three. Now let’s throw a party.';
     card.append(b,sp);
@@ -2480,14 +2500,14 @@ document.querySelectorAll('.band:not(.cover) .label:not(.frame .label):not(figca
     const box=document.createElement('div');
     box.style.cssText='position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:9999';
     document.body.appendChild(box);
-    for(let i=0;i<90;i++){
+    for(let i=0;i<60;i++){
       const p=document.createElement('i'),w=6+Math.random()*8;
       p.style.cssText='position:absolute;top:-20px;left:'+Math.random()*100+'%;width:'+w+'px;height:'+(w*1.6)+'px;background:'+cols[i%cols.length]+';border-radius:'+(i%4?'2px':'50%');
       box.appendChild(p);
       const x=(Math.random()-.5)*160,r=Math.random()*900-450;
-      p.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:'translate('+x+'px,'+(innerHeight+40)+'px) rotate('+r+'deg)',opacity:1}],{duration:2200+Math.random()*1800,delay:Math.random()*700,easing:'cubic-bezier(.3,.1,.6,1)',fill:'forwards'});
+      p.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:'translate('+x+'px,'+(innerHeight+40)+'px) rotate('+r+'deg)',opacity:1}],{duration:1500+Math.random()*900,delay:Math.random()*350,easing:'cubic-bezier(.3,.1,.6,1)',fill:'forwards'});
     }
-    setTimeout(()=>box.remove(),5000);
+    setTimeout(()=>box.remove(),3000);
     keys.forEach((k,i)=>k.animate([{transform:'scale(1.14)'},{transform:'translateY(-22px) rotate('+(i%2?10:-10)+'deg) scale(1.22)'},{transform:'scale(1.14)'}],{duration:520,delay:i*140,iterations:3,easing:'ease-in-out'}));
     card.animate([{transform:'scale(.92) rotate(-2deg)'},{transform:'none'}],{duration:420,easing:'cubic-bezier(.2,1.5,.4,1)'});
   };
